@@ -1,13 +1,12 @@
 {
  "gone": [],
  "new": [
-  "96091629",
-  "96091908",
-  "96091758",
-  "96090795"
+  "96092541"
  ],
- "reduced": [],
- "updated": "2026-12-02T16:58+00:00",
+ "reduced": [
+  "95083614"
+ ],
+ "updated": "2026-12-02T17:20+00:00",
  "zones": {
   "battersea": {
    "kept": 109,
@@ -38,11 +37,11 @@
    "total_rightmove": 91
   },
   "primrose-hill": {
-   "kept": 29,
+   "kept": 30,
    "name": "Primrose Hill",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 31
+   "total_rightmove": 32
   }
  }
 }
