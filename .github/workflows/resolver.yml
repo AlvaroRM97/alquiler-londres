@@ -1,0 +1,25 @@
+name: Buscar zona en Rightmove
+on:
+  push:
+    branches: [main]
+    paths: ["scripts/resolver.py", ".github/workflows/resolver.yml"]
+  workflow_dispatch:
+    inputs:
+      zona:
+        description: "Nombre de la zona"
+        default: "Hammersmith"
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/resolver.py "${{ github.event.inputs.zona || 'Hammersmith' }}"
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/_resolver.txt
+          git commit -m "Resultado de la búsqueda de zona" || true
+          git pull --rebase -q || true
+          git push || true
