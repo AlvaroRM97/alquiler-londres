@@ -4,7 +4,7 @@ import datetime as dt, json, math, os, sys, time, urllib.parse, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OFFICE = (51.5082, -0.1235)  # 1 Embankment Place, WC2N 6RH (aproximado)
-BUDGET_SECONDS = int(os.environ.get("COMMUTE_BUDGET", "1200"))
+BUDGET_SECONDS = int(os.environ.get("COMMUTE_BUDGET", "2400"))
 PAUSE = 1.3
 LOG = []
 
@@ -92,8 +92,6 @@ def main():
         p = (d["lat"], d["lng"])
         try:
             r = {"transit": parse(call(p), True)}
-            time.sleep(PAUSE)
-            r["walk"] = parse(call(p, "walking"), False)
             time.sleep(PAUSE)
             r["bike"] = parse(call(p, "cycle"), False)
             time.sleep(PAUSE)

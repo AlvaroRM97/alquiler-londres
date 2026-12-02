@@ -127,7 +127,7 @@ textarea{resize:vertical;min-height:64px}
   <footer class="foot">
     <p>Los datos se leen de Rightmove dos veces al día (hacia las 8:46 y las 18:46, hora de Madrid) y cuando pulsas «Actualizar ahora». Los pisos nuevos y las rebajas te llegan por email.</p>
     <p>Tus estados y notas se guardan en este navegador, no en el servidor. Para llevarlos a otro dispositivo usa «Exportar» e «Importar».</p>
-    <p>Los tiempos al trabajo los calcula TfL para llegar a las 8:30 un día laborable. Son estimaciones: el transporte incluye la caminata hasta la estación y los cambios.</p>
+    <p>Los tiempos en transporte público y en bici los calcula TfL para llegar a las 8:30 un día laborable (el transporte incluye la caminata a la estación y los cambios). El tiempo a pie es una estimación a partir de la distancia, con el símbolo «~».</p>
     <p>Para añadir una zona, pídemelo en Claude o edita <a id="zl" target="_blank" rel="noopener noreferrer">zones.json</a> en GitHub.</p>
   </footer>
 </div>
@@ -176,10 +176,11 @@ textarea{resize:vertical;min-height:64px}
   function exp(){var a=h("a",{href:URL.createObjectURL(new Blob([JSON.stringify(user,null,1)],{type:"application/json"})),download:"alquiler-estados.json"});document.body.appendChild(a);a.click();a.remove();}
   function imp(e){var fl=e.target.files[0];if(!fl)return;fl.text().then(function(t){try{var o=JSON.parse(t);Object.keys(o).forEach(function(k){user[k]=Object.assign(user[k]||{},o[k]);});save();render();}catch(x){alert("Archivo no válido.");}});}
 
+  function walkMin(d){if(d.lat==null||d.lng==null)return null;var R=6371,r=Math.PI/180,a=Math.sin((d.lat-OFFICE.lat)*r/2),b=Math.sin((d.lng-OFFICE.lng)*r/2);var x=a*a+Math.cos(OFFICE.lat*r)*Math.cos(d.lat*r)*b*b;return Math.round(2*R*Math.asin(Math.sqrt(x))*1.3/4.8*60);}
   function tm(d){var c=com[d.id];return c&&c.transit?c.transit.min:1e9;}
-  function commute(d){var c=com[d.id];if(!c)return null;var t=c.transit,parts=[];
+  function commute(d){var c=com[d.id]||{},t=c.transit,parts=[],wm=walkMin(d);if(!t&&!c.bike&&wm==null)return null;
     if(t)parts.push(h("span",null,"🚇 "+t.min+" min"+(t.lines&&t.lines.length?" ("+t.lines.join(" › ")+(t.changes?", "+t.changes+(t.changes===1?" cambio":" cambios"):", directo")+")":"")));
-    if(c.walk)parts.push(h("span",null,"🚶 "+c.walk.min+" min"));if(c.bike)parts.push(h("span",null,"🚲 "+c.bike.min+" min"));
+    if(wm!=null)parts.push(h("span",null,"🚶 ~"+wm+" min"));if(c.bike)parts.push(h("span",null,"🚲 "+c.bike.min+" min"));
     return parts.length?h("p",{class:"meta commute"},parts):null;}
   function list(){return Object.keys(data).map(function(k){return data[k];});}
   function visible(){
@@ -242,7 +243,7 @@ textarea{resize:vertical;min-height:64px}
     if(layer)layer.remove();layer=L.layerGroup().addTo(map);var pts=[];
     r.forEach(function(d){if(d.lat==null||d.lng==null)return;var us=u(d.id);
       var m=L.circleMarker([d.lat,d.lng],{radius:us.fav?9:7,color:us.fav?"#d99a00":"#fff",weight:2,fillColor:COL[us.status||"new"]||"#1b5f8c",fillOpacity:.9}).addTo(layer);
-      var pop=h("div",null,h("strong",null,gbp(d.price)+"/mes"),h("br"),d.address,h("br"),(d.type==="studio"?"Estudio":"1 dormitorio")+(d.size?" · "+d.size+" sq ft":""),h("br"),(com[d.id]&&com[d.id].transit?"🚇 "+com[d.id].transit.min+" min · 🚶 "+(com[d.id].walk?com[d.id].walk.min:"–")+" · 🚲 "+(com[d.id].bike?com[d.id].bike.min:"–"):""),h("br"),
+      var pop=h("div",null,h("strong",null,gbp(d.price)+"/mes"),h("br"),d.address,h("br"),(d.type==="studio"?"Estudio":"1 dormitorio")+(d.size?" · "+d.size+" sq ft":""),h("br"),(com[d.id]&&com[d.id].transit?"🚇 "+com[d.id].transit.min+" min · 🚶 "+"~"+walkMin(d)+" · 🚲 "+(com[d.id].bike?com[d.id].bike.min:"–"):""),h("br"),
         h("a",{href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗"));
       m.bindPopup(pop);pts.push([d.lat,d.lng]);});
     if(pt){L.marker([pt.lat,pt.lng]).addTo(layer).bindPopup(pt.office?"Oficina: 1 Embankment Place":"Mi punto");pts.push([pt.lat,pt.lng]);}

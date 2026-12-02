@@ -24,7 +24,7 @@ jobs:
         run: python3 scripts/scrape.py
       - name: Calcular trayectos a la oficina
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 50
         run: python3 scripts/commute.py
       - name: Guardar datos
         run: |
