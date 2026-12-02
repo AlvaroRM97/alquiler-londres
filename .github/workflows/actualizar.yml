@@ -1,0 +1,42 @@
+name: Actualizar alquileres
+on:
+  schedule:
+    - cron: "46 7 * * *"   # 8:46 hora de Madrid en invierno (9:46 en verano)
+    - cron: "46 17 * * *"  # 18:46 hora de Madrid en invierno (19:46 en verano)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/scrape.py", "zones.json", ".github/workflows/actualizar.yml"]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer Rightmove
+        env:
+          SAVE_SAMPLE: ${{ github.event_name != 'schedule' && '1' || '' }}
+        run: python3 scripts/scrape.py
+      - name: Guardar datos
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p docs/data && cp data/listings.json data/status.json docs/data/
+          rm -f data/_muestra.json.bak
+          git add -A data docs
+          git diff --cached --quiet || git commit -m "Actualización $(date -u +%F\ %H:%M) UTC"
+          git pull --rebase -q || true
+          git push
+      - name: Avisar por email
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -s data/_aviso.txt ] && [ "${{ github.event_name }}" != "push" ]; then
+            gh issue create --title "Rightmove: novedades $(date -u +%d/%m %H:%M)" --body-file data/_aviso.txt
+          fi
