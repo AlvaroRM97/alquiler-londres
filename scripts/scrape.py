@@ -100,7 +100,7 @@ def normalise(p, zone):
             size = round(v * 10.764) if m.group(2).lower() == "m" else round(v)
         except ValueError:
             size = None
-    feats = [str(x) for x in (p.get("keyFeatures") or []) if x][:6]
+    feats = [str(x.get("description") if isinstance(x, dict) else x) for x in (p.get("keyFeatures") or []) if x][:6]
     alltext = (text + " " + " ".join(feats)).lower()
     return {
         "lat": loc.get("latitude"),
