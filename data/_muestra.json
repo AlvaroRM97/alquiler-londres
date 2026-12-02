@@ -7,40 +7,35 @@
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95975523",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95989014",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "Chestertons, St. John's Wood",
-   "branchId": 96392,
-   "branchLandingPageUrl": "/estate-agents/agent/Chestertons/St-Johns-Wood-96392.html",
-   "branchName": "St. John's Wood",
-   "brandPlusLogoURI": "/partner-logo/27011-PRODUCTS_LOGO-1766056097.jpeg",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/27011-PRODUCTS_LOGO-1766056097.jpeg",
-   "brandTradingName": "Chestertons",
-   "buildToRent": false,
+   "branchDisplayName": "Home Made, London",
+   "branchId": 156986,
+   "branchLandingPageUrl": "/estate-agents/agent/Home-Made/London-156986.html",
+   "branchName": "London",
+   "brandPlusLogoURI": "/partner-logo/17130071-PRODUCTS_LOGO-1766059471.png",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/17130071-PRODUCTS_LOGO-1766059471.png",
+   "brandTradingName": "Home Made",
+   "buildToRent": true,
    "buildToRentBenefits": [],
-   "buildToRentListing": false,
+   "buildToRentListing": true,
    "commercial": false,
-   "contactTelephone": "020 3889 9149",
+   "contactTelephone": "01202 145329",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
    "hasBrandPlus": true,
    "mediaServerUrl": "https://media.rightmove.co.uk:443",
-   "premiumListingFeatures": [
-    "KEY_FEATURES",
-    "VIDEO",
-    "LARGER_LISTING",
-    "MAP"
-   ],
-   "primaryBrandColour": "#671e75",
+   "premiumListingFeatures": [],
+   "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-11-01T03:18:53Z"
+   "updateDate": "2026-09-03T11:38:33Z"
   },
-  "development": false,
-  "displayAddress": "Addison House, \nGrove End Road, NW8",
-  "displaySize": "371 sq. ft.",
+  "development": true,
+  "displayAddress": "200 Hammersmith Road, W6",
+  "displaySize": "",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -49,188 +44,222 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": true,
   "feesApply": true,
-  "feesApplyText": "\nTENANCY INFORMATION<br />\n<br />\nClient money protection (CMP) provided by PropertyMark. <br />\nOmbudsman services provided by the Property Redress Scheme <br />\n<br />\nRules for how fees will be charged for Housing Act Tenancies are different to how fees will be charged for Non-Housing Act Tenancies (NHA). All our fees and charges are shown including VAT.<br />\n<br />\nHOUSING ACT TENANCIES<br />\n<br />\nHolding deposit Equivalent of one weeks rent.<br />\n<br />\nChanging tenancy documents once signed £50, or any reasonable costs incurred if these are higher than £50. This will include but is not limited to where you request to vary the terms of the tenancy agreement, request consent for a pet, or where one or more tenant wishes to be released from their contract by finding a replacement tenant, an additional tenant added or a tenant removed.<br />\n<br />\nDeposit: annual rent less than £50,000 Equivalent to five weeks' rent / annual rent £50,000 or more Equivalent to six weeks' rent<br />\n<br />\nEarly termination (at landlord s discretion) All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br />\n<br />\nStamp Duty Land Tax Payable on tenancies where the rent exceeds £125,000<br />\n<br />\nLate, unpaid, returned rent payments 3% above the base rate of Bank of England per annum, calculated daily<br />\n<br />\nLost keys Any cost for the replacement of keys, fobs, security devices or associated items<br />\n<br />\nNON-HOUSING ACT TENANCIES (NHA)<br />\n<br />\nTenancy Agreement Fee: £360<br />\n<br />\nReference checks: £60 per reference<br />\n<br />\nDeposit Usually equivalent to six weeks rent.<br />\n<br />\nRight to Rent: £30 per person per check (as required)<br />\n<br />\nCheck-in and/or out from £120 to £500 approx. depending on the size of the property. Check your tenancy agreement to confirm who is responsible for paying this charge<br />\n<br />\nLate/unpaid/returned rent payments: £30 per week late payment charge and 3% above the base rate of Bank of England per annum, calculated daily<br />\n<br />\nTenant Swap: £420 administration fee + references<br />\n<br />\nRenewal: £210 for each renewal.<br />\n<br />\nChanging tenancy documents once signed: £150 <br />\n<br />\nEarly termination (at landlord s discretion) All costs incurred by the landlord for allowing early termination including the agent's existing or re-letting fees<br />\n<br />\nStamp Duty Land Tax payable on tenancies where the rent exceeds £125,000\n",
-  "firstVisibleDate": "2026-11-30T14:14:52Z",
-  "formattedBranchName": " by Chestertons, St. John's Wood",
+  "feesApplyText": null,
+  "firstVisibleDate": "2026-11-30T19:02:18Z",
+  "formattedBranchName": " by Home Made, London",
   "formattedDistance": "",
   "hasBrandPlus": true,
-  "heading": "Featured Property",
+  "heading": "Featured New Home",
   "hidden": false,
-  "id": 95975523,
+  "id": 95989014,
   "images": [
    {
-    "caption": "Living Room",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63_max_476x317.jpeg",
-    "url": "property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10_max_476x317.jpeg",
+    "url": "property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10.jpeg"
    },
    {
-    "caption": "Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/feda5f884/95975523/feda5f884fd89db31c00d94e85fb4feb_max_476x317.jpeg",
-    "url": "property-photo/feda5f884/95975523/feda5f884fd89db31c00d94e85fb4feb.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/813f2b381/95989014/813f2b3817c1583e486851947be6ac52_max_476x317.jpeg",
+    "url": "property-photo/813f2b381/95989014/813f2b3817c1583e486851947be6ac52.jpeg"
    },
    {
-    "caption": "Bedroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b55e51558/95975523/b55e51558be6653a72bf7dff4229bcbd_max_476x317.jpeg",
-    "url": "property-photo/b55e51558/95975523/b55e51558be6653a72bf7dff4229bcbd.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92b6f0aa3/95989014/92b6f0aa349ce6ebc9c9fb56aca16756_max_476x317.jpeg",
+    "url": "property-photo/92b6f0aa3/95989014/92b6f0aa349ce6ebc9c9fb56aca16756.jpeg"
    },
    {
-    "caption": "Bathroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4ea5ea48/95975523/d4ea5ea4826474c757a96854a8586670_max_476x317.jpeg",
-    "url": "property-photo/d4ea5ea48/95975523/d4ea5ea4826474c757a96854a8586670.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8ae7c883/95989014/d8ae7c88372666ed7146dd6fa454b397_max_476x317.jpeg",
+    "url": "property-photo/d8ae7c883/95989014/d8ae7c88372666ed7146dd6fa454b397.jpeg"
    },
    {
-    "caption": "Hall",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92de95c4e/95975523/92de95c4eeb84e425bef45f918f9733d_max_476x317.jpeg",
-    "url": "property-photo/92de95c4e/95975523/92de95c4eeb84e425bef45f918f9733d.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e46a33e68/95989014/e46a33e68a189d602e617625b0fd0839_max_476x317.jpeg",
+    "url": "property-photo/e46a33e68/95989014/e46a33e68a189d602e617625b0fd0839.jpeg"
    },
    {
-    "caption": "Communal Garden",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba5c08476/95975523/ba5c0847615f293bcf1aa47df1be7aae_max_476x317.jpeg",
-    "url": "property-photo/ba5c08476/95975523/ba5c0847615f293bcf1aa47df1be7aae.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fad5522d9/95989014/fad5522d95b5996e12b9c15a633fb08e_max_476x317.jpeg",
+    "url": "property-photo/fad5522d9/95989014/fad5522d95b5996e12b9c15a633fb08e.jpeg"
    },
    {
-    "caption": "Communal",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba2877a59/95975523/ba2877a59542af46883e6c61d6b73c47_max_476x317.jpeg",
-    "url": "property-photo/ba2877a59/95975523/ba2877a59542af46883e6c61d6b73c47.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e6fcb3aef/95989014/e6fcb3aefd94ea3e413bfb80d86fd77e_max_476x317.png",
+    "url": "property-photo/e6fcb3aef/95989014/e6fcb3aefd94ea3e413bfb80d86fd77e.png"
    },
    {
-    "caption": "Communal",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e6786008d/95975523/e6786008d59c895e7f5e8231dbf1a1f0_max_476x317.jpeg",
-    "url": "property-photo/e6786008d/95975523/e6786008d59c895e7f5e8231dbf1a1f0.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6f0c9a8c3/95989014/6f0c9a8c3371c9a9eebbca6559f2b05d_max_476x317.png",
+    "url": "property-photo/6f0c9a8c3/95989014/6f0c9a8c3371c9a9eebbca6559f2b05d.png"
    },
    {
-    "caption": "External",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e973555/95975523/63e973555f0df21625be0584414c2975_max_476x317.jpeg",
-    "url": "property-photo/63e973555/95975523/63e973555f0df21625be0584414c2975.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c37dd55ea/95989014/c37dd55eafcf739e99958aff22d82b8b_max_476x317.png",
+    "url": "property-photo/c37dd55ea/95989014/c37dd55eafcf739e99958aff22d82b8b.png"
    },
    {
-    "caption": "Entrance",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c53621d1f/95975523/c53621d1f8f9d7eb89e27b91900e1a7d_max_476x317.jpeg",
-    "url": "property-photo/c53621d1f/95975523/c53621d1f8f9d7eb89e27b91900e1a7d.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6b0d97f8c/95989014/6b0d97f8cdf2ae26a0b009eea40ff790_max_476x317.png",
+    "url": "property-photo/6b0d97f8c/95989014/6b0d97f8cdf2ae26a0b009eea40ff790.png"
    }
   ],
   "isRecent": false,
   "keyFeatures": [
    {
-    "description": "A One Bedroom Ground Floor Apartment",
-    "htmlDescription": "A One Bedroom Ground Floor Apartment ",
+    "description": "Brand new",
+    "htmlDescription": "Brand new",
     "order": 1
    },
    {
-    "description": "1 Bedroom, 1 Bathroom",
-    "htmlDescription": "1 Bedroom, 1 Bathroom",
+    "description": "Cleaning service available",
+    "htmlDescription": "Cleaning service available",
     "order": 2
    },
    {
-    "description": "Porter, Communal Gardens",
-    "htmlDescription": "Porter, Communal Gardens",
+    "description": "Utilities & WiFi package",
+    "htmlDescription": "Utilities & WiFi package",
     "order": 3
    },
    {
-    "description": "Close to St Johns Wood High Street and Tube (Jubille Line)",
-    "htmlDescription": "Close to St Johns Wood High Street and Tube (Jubille Line)",
+    "description": "Roof terrace",
+    "htmlDescription": "Roof terrace",
     "order": 4
+   },
+   {
+    "description": "Cinema Room",
+    "htmlDescription": "Cinema Room",
+    "order": 5
+   },
+   {
+    "description": "Brook green location",
+    "htmlDescription": "Brook green location",
+    "order": 6
+   },
+   {
+    "description": "Private gym",
+    "htmlDescription": "Private gym",
+    "order": 7
+   },
+   {
+    "description": "Co-working",
+    "htmlDescription": "Co-working",
+    "order": 8
+   },
+   {
+    "description": "4 tube lines on your doorstep",
+    "htmlDescription": "4 tube lines on your doorstep",
+    "order": 9
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2027-01-30T00:00:00Z",
+  "letAvailableDate": "2026-11-15T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-11-30T14:20:06Z",
+   "listingUpdateDate": "2026-11-30T19:08:05Z",
    "listingUpdateReason": "new"
   },
   "location": {
-   "latitude": 51.530434,
-   "longitude": -0.175438
+   "latitude": 51.49337,
+   "longitude": -0.22152
   },
   "lozengeModel": {
-   "matchingLozenges": []
+   "matchingLozenges": [
+    {
+     "priority": 3,
+     "type": "BUILT_FOR_RENTERS"
+    },
+    {
+     "priority": 4,
+     "type": "NEW_HOME"
+    }
+   ]
   },
   "numberOfFloorplans": 1,
   "numberOfImages": 10,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
-  "premiumListing": false,
+  "premiumListing": true,
   "price": {
-   "amount": 2100,
+   "amount": 2495,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£2.1k",
-     "displayPrice": "£2,100 pcm",
+     "abbreviatedPrice": "£2.5k",
+     "displayPrice": "£2,495 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£2.1k",
-     "displayPrice": "£485 pw",
+     "abbreviatedPrice": "£2.5k",
+     "displayPrice": "£576 pw",
      "displayPriceQualifier": ""
     }
    ],
    "frequency": "monthly"
   },
   "productLabel": {
-   "productLabelText": null,
+   "productLabelText": "Built for renters",
    "spotlightLabel": false
   },
   "propertyImages": {
    "images": [
     {
-     "caption": "Living Room",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63_max_476x317.jpeg",
-     "url": "property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10_max_476x317.jpeg",
+     "url": "property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10.jpeg"
     },
     {
-     "caption": "Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/feda5f884/95975523/feda5f884fd89db31c00d94e85fb4feb_max_476x317.jpeg",
-     "url": "property-photo/feda5f884/95975523/feda5f884fd89db31c00d94e85fb4feb.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/813f2b381/95989014/813f2b3817c1583e486851947be6ac52_max_476x317.jpeg",
+     "url": "property-photo/813f2b381/95989014/813f2b3817c1583e486851947be6ac52.jpeg"
     },
     {
-     "caption": "Bedroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b55e51558/95975523/b55e51558be6653a72bf7dff4229bcbd_max_476x317.jpeg",
-     "url": "property-photo/b55e51558/95975523/b55e51558be6653a72bf7dff4229bcbd.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92b6f0aa3/95989014/92b6f0aa349ce6ebc9c9fb56aca16756_max_476x317.jpeg",
+     "url": "property-photo/92b6f0aa3/95989014/92b6f0aa349ce6ebc9c9fb56aca16756.jpeg"
     },
     {
-     "caption": "Bathroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d4ea5ea48/95975523/d4ea5ea4826474c757a96854a8586670_max_476x317.jpeg",
-     "url": "property-photo/d4ea5ea48/95975523/d4ea5ea4826474c757a96854a8586670.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d8ae7c883/95989014/d8ae7c88372666ed7146dd6fa454b397_max_476x317.jpeg",
+     "url": "property-photo/d8ae7c883/95989014/d8ae7c88372666ed7146dd6fa454b397.jpeg"
     },
     {
-     "caption": "Hall",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92de95c4e/95975523/92de95c4eeb84e425bef45f918f9733d_max_476x317.jpeg",
-     "url": "property-photo/92de95c4e/95975523/92de95c4eeb84e425bef45f918f9733d.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e46a33e68/95989014/e46a33e68a189d602e617625b0fd0839_max_476x317.jpeg",
+     "url": "property-photo/e46a33e68/95989014/e46a33e68a189d602e617625b0fd0839.jpeg"
     },
     {
-     "caption": "Communal Garden",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba5c08476/95975523/ba5c0847615f293bcf1aa47df1be7aae_max_476x317.jpeg",
-     "url": "property-photo/ba5c08476/95975523/ba5c0847615f293bcf1aa47df1be7aae.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fad5522d9/95989014/fad5522d95b5996e12b9c15a633fb08e_max_476x317.jpeg",
+     "url": "property-photo/fad5522d9/95989014/fad5522d95b5996e12b9c15a633fb08e.jpeg"
     },
     {
-     "caption": "Communal",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba2877a59/95975523/ba2877a59542af46883e6c61d6b73c47_max_476x317.jpeg",
-     "url": "property-photo/ba2877a59/95975523/ba2877a59542af46883e6c61d6b73c47.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e6fcb3aef/95989014/e6fcb3aefd94ea3e413bfb80d86fd77e_max_476x317.png",
+     "url": "property-photo/e6fcb3aef/95989014/e6fcb3aefd94ea3e413bfb80d86fd77e.png"
     },
     {
-     "caption": "Communal",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e6786008d/95975523/e6786008d59c895e7f5e8231dbf1a1f0_max_476x317.jpeg",
-     "url": "property-photo/e6786008d/95975523/e6786008d59c895e7f5e8231dbf1a1f0.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6f0c9a8c3/95989014/6f0c9a8c3371c9a9eebbca6559f2b05d_max_476x317.png",
+     "url": "property-photo/6f0c9a8c3/95989014/6f0c9a8c3371c9a9eebbca6559f2b05d.png"
     },
     {
-     "caption": "External",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/63e973555/95975523/63e973555f0df21625be0584414c2975_max_476x317.jpeg",
-     "url": "property-photo/63e973555/95975523/63e973555f0df21625be0584414c2975.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c37dd55ea/95989014/c37dd55eafcf739e99958aff22d82b8b_max_476x317.png",
+     "url": "property-photo/c37dd55ea/95989014/c37dd55eafcf739e99958aff22d82b8b.png"
     },
     {
-     "caption": "Entrance",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c53621d1f/95975523/c53621d1f8f9d7eb89e27b91900e1a7d_max_476x317.jpeg",
-     "url": "property-photo/c53621d1f/95975523/c53621d1f8f9d7eb89e27b91900e1a7d.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6b0d97f8c/95989014/6b0d97f8cdf2ae26a0b009eea40ff790_max_476x317.png",
+     "url": "property-photo/6b0d97f8c/95989014/6b0d97f8cdf2ae26a0b009eea40ff790.png"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/adc6c220e/95975523/adc6c220e16e78f382d9d1d9f0947b63_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a41b4655c/95989014/a41b4655cd3e81aafc6d6e08c134ff10_max_296x197.jpeg"
   },
-  "propertySubType": "Flat",
-  "propertyTypeFullDescription": "1 bedroom flat",
-  "propertyUrl": "/properties/95975523#/?channel=RES_LET",
+  "propertySubType": "Apartment",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "propertyUrl": "/properties/95989014#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -240,38 +269,38 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "A one bedroom property set in a south after portered mansion block in the heart of St John's Wood, close to St John's Wood Underground (Jubilee Line and High Street).",
+  "summary": "£1,500 cash back! Brand new flex-living | Fully furnished Manhattan-style apartments | Utility & WiFi package included | Gym & fitness studio | Roof terrace & courtyard | Cinema room | Co-working spaces | Opening November 2026 | Enquire today!",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-02T03:54:01Z"
+  "updateDate": "2026-12-01T12:07:34Z"
  },
  {
-  "addedOrReduced": "Reduced today",
+  "addedOrReduced": "Added today",
   "auction": false,
   "bathrooms": 1,
   "bedrooms": 0,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95555964",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96081888",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "The Estate Company, Hampstead",
-   "branchId": 246440,
-   "branchLandingPageUrl": "/estate-agents/agent/The-Estate-Company/Hampstead-246440.html",
-   "branchName": "Hampstead",
-   "brandPlusLogoURI": "/partner-logo/27829244-PRODUCTS_LOGO-1766060949.png",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/27829244-PRODUCTS_LOGO-1766060949.png",
-   "brandTradingName": "The Estate Company",
+   "branchDisplayName": "Sturges London, London",
+   "branchId": 292229,
+   "branchLandingPageUrl": "/estate-agents/agent/Sturges-London/London-292229.html",
+   "branchName": "London",
+   "brandPlusLogoURI": "/partner-logo/39546842-PRODUCTS_LOGO-1766061315.jpeg",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/39546842-PRODUCTS_LOGO-1766061315.jpeg",
+   "brandTradingName": "Sturges London",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 7870 3367",
+   "contactTelephone": "020 4630 7084",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -283,14 +312,14 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": null,
+   "primaryBrandColour": "#253746",
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-09-22T14:37:20Z"
+   "updateDate": "2026-11-01T03:36:57Z"
   },
   "development": false,
-  "displayAddress": "Finchley Road, London",
-  "displaySize": "333 sq. ft.",
+  "displayAddress": "Agate Road, Hammersmith",
+  "displaySize": "",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -300,124 +329,124 @@
   "featuredProperty": false,
   "feesApply": true,
   "feesApplyText": null,
-  "firstVisibleDate": "2026-11-17T11:22:42Z",
-  "formattedBranchName": " by The Estate Company, Hampstead",
+  "firstVisibleDate": "2026-12-02T14:29:07Z",
+  "formattedBranchName": " by Sturges London, London",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "",
   "hidden": false,
-  "id": 95555964,
+  "id": 96081888,
   "images": [
    {
-    "caption": "TEC - 504 Lyndhurst Court - StudioA3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_476x317.jpeg",
-    "url": "property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063.jpeg"
+    "caption": "Studio Room",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0_max_476x317.png",
+    "url": "property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0.png"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - Kitchen1 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c25f70f56/95555964/c25f70f564dde9f5f932944e81590e37_max_476x317.jpeg",
-    "url": "property-photo/c25f70f56/95555964/c25f70f564dde9f5f932944e81590e37.jpeg"
+    "caption": "Studio Room",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/beb73e37e/96081888/beb73e37ef5b7f6479d53ccd2d007421_max_476x317.png",
+    "url": "property-photo/beb73e37e/96081888/beb73e37ef5b7f6479d53ccd2d007421.png"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - Studio3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4b8690c2/95555964/f4b8690c2c54f0eec6bb286448e4151a_max_476x317.jpeg",
-    "url": "property-photo/f4b8690c2/95555964/f4b8690c2c54f0eec6bb286448e4151a.jpeg"
+    "caption": "Front (Exterior)",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf70d0ceb/96081888/bf70d0cebccb6539b6781d3cd8d4cc17_max_476x317.png",
+    "url": "property-photo/bf70d0ceb/96081888/bf70d0cebccb6539b6781d3cd8d4cc17.png"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - StudioD3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87114de3a/95555964/87114de3a2ed8c8e85fb64d616d4b0d3_max_476x317.jpeg",
-    "url": "property-photo/87114de3a/95555964/87114de3a2ed8c8e85fb64d616d4b0d3.jpeg"
+    "caption": "Shared Garden",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e1071ad98/96081888/e1071ad98e544efa202224e20e9182c5_max_476x317.jpeg",
+    "url": "property-photo/e1071ad98/96081888/e1071ad98e544efa202224e20e9182c5.jpeg"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - StudioB3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7da180ec/95555964/d7da180ecb63c4c5876e6e18335a73c2_max_476x317.jpeg",
-    "url": "property-photo/d7da180ec/95555964/d7da180ecb63c4c5876e6e18335a73c2.jpeg"
+    "caption": "Studio Room",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/89ea2be16/96081888/89ea2be165cbfaa6e00d72daeb17cf50_max_476x317.png",
+    "url": "property-photo/89ea2be16/96081888/89ea2be165cbfaa6e00d72daeb17cf50.png"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - StudioC3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/657f5f45c/95555964/657f5f45c500b81583f26a9ef0c22d1f_max_476x317.jpeg",
-    "url": "property-photo/657f5f45c/95555964/657f5f45c500b81583f26a9ef0c22d1f.jpeg"
+    "caption": "Studio Room",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4fb201f0f/96081888/4fb201f0fd4bc8b9f9977ea95dd606ab_max_476x317.png",
+    "url": "property-photo/4fb201f0f/96081888/4fb201f0fd4bc8b9f9977ea95dd606ab.png"
    },
    {
-    "caption": "TEC - 504 Lyndhurst Court - Bathroom3 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f0178fc0/95555964/7f0178fc03e714f2c8830c65cad8644f_max_476x317.jpeg",
-    "url": "property-photo/7f0178fc0/95555964/7f0178fc03e714f2c8830c65cad8644f.jpeg"
-   },
-   {
-    "caption": "TEC - 504 Lyndhurst Court - Exterior1 (1).jpg",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6aa012d49/95555964/6aa012d49bd645023ecd42e834b1a7f8_max_476x317.jpeg",
-    "url": "property-photo/6aa012d49/95555964/6aa012d49bd645023ecd42e834b1a7f8.jpeg"
+    "caption": "Bathroom",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2419d73e0/96081888/2419d73e0f9eb0bc39f924e9a3a3de72_max_476x317.jpeg",
+    "url": "property-photo/2419d73e0/96081888/2419d73e0f9eb0bc39f924e9a3a3de72.jpeg"
    }
   ],
   "isRecent": true,
   "keyFeatures": [
    {
-    "description": "Furnished",
-    "htmlDescription": "Furnished",
+    "description": "Pretty Studio Apartment",
+    "htmlDescription": "Pretty Studio Apartment",
     "order": 1
    },
    {
-    "description": "Heating and Hot Water included in rent",
-    "htmlDescription": "Heating and Hot Water included in rent",
+    "description": "Bay Fronted Studio Room with High Ceilings",
+    "htmlDescription": "Bay Fronted Studio Room with High Ceilings",
     "order": 2
    },
    {
-    "description": "Studio Apartment",
-    "htmlDescription": "Studio Apartment",
+    "description": "Separate Bathroom",
+    "htmlDescription": "Separate Bathroom",
     "order": 3
    },
    {
-    "description": "Concierge",
-    "htmlDescription": "Concierge",
+    "description": "Access to Lovely Shared Garden",
+    "htmlDescription": "Access to Lovely Shared Garden",
     "order": 4
    },
    {
-    "description": "Secure Off-Road Parking",
-    "htmlDescription": "Secure Off-Road Parking",
+    "description": "Attractive Converted House",
+    "htmlDescription": "Attractive Converted House",
     "order": 5
    },
    {
-    "description": "Communal Garden",
-    "htmlDescription": "Communal Garden",
+    "description": "Quiet Residential Road",
+    "htmlDescription": "Quiet Residential Road",
     "order": 6
    },
    {
-    "description": "St Johns Wood Station (Jubilee Line)",
-    "htmlDescription": "St Johns Wood Station (Jubilee Line)",
+    "description": "Sought After Location In Brackenbury Village",
+    "htmlDescription": "Sought After Location In Brackenbury Village",
     "order": 7
+   },
+   {
+    "description": "Close to both Hammersmith Broadway & Shepherds Bush",
+    "htmlDescription": "Close to both Hammersmith Broadway & Shepherds Bush",
+    "order": 8
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2027-01-07T00:00:00Z",
+  "letAvailableDate": null,
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-02T14:51:02Z",
-   "listingUpdateReason": "price_reduced"
+   "listingUpdateDate": "2026-12-02T14:35:06Z",
+   "listingUpdateReason": "new"
   },
   "location": {
-   "latitude": 51.53749,
-   "longitude": -0.17552
+   "latitude": 51.498908,
+   "longitude": -0.228813
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
-  "numberOfFloorplans": 1,
-  "numberOfImages": 8,
+  "numberOfFloorplans": 0,
+  "numberOfImages": 7,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
   "price": {
-   "amount": 1800,
+   "amount": 1700,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£1.8k",
-     "displayPrice": "£1,800 pcm",
+     "abbreviatedPrice": "£1.7k",
+     "displayPrice": "£1,700 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£1.8k",
-     "displayPrice": "£415 pw",
+     "abbreviatedPrice": "£1.7k",
+     "displayPrice": "£392 pw",
      "displayPriceQualifier": ""
     }
    ],
@@ -430,52 +459,47 @@
   "propertyImages": {
    "images": [
     {
-     "caption": "TEC - 504 Lyndhurst Court - StudioA3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_476x317.jpeg",
-     "url": "property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063.jpeg"
+     "caption": "Studio Room",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0_max_476x317.png",
+     "url": "property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0.png"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - Kitchen1 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c25f70f56/95555964/c25f70f564dde9f5f932944e81590e37_max_476x317.jpeg",
-     "url": "property-photo/c25f70f56/95555964/c25f70f564dde9f5f932944e81590e37.jpeg"
+     "caption": "Studio Room",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/beb73e37e/96081888/beb73e37ef5b7f6479d53ccd2d007421_max_476x317.png",
+     "url": "property-photo/beb73e37e/96081888/beb73e37ef5b7f6479d53ccd2d007421.png"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - Studio3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f4b8690c2/95555964/f4b8690c2c54f0eec6bb286448e4151a_max_476x317.jpeg",
-     "url": "property-photo/f4b8690c2/95555964/f4b8690c2c54f0eec6bb286448e4151a.jpeg"
+     "caption": "Front (Exterior)",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bf70d0ceb/96081888/bf70d0cebccb6539b6781d3cd8d4cc17_max_476x317.png",
+     "url": "property-photo/bf70d0ceb/96081888/bf70d0cebccb6539b6781d3cd8d4cc17.png"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - StudioD3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87114de3a/95555964/87114de3a2ed8c8e85fb64d616d4b0d3_max_476x317.jpeg",
-     "url": "property-photo/87114de3a/95555964/87114de3a2ed8c8e85fb64d616d4b0d3.jpeg"
+     "caption": "Shared Garden",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e1071ad98/96081888/e1071ad98e544efa202224e20e9182c5_max_476x317.jpeg",
+     "url": "property-photo/e1071ad98/96081888/e1071ad98e544efa202224e20e9182c5.jpeg"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - StudioB3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7da180ec/95555964/d7da180ecb63c4c5876e6e18335a73c2_max_476x317.jpeg",
-     "url": "property-photo/d7da180ec/95555964/d7da180ecb63c4c5876e6e18335a73c2.jpeg"
+     "caption": "Studio Room",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/89ea2be16/96081888/89ea2be165cbfaa6e00d72daeb17cf50_max_476x317.png",
+     "url": "property-photo/89ea2be16/96081888/89ea2be165cbfaa6e00d72daeb17cf50.png"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - StudioC3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/657f5f45c/95555964/657f5f45c500b81583f26a9ef0c22d1f_max_476x317.jpeg",
-     "url": "property-photo/657f5f45c/95555964/657f5f45c500b81583f26a9ef0c22d1f.jpeg"
+     "caption": "Studio Room",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4fb201f0f/96081888/4fb201f0fd4bc8b9f9977ea95dd606ab_max_476x317.png",
+     "url": "property-photo/4fb201f0f/96081888/4fb201f0fd4bc8b9f9977ea95dd606ab.png"
     },
     {
-     "caption": "TEC - 504 Lyndhurst Court - Bathroom3 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7f0178fc0/95555964/7f0178fc03e714f2c8830c65cad8644f_max_476x317.jpeg",
-     "url": "property-photo/7f0178fc0/95555964/7f0178fc03e714f2c8830c65cad8644f.jpeg"
-    },
-    {
-     "caption": "TEC - 504 Lyndhurst Court - Exterior1 (1).jpg",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6aa012d49/95555964/6aa012d49bd645023ecd42e834b1a7f8_max_476x317.jpeg",
-     "url": "property-photo/6aa012d49/95555964/6aa012d49bd645023ecd42e834b1a7f8.jpeg"
+     "caption": "Bathroom",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2419d73e0/96081888/2419d73e0f9eb0bc39f924e9a3a3de72_max_476x317.jpeg",
+     "url": "property-photo/2419d73e0/96081888/2419d73e0f9eb0bc39f924e9a3a3de72.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e61a9297f/95555964/e61a9297f590361c189bc1113df48063_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0_max_476x317.png",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3b542fab3/96081888/3b542fab3cc54ebbb387245be51d42e0_max_296x197.png"
   },
-  "propertySubType": "Studio",
+  "propertySubType": "Flat",
   "propertyTypeFullDescription": "Studio flat",
-  "propertyUrl": "/properties/95555964#/?channel=RES_LET",
+  "propertyUrl": "/properties/96081888#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -485,13 +509,13 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "A bright and well presented studio apartment, with off-road parking, on fifth floor (with a lift) of this popular Portered block just a few minutes walk from St Johns Wood Station (Jubilee Line) and High Street. This furnished apartment is well equipped with large sofa and fold down bed...",
+  "summary": "An attractive Studio Flat forming part of the ground floor of this substantial converted house on this extremely desirable residential road in Brackenbury Village. This extremely well presented, recently renovated flat comprises a well proportioned Studio room, with lovely high ceilings, with fu...",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-02T15:01:47Z"
+  "updateDate": "2026-12-02T14:35:06Z"
  }
 ]
