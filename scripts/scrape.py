@@ -11,7 +11,7 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 NEXT = re.compile(r'<script id="__NEXT_DATA__" type="application/json">(.*?)</script>', re.S)
 SHARED = re.compile(r"\b(room in|single room|double room|twin room|house ?share|flat ?share|shared (house|flat)|room to rent)\b", re.I)
-NOTHOME = re.compile(r"\b(parking|garage|storage|land|commercial|office)\b", re.I)
+NOTHOME = re.compile(r"(parking|garage|storage|\bland\b|commercial|\boffice)", re.I)
 
 
 def load(path, default):
@@ -79,7 +79,7 @@ def normalise(p, zone):
     beds = p.get("bedrooms")
     text = " ".join(str(x or "") for x in (p.get("propertyTypeFullDescription"), p.get("propertySubType"),
                                             p.get("summary"), p.get("displayAddress")))
-    if price is None or price > MAX_PCM:
+    if price is None or price > MAX_PCM or price < 500:
         return "precio"
     if beds is not None and beds > MAX_BEDS:
         return "dormitorios"
