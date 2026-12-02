@@ -1,27 +1,27 @@
 [
  {
-  "addedOrReduced": "Added yesterday",
+  "addedOrReduced": "Reduced yesterday",
   "auction": false,
   "bathrooms": 1,
   "bedrooms": 1,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96032757",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95737398",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "JOHNS&CO, Brentford",
-   "branchId": 233849,
-   "branchLandingPageUrl": "/estate-agents/agent/JOHNSandCO/Brentford-233849.html",
-   "branchName": "Brentford",
-   "brandPlusLogoURI": "/partner-logo/25632062-LOGO-1765976459.png",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/25632062-LOGO-1765976459.png",
-   "brandTradingName": "JOHNS&CO",
+   "branchDisplayName": "Foxtons, Chiswick",
+   "branchId": 15951,
+   "branchLandingPageUrl": "/estate-agents/agent/Foxtons/Chiswick-15951.html",
+   "branchName": "Chiswick",
+   "brandPlusLogoURI": "/partner-logo/4155-PRODUCTS_LOGO-1766060910.jpeg",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/4155-PRODUCTS_LOGO-1766060910.jpeg",
+   "brandTradingName": "Foxtons",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3907 3574",
+   "contactTelephone": "020 3840 3991",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -33,14 +33,14 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": "#404041",
+   "primaryBrandColour": "#017163",
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-08-17T16:00:17Z"
+   "updateDate": "2026-03-26T17:39:16Z"
   },
   "development": false,
-  "displayAddress": "Albion Court, Hammermsith, London, W6",
-  "displaySize": "",
+  "displayAddress": "Kings Court, Hammersmith, London, W6",
+  "displaySize": "345 sq. ft.",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -49,115 +49,110 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": true,
   "feesApply": true,
-  "feesApplyText": "Tenants' Guide to Charges\n\nJOHNS&CO is a member of and covered by the ARLA / Propertymark Client Money Protection Scheme, and a member of a redress scheme provided by The Property Ombudsman. The charges that apply to you depend on the type of tenancy you enter into.\n\nPart One\n\nAssured Periodic Tenancy\n\nUnder the terms of the Tenant Fee Act, if you enter into an assured periodic tenancy, the following payments may apply.\n\nTenancy Deposit\n\n5 or 6 weeks' rent depending upon the rental amount, or a Deposit Replacement Insurance Product at a cost equal to 1 week's rent where offered by the Landlord.\n\nHolding Deposit\n\nEquivalent of one week's rent, which will be put towards your first rent due on completion of the tenancy.\n\nEarly Termination (requested by the tenant)\n\nA charge not exceeding the financial loss experienced by the landlord.\n\nLate Payment of Rent\n\nLimited to interest charged at 3% above the Bank of England base rate, when rent is more than 14 days late.\n\nLost Key or Security Device\n\nEquivalent to the cost incurred.\n\nChanging Tenancy Documents (after commencement)\n\n£41.67 (£50 inc. VAT), or any reasonable costs incurred if these are higher.\n\nStamp Duty Land Tax\n\nPayable on tenancies where the rent, for the whole time a tenant stays in the property, exceeds £125,000.\n\nHousehold Outgoings\n\nUtilities, communication services, TV licence and council tax.\n\nPart Two\n\nNon-Housing Act Tenancy\n\nWhich tenancy applies to you?\n\nA Non-Housing Act Tenancy is formed when one of the following criteria is in place:\n\nThe annual rent exceeds £100,000\nThe property is not used as a main or primary home\nThe property is occupied by an entity (company let) rather than an individual\nThere is a Resident Landlord\nPlease speak with our branch staff if you need clarity on which tenancy might apply in your circumstances.\n\nUnder the terms of the Tenant Fee Act, if you enter into a Non-Housing Act Tenancy, the following payments may apply.\n\nTenancy Setup Fee\n\nDrafting and execution of the tenancy agreement if supplied by us; collecting and holding the Tenancy Deposit as Stakeholder; issuing relevant deposit protection certificates (where applicable).\n£300 Excl. VAT\n£360 Incl. VAT\n\nCheck-in Fee\n\nChecking into the property and reviewing the inventory.\nfrom £115 Excl. VAT\nfrom £138 Incl. VAT\n\nComprehensive Reference Fee\n\nPer person, per company, and per guarantor (if required).\n£50 Excl. VAT\n£60 Incl. VAT\n\nRenewal Administration\n\nNegotiating and drafting an extension to the fixed term.\n£150 Excl. VAT\n£180 Incl. VAT\n\nChange of Sharer\n\nDuring a fixed term.\n£625 Excl. VAT\n£750 Incl. VAT\n\nChange of Sharer\n\nAt renewal of a fixed term.\n£250 Excl. VAT\n£300 Incl. VAT\n\nEarly Termination\n\nDeed of Surrender.\n£125 Excl. VAT\n£150 Incl. VAT\n\nLate Payment of Rent\n\nInterest charged at 3% above the Bank of England base rate\n\nHow to Pay\n\nThe holding deposit can be paid on the Goodlord platform by debit card only. All other monies due must be paid via the Goodlord platform or into JOHNS&CO's client account by direct bank transfer.\n\nWe are unable to accept cash. We do not accept credit cards.\n",
-  "firstVisibleDate": "2026-12-01T18:30:03Z",
-  "formattedBranchName": " by JOHNS&CO, Brentford",
+  "feesApplyText": "<p><b>Deposit:</b> £1,904</p><h2>Other fees</h2><p><b>Contract variation, novation, amendment or change of occupant at the tenant's request within an existing tenancy:</b> £50.</p><p><b>Default fee of interest on late rent:</b> 3% above Bank of England base rate applicable if rent is more than 14 days overdue.</p><p><b>Default fee for lost keys or other respective security devices:</b> actual cost of replacement.</p><h2>Fees for non-Assured Shorthold Tenancies / non-Licences</h2><p><b>Tenant fee:</b> £250.00 per person.</p><p>This is fixed-cost fee that can cover a variety of works depending on the individual circumstances of each tenancy, including but not limited to conducting viewings, negotiating the tenancy, verifying references, undertaking Right to Rent checks (if applicable) and drawing up contracts. It is charged on a per individual basis - not per tenancy. The charge will not exceed £250.00 inc VAT per individual and will only be applied to the first four individuals entering into the tenancy where there are more than four individuals taking occupation of the property. The charge will not exceed this sum unless you request or cause one of the specific additional services or fees set out elsewhere in this document.</p><h2>Tenant protection</h2><p>Foxtons' Client Money Protection Scheme is provided by Propertymark. Foxtons is a member of The Property Ombudsman Redress Scheme and subject to its codes of practice and redress scheme.</p>",
+  "firstVisibleDate": "2026-11-23T08:23:05Z",
+  "formattedBranchName": " by Foxtons, Chiswick",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "Featured Property",
   "hidden": false,
-  "id": 96032757,
+  "id": 95737398,
   "images": [
    {
     "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf_max_476x317.jpeg",
-    "url": "property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf.jpeg"
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
+    "url": "property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146.jpeg"
    },
    {
     "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ca8d2cfe7/96032757/ca8d2cfe7b36b6c618f17125334d3935_max_476x317.jpeg",
-    "url": "property-photo/ca8d2cfe7/96032757/ca8d2cfe7b36b6c618f17125334d3935.jpeg"
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526_max_476x317.jpeg",
+    "url": "property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526.jpeg"
    },
    {
     "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/04814e5a5/96032757/04814e5a57ea82aeb1e1e02709127e17_max_476x317.jpeg",
-    "url": "property-photo/04814e5a5/96032757/04814e5a57ea82aeb1e1e02709127e17.jpeg"
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed_max_476x317.jpeg",
+    "url": "property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed.jpeg"
    },
    {
     "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f3da6bfc8/96032757/f3da6bfc899b7dbad642f5dd26fa510e_max_476x317.jpeg",
-    "url": "property-photo/f3da6bfc8/96032757/f3da6bfc899b7dbad642f5dd26fa510e.jpeg"
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145_max_476x317.jpeg",
+    "url": "property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145.jpeg"
    },
    {
     "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87ec517b6/96032757/87ec517b6d63c80f295635afcf58007c_max_476x317.jpeg",
-    "url": "property-photo/87ec517b6/96032757/87ec517b6d63c80f295635afcf58007c.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/43c3f9d6c/96032757/43c3f9d6ca5dc16ad067b797085fbdfe_max_476x317.jpeg",
-    "url": "property-photo/43c3f9d6c/96032757/43c3f9d6ca5dc16ad067b797085fbdfe.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d8f71d6/96032757/22d8f71d60ddc176260b64487ba999ab_max_476x317.jpeg",
-    "url": "property-photo/22d8f71d6/96032757/22d8f71d60ddc176260b64487ba999ab.jpeg"
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078_max_476x317.jpeg",
+    "url": "property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078.jpeg"
    }
   ],
   "isRecent": true,
   "keyFeatures": [
    {
-    "description": "One Bedroom",
-    "htmlDescription": "One Bedroom",
+    "description": "Charming one bedroom fifth floor flat",
+    "htmlDescription": "Charming one bedroom fifth floor flat",
     "order": 1
    },
    {
-    "description": "Spacious Reception Room",
-    "htmlDescription": "Spacious Reception Room",
+    "description": "Well proportioned throughout",
+    "htmlDescription": "Well proportioned throughout",
     "order": 2
    },
    {
-    "description": "Open Plan Kitchen",
-    "htmlDescription": "Open Plan Kitchen",
+    "description": "Generous reception room with space to dine",
+    "htmlDescription": "Generous reception room with space to dine",
     "order": 3
    },
    {
-    "description": "One Bathroom",
-    "htmlDescription": "One Bathroom",
+    "description": "Smart integrated kitchen",
+    "htmlDescription": "Smart integrated kitchen",
     "order": 4
    },
    {
-    "description": "Excellent Transport Links",
-    "htmlDescription": "Excellent Transport Links",
+    "description": "Good-sized double bedroom",
+    "htmlDescription": "Good-sized double bedroom",
     "order": 5
    },
    {
-    "description": "Great Local Amenities",
-    "htmlDescription": "Great Local Amenities",
+    "description": "Sizeable white suite bathroom",
+    "htmlDescription": "Sizeable white suite bathroom",
     "order": 6
+   },
+   {
+    "description": "Fantastic location in Hammersmith",
+    "htmlDescription": "Fantastic location in Hammersmith",
+    "order": 7
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2026-11-27T00:00:00Z",
+  "letAvailableDate": null,
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-01T18:35:04Z",
-   "listingUpdateReason": "new"
+   "listingUpdateDate": "2026-12-01T13:31:28Z",
+   "listingUpdateReason": "price_reduced"
   },
   "location": {
-   "latitude": 51.49319,
-   "longitude": -0.23194
+   "latitude": 51.49414,
+   "longitude": -0.24127
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
   "numberOfFloorplans": 1,
-  "numberOfImages": 7,
+  "numberOfImages": 5,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
   "price": {
-   "amount": 2000,
+   "amount": 1650,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£2k",
-     "displayPrice": "£2,000 pcm",
+     "abbreviatedPrice": "£1.7k",
+     "displayPrice": "£1,650 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£2k",
-     "displayPrice": "£462 pw",
+     "abbreviatedPrice": "£1.7k",
+     "displayPrice": "£381 pw",
      "displayPriceQualifier": ""
     }
    ],
@@ -171,46 +166,36 @@
    "images": [
     {
      "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf_max_476x317.jpeg",
-     "url": "property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf.jpeg"
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
+     "url": "property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146.jpeg"
     },
     {
      "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ca8d2cfe7/96032757/ca8d2cfe7b36b6c618f17125334d3935_max_476x317.jpeg",
-     "url": "property-photo/ca8d2cfe7/96032757/ca8d2cfe7b36b6c618f17125334d3935.jpeg"
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526_max_476x317.jpeg",
+     "url": "property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526.jpeg"
     },
     {
      "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/04814e5a5/96032757/04814e5a57ea82aeb1e1e02709127e17_max_476x317.jpeg",
-     "url": "property-photo/04814e5a5/96032757/04814e5a57ea82aeb1e1e02709127e17.jpeg"
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed_max_476x317.jpeg",
+     "url": "property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed.jpeg"
     },
     {
      "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f3da6bfc8/96032757/f3da6bfc899b7dbad642f5dd26fa510e_max_476x317.jpeg",
-     "url": "property-photo/f3da6bfc8/96032757/f3da6bfc899b7dbad642f5dd26fa510e.jpeg"
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145_max_476x317.jpeg",
+     "url": "property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145.jpeg"
     },
     {
      "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87ec517b6/96032757/87ec517b6d63c80f295635afcf58007c_max_476x317.jpeg",
-     "url": "property-photo/87ec517b6/96032757/87ec517b6d63c80f295635afcf58007c.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/43c3f9d6c/96032757/43c3f9d6ca5dc16ad067b797085fbdfe_max_476x317.jpeg",
-     "url": "property-photo/43c3f9d6c/96032757/43c3f9d6ca5dc16ad067b797085fbdfe.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/22d8f71d6/96032757/22d8f71d60ddc176260b64487ba999ab_max_476x317.jpeg",
-     "url": "property-photo/22d8f71d6/96032757/22d8f71d60ddc176260b64487ba999ab.jpeg"
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078_max_476x317.jpeg",
+     "url": "property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b4f2271cc/96032757/b4f2271cc8701e0676bd2a2a6e8fa7cf_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_296x197.jpeg"
   },
-  "propertySubType": "Apartment",
-  "propertyTypeFullDescription": "1 bedroom apartment",
-  "propertyUrl": "/properties/96032757#/?channel=RES_LET",
+  "propertySubType": "Flat",
+  "propertyTypeFullDescription": "1 bedroom flat",
+  "propertyUrl": "/properties/95737398#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -220,14 +205,14 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "JOHNS&CO present this stunning one bedroom property in Hammersmith. This property features a large open plan kitchen and living area, a generously sized bedroom, and modern bathroom. The apartment is located within a short distance to a range of amenities in both Hammersmith and Chiswick as we...",
+  "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. This fantastic one bedroom flat offers stylish accommodation and a superb location within a popular portered mansion block building in the heart of Hammersmith.",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-01T18:35:04Z"
+  "updateDate": "2026-12-02T03:10:08Z"
  },
  {
   "addedOrReduced": "Added today",
