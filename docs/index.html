@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alquiler Londres</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 :root{
   --bg:#f2f5f8;--surface:#fff;--surface-2:#e8edf2;--line:#d3dbe3;--fg:#14202b;--fg-2:#4b5c6b;
@@ -61,6 +62,17 @@ textarea{resize:vertical;min-height:64px}
 .empty{padding:34px 22px}
 .foot{font-size:13px;color:var(--fg-2);display:flex;flex-direction:column;gap:6px;max-width:74ch}
 .foot p{margin:0}
+.checks{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.checks label{display:inline-flex;gap:6px;align-items:center;font-size:14px;cursor:pointer}
+.checks input{width:auto}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+#map{height:560px;border:1px solid var(--line);border-radius:8px}
+.star{font-size:20px;line-height:1;background:none;border:0;cursor:pointer;color:var(--fg-2);padding:2px 6px}
+.star.on{color:#d99a00}
+.chip.unseen{background:var(--warn-soft);color:var(--warn)}
+.dist{font-weight:600;color:var(--fg)}
+.pointinfo{font-size:13px;color:var(--fg-2)}
 @media (max-width:820px){
   .row{grid-template-columns:96px minmax(0,1fr);}
   .row .price{grid-column:2}.row .main,.row .ctl{grid-column:1/-1}
@@ -83,10 +95,32 @@ textarea{resize:vertical;min-height:64px}
     <div class="field"><label for="f-zone">Zona</label><select id="f-zone"><option value="">Todas</option></select></div>
     <div class="field"><label for="f-type">Tipo</label><select id="f-type"><option value="">Todos</option><option value="studio">Estudio</option><option value="1bed">1 dormitorio</option></select></div>
     <div class="field"><label for="f-status">Estado</label><select id="f-status"></select></div>
+    <div class="field"><label for="f-min">Mín. £/mes</label><input id="f-min" type="number" inputmode="numeric" min="0" step="50" placeholder="0"></div>
     <div class="field"><label for="f-max">Máx. £/mes</label><input id="f-max" type="number" inputmode="numeric" min="0" step="50" placeholder="2500"></div>
-    <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option></select></div>
+    <div class="field"><label for="f-size">Tamaño mín. (sq ft)</label><input id="f-size" type="number" inputmode="numeric" min="0" step="25" placeholder="p. ej. 350"></div>
+    <div class="field"><label for="f-avail">Disponible antes de</label><input id="f-avail" type="date"></div>
+    <div class="field"><label for="f-dist">A menos de (km) de mi punto</label><input id="f-dist" type="number" inputmode="decimal" min="0" step="0.5" placeholder="p. ej. 2"></div>
+    <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option><option value="near">Más cerca de mi punto</option><option value="size">Más grandes primero</option><option value="ppsf">Menor precio por sq ft</option></select></div>
   </section>
+  <div class="checks" id="checks">
+    <label><input type="checkbox" id="c-unseen"> Solo sin ver</label>
+    <label><input type="checkbox" id="c-fav"> Solo favoritos ★</label>
+    <label><input type="checkbox" id="c-furn"> Amueblado</label>
+    <label><input type="checkbox" id="c-bills"> Facturas incluidas</label>
+    <label><input type="checkbox" id="c-size"> Solo con tamaño indicado</label>
+  </div>
+  <div class="bar">
+    <div class="tabs">
+      <button class="btn small tab" id="t-list" type="button" aria-pressed="true">Lista</button>
+      <button class="btn small tab" id="t-map" type="button" aria-pressed="false">Mapa</button>
+    </div>
+    <button class="btn small" id="b-seen" type="button">Marcar visibles como vistos</button>
+    <button class="btn small" id="b-point" type="button">Fijar mi punto en el mapa</button>
+    <button class="btn small" id="b-clear" type="button">Quitar filtros</button>
+    <span class="pointinfo" id="pointinfo"></span>
+  </div>
   <p class="count" id="count"></p>
+  <div id="map" hidden></div>
   <main class="list" id="list"></main>
   <footer class="foot">
     <p>Los datos se leen de Rightmove dos veces al día (hacia las 8:46 y las 18:46, hora de Madrid) y cuando pulsas «Actualizar ahora». Los pisos nuevos y las rebajas te llegan por email.</p>
@@ -94,11 +128,14 @@ textarea{resize:vertical;min-height:64px}
     <p>Para añadir una zona, pídemelo en Claude o edita <a id="zl" target="_blank" rel="noopener noreferrer">zones.json</a> en GitHub.</p>
   </footer>
 </div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 (function(){
   var STATUS={"new":"Sin revisar","short":"Preseleccionado","contacted":"Contactado","viewing":"Visita","discarded":"Descartado"};
   var DEAD={discarded:1}, KEY="alq-estado-v1";
-  var data={}, zones=[], st=null, user={}, f={q:"",zone:"",type:"",status:"active",max:"",sort:"recent"};
+  var data={}, zones=[], st=null, user={}, view="list", map=null, layer=null, pickMode=false, pt=null;
+  var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
+  var PTKEY="alq-punto-v1";
   var repo=(function(){var m=location.hostname.match(/^([^.]+)\.github\.io$/),p=location.pathname.split("/")[1];return m&&p?{owner:m[1],name:p}:null;})();
   function $(i){return document.getElementById(i);}
   function h(t,a){var e=document.createElement(t),k,v,kids=[].slice.call(arguments,2);a=a||{};
@@ -107,7 +144,9 @@ textarea{resize:vertical;min-height:64px}
   function gbp(n){return "£"+Math.round(n).toLocaleString("en-GB");}
   function dmy(s){if(!s)return "";var p=s.slice(0,10).split("-");return p[2]+"/"+p[1]+"/"+p[0];}
   function ageDays(s){if(!s)return null;var a=new Date(s.slice(0,10)+"T00:00:00"),b=new Date();b.setHours(0,0,0,0);return Math.round((b-a)/864e5);}
-  function load(){try{user=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){user={};}}
+  function load(){try{user=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){user={};}try{pt=JSON.parse(localStorage.getItem(PTKEY)||"null");}catch(e){pt=null;}}
+  function savePt(){try{localStorage.setItem(PTKEY,JSON.stringify(pt));}catch(e){}}
+  function km(d){if(!pt||d.lat==null||d.lng==null)return null;var R=6371,r=Math.PI/180,a=Math.sin((d.lat-pt.lat)*r/2),b=Math.sin((d.lng-pt.lng)*r/2);var x=a*a+Math.cos(pt.lat*r)*Math.cos(d.lat*r)*b*b;return 2*R*Math.asin(Math.sqrt(x));}
   function save(){try{localStorage.setItem(KEY,JSON.stringify(user));}catch(e){}}
   function u(id){return user[id]||(user[id]={});}
   function zname(id){var z=zones.filter(function(x){return x.id===id;})[0];return z?z.name:id;}
@@ -136,15 +175,22 @@ textarea{resize:vertical;min-height:64px}
 
   function list(){return Object.keys(data).map(function(k){return data[k];});}
   function visible(){
-    var q=f.q.trim().toLowerCase(),max=Number(f.max)||0;
+    var q=f.q.trim().toLowerCase(),min=Number(f.min)||0,max=Number(f.max)||0,size=Number(f.size)||0,dist=Number(f.dist)||0;
     var r=list().filter(function(d){var us=u(d.id),s=us.status||"new",gone=d.state==="gone";
       if(f.zone&&d.zone!==f.zone)return false;if(f.type&&d.type!==f.type)return false;
       if(f.status==="active"){if(gone||DEAD[s])return false;}
       else if(f.status==="gone"){if(!gone)return false;}
       else if(f.status!=="all"&&(s!==f.status||gone))return false;
-      if(max&&d.price>max)return false;
-      if(q&&((d.address||"")+" "+(d.agent||"")+" "+(us.note||"")+" "+d.id+" "+(d.summary||"")).toLowerCase().indexOf(q)<0)return false;return true;});
-    var c={recent:function(a,b){return (b.listed||"").localeCompare(a.listed||"")||a.price-b.price;},asc:function(a,b){return a.price-b.price;},desc:function(a,b){return b.price-a.price;}}[f.sort];
+      if(min&&d.price<min)return false;if(max&&d.price>max)return false;
+      if(size&&!(d.size&&d.size>=size))return false;
+      if(f.hassize&&!d.size)return false;
+      if(f.avail&&d.available&&d.available>f.avail)return false;
+      if(f.unseen&&us.seen)return false;if(f.fav&&!us.fav)return false;
+      if(f.furn&&!d.furnished)return false;if(f.bills&&!d.bills)return false;
+      if(dist){var k=km(d);if(k==null||k>dist)return false;}
+      if(q&&((d.address||"")+" "+(d.agent||"")+" "+(us.note||"")+" "+d.id+" "+(d.summary||"")+" "+(d.features||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;return true;});
+    var c={recent:function(a,b){return (b.listed||"").localeCompare(a.listed||"")||a.price-b.price;},asc:function(a,b){return a.price-b.price;},desc:function(a,b){return b.price-a.price;},
+      near:function(a,b){return (km(a)==null?1e9:km(a))-(km(b)==null?1e9:km(b));},size:function(a,b){return (b.size||0)-(a.size||0);},ppsf:function(a,b){return (a.size?a.price/a.size:1e9)-(b.size?b.price/b.size:1e9);}}[f.sort];
     return r.sort(c);}
   function strip(){var act=list().filter(function(d){return d.state==="active"&&!DEAD[u(d.id).status||"new"];});
     var seg=act.filter(function(d){var s=u(d.id).status;return s==="short"||s==="contacted"||s==="viewing";}).length;
@@ -162,6 +208,10 @@ textarea{resize:vertical;min-height:64px}
     badges.push(h("span",{class:"chip kind"},d.type==="studio"?"Estudio":"1 dormitorio"));
     badges.push(h("span",{class:"chip kind"},zname(d.zone)));
     if(d.coliving)badges.push(h("span",{class:"chip kind"},"Co-living"));
+    if(d.furnished)badges.push(h("span",{class:"chip kind"},"Amueblado"));
+    if(d.bills)badges.push(h("span",{class:"chip kind"},"Facturas incl."));
+    if(!us.seen&&!gone)badges.push(h("span",{class:"chip unseen"},"Sin ver"));
+    var kd=km(d);
     var sel=h("select",{"aria-label":"Estado de "+d.address,onchange:function(e){u(d.id).status=e.target.value;save();render();}},
       Object.keys(STATUS).map(function(k){return h("option",{value:k},STATUS[k]);}));sel.value=s;
     var nt=h("textarea",{"aria-label":"Nota",placeholder:"Nota: contacto, visita, dudas…",onchange:function(e){u(d.id).note=e.target.value.trim();save();}});nt.value=us.note||"";
@@ -170,17 +220,46 @@ textarea{resize:vertical;min-height:64px}
       h("div",{class:"price"},h("div",{class:"pcm"},gbp(d.price),h("small",null,"/mes")),h("div",{class:"pw"},gbp(d.price*12/52)+" a la semana"),
         d.prev_price?h("div",{class:"was"},"antes ",h("s",null,gbp(d.prev_price)),d.reduced_on?" · "+dmy(d.reduced_on):""):null),
       h("div",{class:"main"},h("h3",{class:"addr"},d.address),h("div",{class:"badges"},badges),
-        h("p",{class:"meta"},d.agent?h("span",null,d.agent):null,d.listed?h("span",null,"Publicado "+dmy(d.listed)):null,h("span",null,"Detectado "+dmy(d.first_seen)),h("span",null,"#"+d.id)),
-        d.summary?h("p",{class:"sum"},d.summary):null,h("div",{class:"note"},nt)),
-      h("div",{class:"ctl"},sel,h("a",{class:"btn small",href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗")));}
-  function render(){strip();var L=$("list"),r=visible();L.textContent="";
-    if(!r.length){L.appendChild(h("div",{class:"empty"},list().length?"Ningún anuncio con estos filtros.":"Aún no hay anuncios guardados."));$("count").textContent="";return;}
-    r.forEach(function(d){L.appendChild(row(d));});$("count").textContent="Mostrando "+r.length+" de "+list().length+" anuncios";}
+        h("p",{class:"meta"},kd!=null?h("span",{class:"dist"},kd.toFixed(1).replace(".",",")+" km de tu punto"):null,d.size?h("span",null,d.size+" sq ft ("+Math.round(d.size/10.764)+" m²)"):null,d.available?h("span",null,"Disponible "+dmy(d.available)):null,d.agent?h("span",null,d.agent):null,d.listed?h("span",null,"Publicado "+dmy(d.listed)):null,h("span",null,"Detectado "+dmy(d.first_seen)),h("span",null,"#"+d.id)),
+        d.features&&d.features.length?h("p",{class:"sum"},d.features.join(" · ")):null,d.summary&&!(d.features&&d.features.length)?h("p",{class:"sum"},d.summary):null,h("div",{class:"note"},nt)),
+      h("div",{class:"ctl"},h("div",null,h("button",{class:"star"+(us.fav?" on":""),type:"button","aria-pressed":us.fav?"true":"false","aria-label":"Favorito",onclick:function(){us.fav=!us.fav;save();render();}},us.fav?"★":"☆"),h("button",{class:"btn small",type:"button",onclick:function(){us.seen=!us.seen;save();render();}},us.seen?"Marcar sin ver":"Marcar visto")),sel,h("a",{class:"btn small",href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗")));}
+  var COL={"new":"#1b5f8c",short:"#1d7549",contacted:"#9a5a06",viewing:"#1d7549",discarded:"#888"};
+  function drawMap(r){
+    var el=$("map");
+    if(typeof L==="undefined"){el.textContent="No se pudo cargar el mapa.";return;}
+    if(!map){map=L.map("map");L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);
+      map.on("click",function(e){if(!pickMode)return;pt={lat:e.latlng.lat,lng:e.latlng.lng};savePt();pickMode=false;$("b-point").textContent="Fijar mi punto en el mapa";render();});
+      map.setView([51.505,-0.12],11);}
+    if(layer)layer.remove();layer=L.layerGroup().addTo(map);var pts=[];
+    r.forEach(function(d){if(d.lat==null||d.lng==null)return;var us=u(d.id);
+      var m=L.circleMarker([d.lat,d.lng],{radius:us.fav?9:7,color:us.fav?"#d99a00":"#fff",weight:2,fillColor:COL[us.status||"new"]||"#1b5f8c",fillOpacity:.9}).addTo(layer);
+      var pop=h("div",null,h("strong",null,gbp(d.price)+"/mes"),h("br"),d.address,h("br"),(d.type==="studio"?"Estudio":"1 dormitorio")+(d.size?" · "+d.size+" sq ft":""),h("br"),
+        h("a",{href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗"));
+      m.bindPopup(pop);pts.push([d.lat,d.lng]);});
+    if(pt){L.marker([pt.lat,pt.lng]).addTo(layer).bindPopup("Mi punto");pts.push([pt.lat,pt.lng]);}
+    setTimeout(function(){map.invalidateSize();if(pts.length&&!pickMode)map.fitBounds(pts,{padding:[30,30],maxZoom:15});},50);}
+  function render(){strip();var L2=$("list"),r=visible();L2.textContent="";
+    $("pointinfo").textContent=pt?"Punto fijado ("+pt.lat.toFixed(4)+", "+pt.lng.toFixed(4)+")":"Sin punto: pulsa «Fijar mi punto» y haz clic en el mapa.";
+    $("map").hidden=view!=="map";L2.hidden=view==="map";
+    $("t-list").setAttribute("aria-pressed",String(view==="list"));$("t-map").setAttribute("aria-pressed",String(view==="map"));
+    var n=r.length;$("count").textContent=n?"Mostrando "+n+" de "+list().length+" anuncios":"";
+    if(view==="map"){drawMap(r);return;}
+    if(!n){L2.appendChild(h("div",{class:"empty"},list().length?"Ningún anuncio con estos filtros.":"Aún no hay anuncios guardados."));return;}
+    r.forEach(function(d){L2.appendChild(row(d));});}
   function fill(){var z=$("f-zone");zones.forEach(function(x){z.appendChild(h("option",{value:x.id},x.name));});
     var fs=$("f-status");[["active","Activos"],["all","Todos"],["gone","Retirados"]].concat(Object.keys(STATUS).map(function(k){return [k,STATUS[k]];}))
       .forEach(function(x){fs.appendChild(h("option",{value:x[0]},x[1]));});fs.value="active";}
-  function bind(){var m={"f-q":"q","f-zone":"zone","f-type":"type","f-status":"status","f-max":"max","f-sort":"sort"};
-    Object.keys(m).forEach(function(id){$(id).addEventListener(id==="f-q"||id==="f-max"?"input":"change",function(e){f[m[id]]=e.target.value;render();});});}
+  function bind(){var m={"f-q":"q","f-zone":"zone","f-type":"type","f-status":"status","f-min":"min","f-max":"max","f-size":"size","f-avail":"avail","f-dist":"dist","f-sort":"sort"};
+    Object.keys(m).forEach(function(id){var t=$(id).tagName==="INPUT"&&$(id).type!=="date"?"input":"change";$(id).addEventListener(t,function(e){f[m[id]]=e.target.value;render();});});
+    var c={"c-unseen":"unseen","c-fav":"fav","c-furn":"furn","c-bills":"bills","c-size":"hassize"};
+    Object.keys(c).forEach(function(id){$(id).addEventListener("change",function(e){f[c[id]]=e.target.checked;render();});});
+    $("t-list").addEventListener("click",function(){view="list";pickMode=false;render();});
+    $("t-map").addEventListener("click",function(){view="map";render();});
+    $("b-seen").addEventListener("click",function(){visible().forEach(function(d){u(d.id).seen=true;});save();render();});
+    $("b-point").addEventListener("click",function(){view="map";pickMode=true;$("b-point").textContent="Haz clic en el mapa…";render();});
+    $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
+      ["f-q","f-min","f-max","f-size","f-avail","f-dist"].forEach(function(i){$(i).value="";});["f-zone","f-type"].forEach(function(i){$(i).value="";});
+      $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
   function get(p){return fetch(p,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(p);return r.json();});}
   load();
   Promise.all([get("data/listings.json"),get("data/status.json"),get("data/zones.json")]).then(function(r){

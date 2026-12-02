@@ -90,7 +90,26 @@ def normalise(p, zone):
         return "habitación"
     kind = "studio" if (beds == 0 or "studio" in text.lower()) else "1bed"
     upd = p.get("listingUpdate") or {}
+    loc = p.get("location") or {}
+    size = None
+    ds = str(p.get("displaySize") or "")
+    m = re.search(r"([\d,\.]+)\s*sq\.?\s*(ft|m)", ds, re.I)
+    if m:
+        try:
+            v = float(m.group(1).replace(",", ""))
+            size = round(v * 10.764) if m.group(2).lower() == "m" else round(v)
+        except ValueError:
+            size = None
+    feats = [str(x) for x in (p.get("keyFeatures") or []) if x][:6]
+    alltext = (text + " " + " ".join(feats)).lower()
     return {
+        "lat": loc.get("latitude"),
+        "lng": loc.get("longitude"),
+        "size": size,
+        "available": str(p.get("letAvailableDate") or "")[:10],
+        "features": feats,
+        "furnished": ("furnished" in alltext and "unfurnished" not in alltext and "part-furnished" not in alltext),
+        "bills": bool(re.search(r"bills? included|all bills|inclusive of bills", alltext)),
         "id": str(p["id"]),
         "zone": zone["id"],
         "address": p.get("displayAddress") or "",
@@ -164,7 +183,7 @@ def main():
                     status["reduced"].append(lid)
                 elif r["price"] > old["price"]:
                     old["prev_price"], old["reduced_on"] = None, None
-                for k in ("address", "price", "type", "subtype", "agent", "summary", "listed", "coliving", "image", "update_reason"):
+                for k in ("address", "price", "type", "subtype", "agent", "summary", "listed", "coliving", "image", "update_reason", "lat", "lng", "size", "available", "features", "furnished", "bills"):
                     old[k] = r[k]
                 old["last_seen"], old["state"] = today, "active"
         # retirados: solo si el escaneo ha encontrado al menos el 70 % de lo conocido
