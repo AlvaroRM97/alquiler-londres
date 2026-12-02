@@ -1,0 +1,26 @@
+[
+ {
+  "id": "canary-wharf",
+  "name": "Canary Wharf",
+  "note": "",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85362&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "battersea",
+  "name": "Battersea",
+  "note": "Cerca de Battersea Park",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87492&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "primrose-hill",
+  "name": "Primrose Hill",
+  "note": "Encima de Regent's Park",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?sortType=6&areaSizeUnit=sqft&channel=RENT&index=0&locationIdentifier=USERDEFINEDAREA%5E%7B%22polylines%22%3A%22uwqyH%7C%7E%5E%7EIrjAjFdX%7EFvIhEdBjLdAtGuA%7EMgJtJcV%7EC%7Dj%40u%40c%5EuI%7Db%40_PiRiH%7DSaNgJ_Ua%40iCpG_Jvn%40%3FjLrDnM_%40O%22%7D&transactionType=LETTING&maxBedrooms=1&maxPrice=2500&includeLetAgreed=false"
+ },
+ {
+  "id": "dalston-hackney",
+  "name": "Dalston (Hackney)",
+  "note": "Falta el enlace de la búsqueda",
+  "url": ""
+ }
+]
