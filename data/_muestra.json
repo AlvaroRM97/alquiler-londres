@@ -7,21 +7,21 @@
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95737398",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95160477",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "Foxtons, Chiswick",
-   "branchId": 15951,
-   "branchLandingPageUrl": "/estate-agents/agent/Foxtons/Chiswick-15951.html",
-   "branchName": "Chiswick",
-   "brandPlusLogoURI": "/partner-logo/4155-PRODUCTS_LOGO-1766060910.jpeg",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/4155-PRODUCTS_LOGO-1766060910.jpeg",
-   "brandTradingName": "Foxtons",
+   "branchDisplayName": "Kinleigh Folkard & Hayward - Lettings, Hammersmith",
+   "branchId": 57934,
+   "branchLandingPageUrl": "/estate-agents/agent/Kinleigh-Folkard-and-Hayward---Lettings/Hammersmith-57934.html",
+   "branchName": "Hammersmith",
+   "brandPlusLogoURI": "/partner-logo/43105061-PRODUCTS_LOGO-1770220787963.png",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/43105061-PRODUCTS_LOGO-1770220787963.png",
+   "brandTradingName": "Kinleigh Folkard & Hayward - Lettings",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3840 3991",
+   "contactTelephone": "020 3834 8610",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -33,14 +33,14 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": "#017163",
+   "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-03-26T17:39:16Z"
+   "updateDate": "2026-06-10T12:41:23Z"
   },
   "development": false,
-  "displayAddress": "Kings Court, Hammersmith, London, W6",
-  "displaySize": "345 sq. ft.",
+  "displayAddress": "Hamlet Gardens, Ravenscourt Park, London, W6",
+  "displaySize": "360 sq. ft.",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -49,95 +49,100 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": true,
   "feesApply": true,
-  "feesApplyText": "<p><b>Deposit:</b> £1,904</p><h2>Other fees</h2><p><b>Contract variation, novation, amendment or change of occupant at the tenant's request within an existing tenancy:</b> £50.</p><p><b>Default fee of interest on late rent:</b> 3% above Bank of England base rate applicable if rent is more than 14 days overdue.</p><p><b>Default fee for lost keys or other respective security devices:</b> actual cost of replacement.</p><h2>Fees for non-Assured Shorthold Tenancies / non-Licences</h2><p><b>Tenant fee:</b> £250.00 per person.</p><p>This is fixed-cost fee that can cover a variety of works depending on the individual circumstances of each tenancy, including but not limited to conducting viewings, negotiating the tenancy, verifying references, undertaking Right to Rent checks (if applicable) and drawing up contracts. It is charged on a per individual basis - not per tenancy. The charge will not exceed £250.00 inc VAT per individual and will only be applied to the first four individuals entering into the tenancy where there are more than four individuals taking occupation of the property. The charge will not exceed this sum unless you request or cause one of the specific additional services or fees set out elsewhere in this document.</p><h2>Tenant protection</h2><p>Foxtons' Client Money Protection Scheme is provided by Propertymark. Foxtons is a member of The Property Ombudsman Redress Scheme and subject to its codes of practice and redress scheme.</p>",
-  "firstVisibleDate": "2026-11-23T08:23:05Z",
-  "formattedBranchName": " by Foxtons, Chiswick",
+  "feesApplyText": null,
+  "firstVisibleDate": "2026-11-05T15:01:45Z",
+  "formattedBranchName": " by Kinleigh Folkard & Hayward - Lettings, Hammersmith",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "Featured Property",
   "hidden": false,
-  "id": 95737398,
+  "id": 95160477,
   "images": [
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
-    "url": "property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146.jpeg"
+    "caption": "Picture No. 08",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d_max_476x317.jpeg",
+    "url": "property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526_max_476x317.jpeg",
-    "url": "property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526.jpeg"
+    "caption": "Picture No. 12",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/41717051b/95160477/41717051b75ff2327209f3f664999a07_max_476x317.jpeg",
+    "url": "property-photo/41717051b/95160477/41717051b75ff2327209f3f664999a07.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed_max_476x317.jpeg",
-    "url": "property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed.jpeg"
+    "caption": "Picture No. 11",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/69abeae18/95160477/69abeae18787f8eeaf60599b2662365f_max_476x317.jpeg",
+    "url": "property-photo/69abeae18/95160477/69abeae18787f8eeaf60599b2662365f.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145_max_476x317.jpeg",
-    "url": "property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145.jpeg"
+    "caption": "Picture No. 14",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e59016d39/95160477/e59016d39c93a35df5b14fd18337e3e1_max_476x317.jpeg",
+    "url": "property-photo/e59016d39/95160477/e59016d39c93a35df5b14fd18337e3e1.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078_max_476x317.jpeg",
-    "url": "property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078.jpeg"
+    "caption": "Picture No. 10",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5f2393d6/95160477/b5f2393d6fefc51e7096ac864c30cc70_max_476x317.jpeg",
+    "url": "property-photo/b5f2393d6/95160477/b5f2393d6fefc51e7096ac864c30cc70.jpeg"
+   },
+   {
+    "caption": "Picture No. 15",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/269a2f187/95160477/269a2f18782082ecf62475f376f9fca2_max_476x317.jpeg",
+    "url": "property-photo/269a2f187/95160477/269a2f18782082ecf62475f376f9fca2.jpeg"
+   },
+   {
+    "caption": "Picture No. 13",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dccdbbeed/95160477/dccdbbeed405d402cadc33f961c8daeb_max_476x317.jpeg",
+    "url": "property-photo/dccdbbeed/95160477/dccdbbeed405d402cadc33f961c8daeb.jpeg"
    }
   ],
   "isRecent": true,
   "keyFeatures": [
    {
-    "description": "Charming one bedroom fifth floor flat",
-    "htmlDescription": "Charming one bedroom fifth floor flat",
+    "description": "1 bedroom",
+    "htmlDescription": "1 bedroom",
     "order": 1
    },
    {
-    "description": "Well proportioned throughout",
-    "htmlDescription": "Well proportioned throughout",
+    "description": "1 bathroom",
+    "htmlDescription": "1 bathroom",
     "order": 2
    },
    {
-    "description": "Generous reception room with space to dine",
-    "htmlDescription": "Generous reception room with space to dine",
+    "description": "5th Floor",
+    "htmlDescription": "5th Floor",
     "order": 3
    },
    {
-    "description": "Smart integrated kitchen",
-    "htmlDescription": "Smart integrated kitchen",
+    "description": "Lift",
+    "htmlDescription": "Lift",
     "order": 4
    },
    {
-    "description": "Good-sized double bedroom",
-    "htmlDescription": "Good-sized double bedroom",
+    "description": "Unfurnished",
+    "htmlDescription": "Unfurnished",
     "order": 5
    },
    {
-    "description": "Sizeable white suite bathroom",
-    "htmlDescription": "Sizeable white suite bathroom",
+    "description": "EPC Rating C",
+    "htmlDescription": "EPC Rating C",
     "order": 6
-   },
-   {
-    "description": "Fantastic location in Hammersmith",
-    "htmlDescription": "Fantastic location in Hammersmith",
-    "order": 7
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": null,
+  "letAvailableDate": "2026-12-14T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-01T13:31:28Z",
+   "listingUpdateDate": "2026-12-01T13:40:23Z",
    "listingUpdateReason": "price_reduced"
   },
   "location": {
-   "latitude": 51.49414,
-   "longitude": -0.24127
+   "latitude": 51.494138,
+   "longitude": -0.241253
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
   "numberOfFloorplans": 1,
-  "numberOfImages": 5,
+  "numberOfImages": 7,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
@@ -165,37 +170,47 @@
   "propertyImages": {
    "images": [
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
-     "url": "property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146.jpeg"
+     "caption": "Picture No. 08",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d_max_476x317.jpeg",
+     "url": "property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526_max_476x317.jpeg",
-     "url": "property-photo/1605ec51c/95737398/1605ec51ca8f2497a8c9af2bbeadd526.jpeg"
+     "caption": "Picture No. 12",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/41717051b/95160477/41717051b75ff2327209f3f664999a07_max_476x317.jpeg",
+     "url": "property-photo/41717051b/95160477/41717051b75ff2327209f3f664999a07.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed_max_476x317.jpeg",
-     "url": "property-photo/83f8e3289/95737398/83f8e3289165226975f3deeebce906ed.jpeg"
+     "caption": "Picture No. 11",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/69abeae18/95160477/69abeae18787f8eeaf60599b2662365f_max_476x317.jpeg",
+     "url": "property-photo/69abeae18/95160477/69abeae18787f8eeaf60599b2662365f.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145_max_476x317.jpeg",
-     "url": "property-photo/dc89624d6/95737398/dc89624d6fcf2d49c3da4f33a827d145.jpeg"
+     "caption": "Picture No. 14",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e59016d39/95160477/e59016d39c93a35df5b14fd18337e3e1_max_476x317.jpeg",
+     "url": "property-photo/e59016d39/95160477/e59016d39c93a35df5b14fd18337e3e1.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078_max_476x317.jpeg",
-     "url": "property-photo/7c7a7c23c/95737398/7c7a7c23cebc49cd1ab778087b236078.jpeg"
+     "caption": "Picture No. 10",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b5f2393d6/95160477/b5f2393d6fefc51e7096ac864c30cc70_max_476x317.jpeg",
+     "url": "property-photo/b5f2393d6/95160477/b5f2393d6fefc51e7096ac864c30cc70.jpeg"
+    },
+    {
+     "caption": "Picture No. 15",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/269a2f187/95160477/269a2f18782082ecf62475f376f9fca2_max_476x317.jpeg",
+     "url": "property-photo/269a2f187/95160477/269a2f18782082ecf62475f376f9fca2.jpeg"
+    },
+    {
+     "caption": "Picture No. 13",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dccdbbeed/95160477/dccdbbeed405d402cadc33f961c8daeb_max_476x317.jpeg",
+     "url": "property-photo/dccdbbeed/95160477/dccdbbeed405d402cadc33f961c8daeb.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/533d80475/95737398/533d80475b55e548fe552db25fa4e146_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/14cf8781f/95160477/14cf8781f7639287ae5e0a23a74d185d_max_296x197.jpeg"
   },
   "propertySubType": "Flat",
   "propertyTypeFullDescription": "1 bedroom flat",
-  "propertyUrl": "/properties/95737398#/?channel=RES_LET",
+  "propertyUrl": "/properties/95160477#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -205,14 +220,14 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "ZERO DEPOSIT AVAILABLE. LONG LET. This fantastic one bedroom flat offers stylish accommodation and a superb location within a popular portered mansion block building in the heart of Hammersmith.",
+  "summary": "This exceptional one-bedroom apartment is elegantly positioned within a prestigious purpose-built development, moments from the open green spaces of Ravenscourt Park and the highly desirable Stamford Brook area.",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-02T03:10:08Z"
+  "updateDate": "2026-12-01T13:40:24Z"
  },
  {
   "addedOrReduced": "Added today",
