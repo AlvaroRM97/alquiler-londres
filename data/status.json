@@ -1,22 +1,27 @@
 {
  "gone": [],
- "new": [],
+ "new": [
+  "96091629",
+  "96091908",
+  "96091758",
+  "96090795"
+ ],
  "reduced": [],
- "updated": "2026-12-02T16:39+00:00",
+ "updated": "2026-12-02T16:58+00:00",
  "zones": {
   "battersea": {
-   "kept": 108,
+   "kept": 109,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 114
+   "total_rightmove": 115
   },
   "canary-wharf": {
-   "kept": 236,
+   "kept": 239,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 11,
-   "total_rightmove": 256
+   "total_rightmove": 259
   },
   "dalston-hackney": {
    "kept": 39,
