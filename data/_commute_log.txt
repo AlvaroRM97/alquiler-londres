@@ -1,3 +1,1 @@
-HTTP 503 https://api.tfl.gov.uk/Journey/JourneyResults/51.49782,-0.02070/to/51.50820,-0.12350?date=20261203&time=0830&timeIs=Arriving&journeyPreferen
-HTTP 503 https://api.tfl.gov.uk/Journey/JourneyResults/51.49782,-0.02070/to/51.50820,-0.12350?date=20261203&time=0830&timeIs=Arriving&journeyPreferen
-HTTP 404 https://api.tfl.gov.uk/Journey/JourneyResults/51.50070,-0.01020/to/51.50820,-0.12350?date=20261203&time=0830&timeIs=Arriving&journeyPreferen
+

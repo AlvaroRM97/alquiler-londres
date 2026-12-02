@@ -4778,6 +4778,21 @@
    "walk": 20
   }
  },
+ "95745642": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 38,
+   "walk": 17
+  }
+ },
  "95749908": {
   "at": "2026-12-02",
   "bike": {
@@ -7766,6 +7781,142 @@
    ],
    "min": 37,
    "walk": 20
+  }
+ },
+ "96093813": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Boat RB6"
+   ],
+   "min": 43,
+   "walk": 11
+  }
+ },
+ "96094935": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 40,
+   "walk": 24
+  }
+ },
+ "96095589": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 237",
+    "District"
+   ],
+   "min": 43,
+   "walk": 10
+  }
+ },
+ "96095727": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 67",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 41,
+   "walk": 10
+  }
+ },
+ "96095787": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 23
+  }
+ },
+ "96095790": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 23
+  }
+ },
+ "96095796": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 23
+  }
+ },
+ "96096159": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96096162": {
+  "at": "2026-12-02",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
   }
  }
 }
