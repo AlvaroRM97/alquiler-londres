@@ -22,5 +22,11 @@
   "name": "Dalston (Hackney)",
   "note": "Falta el enlace de la búsqueda",
   "url": ""
+ },
+ {
+  "id": "hammersmith",
+  "name": "Hammersmith",
+  "note": "West London",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85329&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
  }
 ]
