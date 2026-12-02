@@ -99,8 +99,8 @@ textarea{resize:vertical;min-height:64px}
     <div class="field"><label for="f-max">Máx. £/mes</label><input id="f-max" type="number" inputmode="numeric" min="0" step="50" placeholder="2500"></div>
     <div class="field"><label for="f-size">Tamaño mín. (sq ft)</label><input id="f-size" type="number" inputmode="numeric" min="0" step="25" placeholder="p. ej. 350"></div>
     <div class="field"><label for="f-avail">Disponible antes de</label><input id="f-avail" type="date"></div>
-    <div class="field"><label for="f-dist">A menos de (km) de mi punto</label><input id="f-dist" type="number" inputmode="decimal" min="0" step="0.5" placeholder="p. ej. 2"></div>
-    <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option><option value="near">Más cerca de mi punto</option><option value="size">Más grandes primero</option><option value="ppsf">Menor precio por sq ft</option></select></div>
+    <div class="field"><label for="f-dist">A menos de (km) del punto</label><input id="f-dist" type="number" inputmode="decimal" min="0" step="0.5" placeholder="p. ej. 2"></div>
+    <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option><option value="near">Más cerca del punto (oficina)</option><option value="size">Más grandes primero</option><option value="ppsf">Menor precio por sq ft</option></select></div>
   </section>
   <div class="checks" id="checks">
     <label><input type="checkbox" id="c-unseen"> Solo sin ver</label>
@@ -115,7 +115,8 @@ textarea{resize:vertical;min-height:64px}
       <button class="btn small tab" id="t-map" type="button" aria-pressed="false">Mapa</button>
     </div>
     <button class="btn small" id="b-seen" type="button">Marcar visibles como vistos</button>
-    <button class="btn small" id="b-point" type="button">Fijar mi punto en el mapa</button>
+    <button class="btn small" id="b-point" type="button">Fijar otro punto en el mapa</button>
+    <button class="btn small" id="b-office" type="button">Usar mi oficina</button>
     <button class="btn small" id="b-clear" type="button">Quitar filtros</button>
     <span class="pointinfo" id="pointinfo"></span>
   </div>
@@ -135,7 +136,7 @@ textarea{resize:vertical;min-height:64px}
   var DEAD={discarded:1}, KEY="alq-estado-v1";
   var data={}, zones=[], st=null, user={}, view="list", map=null, layer=null, pickMode=false, pt=null;
   var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
-  var PTKEY="alq-punto-v1";
+  var PTKEY="alq-punto-v1", OFFICE={lat:51.5082,lng:-0.1235,office:true};
   var repo=(function(){var m=location.hostname.match(/^([^.]+)\.github\.io$/),p=location.pathname.split("/")[1];return m&&p?{owner:m[1],name:p}:null;})();
   function $(i){return document.getElementById(i);}
   function h(t,a){var e=document.createElement(t),k,v,kids=[].slice.call(arguments,2);a=a||{};
@@ -144,7 +145,7 @@ textarea{resize:vertical;min-height:64px}
   function gbp(n){return "£"+Math.round(n).toLocaleString("en-GB");}
   function dmy(s){if(!s)return "";var p=s.slice(0,10).split("-");return p[2]+"/"+p[1]+"/"+p[0];}
   function ageDays(s){if(!s)return null;var a=new Date(s.slice(0,10)+"T00:00:00"),b=new Date();b.setHours(0,0,0,0);return Math.round((b-a)/864e5);}
-  function load(){try{user=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){user={};}try{pt=JSON.parse(localStorage.getItem(PTKEY)||"null");}catch(e){pt=null;}}
+  function load(){try{user=JSON.parse(localStorage.getItem(KEY)||"{}")||{};}catch(e){user={};}try{pt=JSON.parse(localStorage.getItem(PTKEY)||"null");}catch(e){pt=null;}if(!pt)pt=OFFICE;}
   function savePt(){try{localStorage.setItem(PTKEY,JSON.stringify(pt));}catch(e){}}
   function km(d){if(!pt||d.lat==null||d.lng==null)return null;var R=6371,r=Math.PI/180,a=Math.sin((d.lat-pt.lat)*r/2),b=Math.sin((d.lng-pt.lng)*r/2);var x=a*a+Math.cos(pt.lat*r)*Math.cos(d.lat*r)*b*b;return 2*R*Math.asin(Math.sqrt(x));}
   function save(){try{localStorage.setItem(KEY,JSON.stringify(user));}catch(e){}}
@@ -220,7 +221,7 @@ textarea{resize:vertical;min-height:64px}
       h("div",{class:"price"},h("div",{class:"pcm"},gbp(d.price),h("small",null,"/mes")),h("div",{class:"pw"},gbp(d.price*12/52)+" a la semana"),
         d.prev_price?h("div",{class:"was"},"antes ",h("s",null,gbp(d.prev_price)),d.reduced_on?" · "+dmy(d.reduced_on):""):null),
       h("div",{class:"main"},h("h3",{class:"addr"},d.address),h("div",{class:"badges"},badges),
-        h("p",{class:"meta"},kd!=null?h("span",{class:"dist"},kd.toFixed(1).replace(".",",")+" km de tu punto"):null,d.size?h("span",null,d.size+" sq ft ("+Math.round(d.size/10.764)+" m²)"):null,d.available?h("span",null,"Disponible "+dmy(d.available)):null,d.agent?h("span",null,d.agent):null,d.listed?h("span",null,"Publicado "+dmy(d.listed)):null,h("span",null,"Detectado "+dmy(d.first_seen)),h("span",null,"#"+d.id)),
+        h("p",{class:"meta"},kd!=null?h("span",{class:"dist"},kd.toFixed(1).replace(".",",")+(pt.office?" km de la oficina":" km de tu punto")):null,d.size?h("span",null,d.size+" sq ft ("+Math.round(d.size/10.764)+" m²)"):null,d.available?h("span",null,"Disponible "+dmy(d.available)):null,d.agent?h("span",null,d.agent):null,d.listed?h("span",null,"Publicado "+dmy(d.listed)):null,h("span",null,"Detectado "+dmy(d.first_seen)),h("span",null,"#"+d.id)),
         d.features&&d.features.length?h("p",{class:"sum"},d.features.join(" · ")):null,d.summary&&!(d.features&&d.features.length)?h("p",{class:"sum"},d.summary):null,h("div",{class:"note"},nt)),
       h("div",{class:"ctl"},h("div",null,h("button",{class:"star"+(us.fav?" on":""),type:"button","aria-pressed":us.fav?"true":"false","aria-label":"Favorito",onclick:function(){us.fav=!us.fav;save();render();}},us.fav?"★":"☆"),h("button",{class:"btn small",type:"button",onclick:function(){us.seen=!us.seen;save();render();}},us.seen?"Marcar sin ver":"Marcar visto")),sel,h("a",{class:"btn small",href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗")));}
   var COL={"new":"#1b5f8c",short:"#1d7549",contacted:"#9a5a06",viewing:"#1d7549",discarded:"#888"};
@@ -228,7 +229,7 @@ textarea{resize:vertical;min-height:64px}
     var el=$("map");
     if(typeof L==="undefined"){el.textContent="No se pudo cargar el mapa.";return;}
     if(!map){map=L.map("map");L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:"© OpenStreetMap"}).addTo(map);
-      map.on("click",function(e){if(!pickMode)return;pt={lat:e.latlng.lat,lng:e.latlng.lng};savePt();pickMode=false;$("b-point").textContent="Fijar mi punto en el mapa";render();});
+      map.on("click",function(e){if(!pickMode)return;pt={lat:e.latlng.lat,lng:e.latlng.lng};savePt();pickMode=false;$("b-point").textContent="Fijar otro punto en el mapa";render();});
       map.setView([51.505,-0.12],11);}
     if(layer)layer.remove();layer=L.layerGroup().addTo(map);var pts=[];
     r.forEach(function(d){if(d.lat==null||d.lng==null)return;var us=u(d.id);
@@ -236,10 +237,10 @@ textarea{resize:vertical;min-height:64px}
       var pop=h("div",null,h("strong",null,gbp(d.price)+"/mes"),h("br"),d.address,h("br"),(d.type==="studio"?"Estudio":"1 dormitorio")+(d.size?" · "+d.size+" sq ft":""),h("br"),
         h("a",{href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗"));
       m.bindPopup(pop);pts.push([d.lat,d.lng]);});
-    if(pt){L.marker([pt.lat,pt.lng]).addTo(layer).bindPopup("Mi punto");pts.push([pt.lat,pt.lng]);}
+    if(pt){L.marker([pt.lat,pt.lng]).addTo(layer).bindPopup(pt.office?"Oficina: 1 Embankment Place":"Mi punto");pts.push([pt.lat,pt.lng]);}
     setTimeout(function(){map.invalidateSize();if(pts.length&&!pickMode)map.fitBounds(pts,{padding:[30,30],maxZoom:15});},50);}
   function render(){strip();var L2=$("list"),r=visible();L2.textContent="";
-    $("pointinfo").textContent=pt?"Punto fijado ("+pt.lat.toFixed(4)+", "+pt.lng.toFixed(4)+")":"Sin punto: pulsa «Fijar mi punto» y haz clic en el mapa.";
+    $("pointinfo").textContent=pt.office?"Punto: oficina (1 Embankment Place, WC2N 6RH)":"Punto fijado a mano ("+pt.lat.toFixed(4)+", "+pt.lng.toFixed(4)+")";
     $("map").hidden=view!=="map";L2.hidden=view==="map";
     $("t-list").setAttribute("aria-pressed",String(view==="list"));$("t-map").setAttribute("aria-pressed",String(view==="map"));
     var n=r.length;$("count").textContent=n?"Mostrando "+n+" de "+list().length+" anuncios":"";
@@ -257,6 +258,7 @@ textarea{resize:vertical;min-height:64px}
     $("t-map").addEventListener("click",function(){view="map";render();});
     $("b-seen").addEventListener("click",function(){visible().forEach(function(d){u(d.id).seen=true;});save();render();});
     $("b-point").addEventListener("click",function(){view="map";pickMode=true;$("b-point").textContent="Haz clic en el mapa…";render();});
+    $("b-office").addEventListener("click",function(){pt=OFFICE;try{localStorage.removeItem(PTKEY);}catch(e){}render();});
     $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
       ["f-q","f-min","f-max","f-size","f-avail","f-dist"].forEach(function(i){$(i).value="";});["f-zone","f-type"].forEach(function(i){$(i).value="";});
       $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
