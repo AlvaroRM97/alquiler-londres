@@ -1,0 +1,4 @@
+zona=85362 http=200 bytes=1462935 anuncios_en_html=40 next_data=1
+  titulo: <title>open-rightmove-assistant</title>
+zona=87492 http=200 bytes=1116030 anuncios_en_html=25 next_data=1
+  titulo: <title>open-rightmove-assistant</title>
