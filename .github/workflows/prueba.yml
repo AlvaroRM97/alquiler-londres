@@ -1,0 +1,32 @@
+name: Prueba de lectura de Rightmove
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/prueba.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer Rightmove
+        run: |
+          mkdir -p prueba
+          for z in 85362 87492; do
+            code=$(curl -sS -m 40 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36" -H "Accept-Language: en-GB,en;q=0.9" -o prueba/$z.html -w "%{http_code}" "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E$z&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0" || echo "ERR")
+            n=$(grep -o '"propertyUrl"' prueba/$z.html | wc -l)
+            nd=$(grep -c '__NEXT_DATA__' prueba/$z.html || true)
+            echo "zona=$z http=$code bytes=$(wc -c < prueba/$z.html) anuncios_en_html=$n next_data=$nd" | tee -a prueba/resultado.txt
+            title=$(grep -o '<title>[^<]*</title>' prueba/$z.html | head -1)
+            echo "  titulo: $title" | tee -a prueba/resultado.txt
+          done
+          rm -f prueba/*.html
+      - name: Guardar resultado
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add prueba/resultado.txt
+          git commit -m "Resultado de la prueba de lectura" || true
+          git push || true
