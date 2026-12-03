@@ -1,34 +1,39 @@
 {
  "gone": [
-  "95552052",
-  "95806356",
-  "95465178",
-  "95056815",
-  "95989014",
-  "95989017"
+  "95682918",
+  "96024375",
+  "96024459",
+  "96024558",
+  "96074970",
+  "95792673",
+  "95940681",
+  "95968572",
+  "164914616",
+  "164914634",
+  "164914637",
+  "164914649"
  ],
  "new": [
-  "96095787",
-  "96095790",
-  "96095796",
-  "96093813",
-  "96095727",
-  "96096162",
-  "96096159",
-  "96095589",
-  "96094935"
+  "96104802",
+  "96101073",
+  "96098583",
+  "96098286",
+  "96102360",
+  "96101910",
+  "96097158",
+  "96101079"
  ],
  "reduced": [
-  "92604036"
+  "92586297"
  ],
- "updated": "2026-12-02T19:37+00:00",
+ "updated": "2026-12-03T10:26+00:00",
  "zones": {
   "battersea": {
-   "kept": 109,
+   "kept": 108,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 115
+   "total_rightmove": 114
   },
   "canary-wharf": {
    "kept": 240,
@@ -38,25 +43,25 @@
    "total_rightmove": 260
   },
   "dalston-hackney": {
-   "kept": 40,
+   "kept": 39,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 46
+   "total_rightmove": 45
   },
   "hammersmith": {
-   "kept": 84,
+   "kept": 81,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 92
+   "total_rightmove": 89
   },
   "primrose-hill": {
-   "kept": 30,
+   "kept": 31,
    "name": "Primrose Hill",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 32
+   "total_rightmove": 33
   }
  }
 }
