@@ -7,7 +7,7 @@ on:
     inputs:
       zona:
         description: "Nombre de la zona"
-        default: "Dalston"
+        default: "Canada Water"
 permissions:
   contents: write
 jobs:
@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/resolver.py "${{ github.event.inputs.zona || 'Dalston' }}"
+      - run: python3 scripts/resolver.py "${{ github.event.inputs.zona || 'Canada Water' }}"
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
