@@ -3282,6 +3282,22 @@
    "walk": 20
   }
  },
+ "95385786": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 13
+  }
+ },
  "95385801": {
   "at": "2026-12-02",
   "bike": {
@@ -4083,6 +4099,21 @@
    ],
    "min": 49,
    "walk": 21
+  }
+ },
+ "95625384": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 41,
+   "walk": 24
   }
  },
  "95627364": {
@@ -8391,6 +8422,256 @@
    ],
    "min": 37,
    "walk": 20
+  }
+ },
+ "96117540": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 39,
+   "walk": 16
+  }
+ },
+ "96118173": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 45,
+   "walk": 22
+  }
+ },
+ "96119844": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96123333": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 88"
+   ],
+   "min": 36,
+   "walk": 13
+  }
+ },
+ "96123636": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 135",
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 47,
+   "walk": 19
+  }
+ },
+ "96124293": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 28
+  }
+ },
+ "96125868": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 25
+  }
+ },
+ "96126606": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 27
+  }
+ },
+ "96127182": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 149",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 40,
+   "walk": 10
+  }
+ },
+ "96127191": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 149",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 40,
+   "walk": 10
+  }
+ },
+ "96127653": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96127716": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96127848": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96130779": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 254",
+    "District"
+   ],
+   "min": 45,
+   "walk": 16
+  }
+ },
+ "96131355": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 277",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 45,
+   "walk": 11
+  }
+ },
+ "96133158": {
+  "at": "2026-12-03",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
   }
  }
 }
