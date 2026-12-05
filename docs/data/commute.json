@@ -9147,5 +9147,70 @@
    "min": 42,
    "walk": 11
   }
+ },
+ "96177675": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 47,
+   "walk": 14
+  }
+ },
+ "96177831": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 36
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 135",
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 44,
+   "walk": 22
+  }
+ },
+ "96178611": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 31,
+   "walk": 19
+  }
+ },
+ "96180075": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 67",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 41,
+   "walk": 11
+  }
  }
 }
