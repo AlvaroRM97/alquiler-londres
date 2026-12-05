@@ -9058,5 +9058,94 @@
    "min": 39,
    "walk": 22
   }
+ },
+ "96169476": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96171408": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 41,
+   "walk": 20
+  }
+ },
+ "96171411": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 41,
+   "walk": 20
+  }
+ },
+ "96171750": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96173811": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "District"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96173922": {
+  "at": "2026-12-05",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 42,
+   "walk": 11
+  }
  }
 }
