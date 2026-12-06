@@ -9242,5 +9242,22 @@
    "min": 42,
    "walk": 11
   }
+ },
+ "96184416": {
+  "at": "2026-12-06",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 67",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 41,
+   "walk": 10
+  }
  }
 }
