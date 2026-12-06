@@ -9212,5 +9212,35 @@
    "min": 41,
    "walk": 11
   }
+ },
+ "96181299": {
+  "at": "2026-12-06",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96183531": {
+  "at": "2026-12-06",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 42,
+   "walk": 11
+  }
  }
 }

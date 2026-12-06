@@ -1,29 +1,24 @@
 {
  "gone": [
-  "154101014",
-  "87174426",
-  "95149650",
-  "95150619",
-  "95949570",
-  "95217300"
+  "95951187",
+  "95956506",
+  "96052182",
+  "96131355",
+  "96169476"
  ],
  "new": [
-  "96177831",
-  "96177675",
-  "96178611",
-  "96180075"
+  "96183531",
+  "96181299"
  ],
- "reduced": [
-  "96008472"
- ],
- "updated": "2026-12-05T18:30+00:00",
+ "reduced": [],
+ "updated": "2026-12-06T08:37+00:00",
  "zones": {
   "battersea": {
-   "kept": 106,
+   "kept": 104,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 116
+   "total_rightmove": 114
   },
   "canada-water": {
    "kept": 15,
@@ -40,11 +35,11 @@
    "total_rightmove": 244
   },
   "dalston-hackney": {
-   "kept": 39,
+   "kept": 38,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 45
+   "total_rightmove": 44
   },
   "hammersmith": {
    "kept": 79,
