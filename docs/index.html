@@ -105,6 +105,7 @@ textarea{resize:vertical;min-height:64px}
   </section>
   <div class="checks" id="checks">
     <label><input type="checkbox" id="c-unseen"> Solo sin ver</label>
+    <label><input type="checkbox" id="c-red"> Solo rebajados ↓</label>
     <label><input type="checkbox" id="c-fav"> Solo favoritos ★</label>
     <label><input type="checkbox" id="c-furn"> Amueblado</label>
     <label><input type="checkbox" id="c-bills"> Facturas incluidas</label>
@@ -137,7 +138,7 @@ textarea{resize:vertical;min-height:64px}
   var STATUS={"new":"Sin revisar","short":"Preseleccionado","contacted":"Contactado","viewing":"Visita","discarded":"Descartado"};
   var DEAD={discarded:1}, KEY="alq-estado-v1";
   var data={}, com={}, zones=[], st=null, user={}, view="list", map=null, layer=null, pickMode=false, pt=null;
-  var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
+  var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
   var PTKEY="alq-punto-v1", OFFICE={lat:51.5082,lng:-0.1235,office:true};
   var repo=(function(){var m=location.hostname.match(/^([^.]+)\.github\.io$/),p=location.pathname.split("/")[1];return m&&p?{owner:m[1],name:p}:null;})();
   function $(i){return document.getElementById(i);}
@@ -194,7 +195,7 @@ textarea{resize:vertical;min-height:64px}
       if(size&&!(d.size&&d.size>=size))return false;
       if(f.hassize&&!d.size)return false;
       if(f.avail&&d.available&&d.available>f.avail)return false;
-      if(f.unseen&&us.seen)return false;if(f.fav&&!us.fav)return false;
+      if(f.unseen&&us.seen)return false;if(f.red&&!(d.prev_price&&d.prev_price>d.price))return false;if(f.fav&&!us.fav)return false;
       if(f.furn&&!d.furnished)return false;if(f.bills&&!d.bills)return false;
       if(dist){var k=km(d);if(k==null||k>dist)return false;}
       var tmax=Number(f.tmax)||0;if(tmax){var cm=com[d.id];if(!(cm&&cm.transit&&cm.transit.min<=tmax))return false;}
@@ -214,7 +215,7 @@ textarea{resize:vertical;min-height:64px}
     var badges=[];
     if(gone)badges.push(h("span",{class:"chip gone"},"Retirado "+dmy(d.gone_on)));
     if(!gone&&a!=null&&a<=3)badges.push(h("span",{class:"chip new"},"Nuevo"));
-    if(d.prev_price)badges.push(h("span",{class:"chip down"},"Rebajado"));
+    if(d.prev_price&&d.prev_price>d.price)badges.push(h("span",{class:"chip down"},"Rebajado −"+gbp(d.prev_price-d.price)+" ("+Math.round((d.prev_price-d.price)/d.prev_price*100)+"%)"));
     badges.push(h("span",{class:"chip kind"},d.type==="studio"?"Estudio":"1 dormitorio"));
     badges.push(h("span",{class:"chip kind"},zname(d.zone)));
     if(d.coliving)badges.push(h("span",{class:"chip kind"},"Co-living"));
@@ -261,16 +262,16 @@ textarea{resize:vertical;min-height:64px}
       .forEach(function(x){fs.appendChild(h("option",{value:x[0]},x[1]));});fs.value="active";}
   function bind(){var m={"f-q":"q","f-zone":"zone","f-type":"type","f-status":"status","f-min":"min","f-max":"max","f-size":"size","f-avail":"avail","f-dist":"dist","f-tmax":"tmax","f-sort":"sort"};
     Object.keys(m).forEach(function(id){var t=$(id).tagName==="INPUT"&&$(id).type!=="date"?"input":"change";$(id).addEventListener(t,function(e){f[m[id]]=e.target.value;render();});});
-    var c={"c-unseen":"unseen","c-fav":"fav","c-furn":"furn","c-bills":"bills","c-size":"hassize"};
+    var c={"c-unseen":"unseen","c-red":"red","c-fav":"fav","c-furn":"furn","c-bills":"bills","c-size":"hassize"};
     Object.keys(c).forEach(function(id){$(id).addEventListener("change",function(e){f[c[id]]=e.target.checked;render();});});
     $("t-list").addEventListener("click",function(){view="list";pickMode=false;render();});
     $("t-map").addEventListener("click",function(){view="map";render();});
     $("b-seen").addEventListener("click",function(){visible().forEach(function(d){u(d.id).seen=true;});save();render();});
     $("b-point").addEventListener("click",function(){view="map";pickMode=true;$("b-point").textContent="Haz clic en el mapa…";render();});
     $("b-office").addEventListener("click",function(){pt=OFFICE;try{localStorage.removeItem(PTKEY);}catch(e){}render();});
-    $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,fav:false,furn:false,bills:false,hassize:false};
+    $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
       ["f-q","f-min","f-max","f-size","f-avail","f-dist","f-tmax"].forEach(function(i){$(i).value="";});["f-zone","f-type"].forEach(function(i){$(i).value="";});
-      $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
+      $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-red","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
   function get(p){return fetch(p,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(p);return r.json();});}
   load();
   Promise.all([get("data/listings.json"),get("data/status.json"),get("data/zones.json"),get("data/commute.json").catch(function(){return {};})]).then(function(r){
