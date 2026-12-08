@@ -35,3 +35,4 @@ for url in ["https://www.rightmove.co.uk/property-to-rent/" + urllib.parse.quote
 open("data/_resolver.txt", "w", encoding="utf-8").write("\n\n".join(out) + "\n")
 print("\n\n".join(out))
 # 1796302399
+# 1796753767
