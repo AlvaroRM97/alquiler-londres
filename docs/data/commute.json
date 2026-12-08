@@ -108,6 +108,20 @@
    "walk": 21
   }
  },
+ "162622619": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 15
+  }
+ },
  "163553897": {
   "at": "2026-12-02",
   "bike": {
@@ -347,6 +361,21 @@
    "walk": 11
   }
  },
+ "172320731": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 37,
+   "walk": 26
+  }
+ },
  "174752021": {
   "at": "2026-12-02",
   "bike": {
@@ -455,6 +484,21 @@
    "walk": 19
   }
  },
+ "89262417": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 21
+  }
+ },
  "89696343": {
   "at": "2026-12-02",
   "bike": {
@@ -546,6 +590,35 @@
    "walk": 19
   }
  },
+ "91085562": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 30,
+   "walk": 12
+  }
+ },
+ "91117575": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 33,
+   "walk": 19
+  }
+ },
  "91138752": {
   "at": "2026-12-02",
   "bike": {
@@ -579,6 +652,21 @@
    "walk": 13
   }
  },
+ "91505550": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 70",
+    "Circle"
+   ],
+   "min": 40,
+   "walk": 15
+  }
+ },
  "91567233": {
   "at": "2026-12-02",
   "bike": {
@@ -610,6 +698,21 @@
    "walk": 20
   }
  },
+ "91632705": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
+  }
+ },
  "91696809": {
   "at": "2026-12-02",
   "bike": {
@@ -623,6 +726,21 @@
    ],
    "min": 41,
    "walk": 29
+  }
+ },
+ "91847469": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 24
   }
  },
  "91891134": {
@@ -654,6 +772,20 @@
    "walk": 20
   }
  },
+ "92098413": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
  "92124033": {
   "at": "2026-12-02",
   "bike": {
@@ -667,6 +799,20 @@
    ],
    "min": 46,
    "walk": 24
+  }
+ },
+ "92131920": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 15
   }
  },
  "92132175": {
@@ -716,6 +862,34 @@
    ],
    "min": 53,
    "walk": 18
+  }
+ },
+ "92579367": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "92579370": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 38,
+   "walk": 21
   }
  },
  "92585202": {
@@ -1080,6 +1254,21 @@
    "walk": 12
   }
  },
+ "93910194": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 21
+  }
+ },
  "93912078": {
   "at": "2026-12-03",
   "bike": {
@@ -1112,6 +1301,20 @@
   },
   "walk": null
  },
+ "93935043": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Bakerloo"
+   ],
+   "min": 33,
+   "walk": 22
+  }
+ },
  "94004514": {
   "at": "2026-12-02",
   "bike": {
@@ -1127,6 +1330,20 @@
    "walk": 21
   },
   "walk": null
+ },
+ "94025895": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 16
+  }
  },
  "94033689": {
   "at": "2026-12-02",
@@ -1158,6 +1375,20 @@
    "walk": 20
   }
  },
+ "94063752": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 15
+  }
+ },
  "94070832": {
   "at": "2026-12-02",
   "bike": {
@@ -1186,6 +1417,20 @@
    ],
    "min": 32,
    "walk": 20
+  }
+ },
+ "94096536": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 18
   }
  },
  "94104243": {
@@ -1381,6 +1626,20 @@
    "walk": 24
   },
   "walk": null
+ },
+ "94265598": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 31,
+   "walk": 14
+  }
  },
  "94273581": {
   "at": "2026-12-02",
@@ -1584,6 +1843,20 @@
    "walk": 21
   }
  },
+ "94386234": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 31,
+   "walk": 16
+  }
+ },
  "94396935": {
   "at": "2026-12-02",
   "bike": {
@@ -1616,6 +1889,20 @@
    "walk": 16
   }
  },
+ "94425738": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 21
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 15
+  }
+ },
  "94430835": {
   "at": "2026-12-02",
   "bike": {
@@ -1630,6 +1917,20 @@
    ],
    "min": 47,
    "walk": 21
+  }
+ },
+ "94431003": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
   }
  },
  "94438293": {
@@ -1723,6 +2024,35 @@
   },
   "walk": null
  },
+ "94495572": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
+  }
+ },
+ "94505928": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
+  }
+ },
  "94507626": {
   "at": "2026-12-02",
   "bike": {
@@ -1739,6 +2069,20 @@
    "walk": 11
   },
   "walk": null
+ },
+ "94516395": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 31,
+   "walk": 14
+  }
  },
  "94521057": {
   "at": "2026-12-02",
@@ -1785,6 +2129,34 @@
    "walk": 23
   },
   "walk": null
+ },
+ "94558167": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 14
+  }
+ },
+ "94558170": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 14
+  }
  },
  "94564755": {
   "at": "2026-12-02",
@@ -1894,6 +2266,20 @@
    ],
    "min": 38,
    "walk": 17
+  }
+ },
+ "94656456": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 30,
+   "walk": 12
   }
  },
  "94669293": {
@@ -2014,6 +2400,20 @@
    "walk": 18
   }
  },
+ "94807554": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 28,
+   "walk": 13
+  }
+ },
  "94829265": {
   "at": "2026-12-02",
   "bike": {
@@ -2042,6 +2442,20 @@
    ],
    "min": 42,
    "walk": 21
+  }
+ },
+ "94832763": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
   }
  },
  "94834608": {
@@ -2118,6 +2532,21 @@
    ],
    "min": 50,
    "walk": 16
+  }
+ },
+ "94888512": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 36,
+   "walk": 25
   }
  },
  "94891209": {
@@ -2261,6 +2690,20 @@
    "walk": 15
   }
  },
+ "95004069": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 30,
+   "walk": 13
+  }
+ },
  "95014842": {
   "at": "2026-12-02",
   "bike": {
@@ -2275,6 +2718,21 @@
    ],
    "min": 39,
    "walk": 26
+  }
+ },
+ "95028810": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 33,
+   "walk": 22
   }
  },
  "95032626": {
@@ -2324,6 +2782,21 @@
    "walk": 20
   }
  },
+ "95044281": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 36,
+   "walk": 25
+  }
+ },
  "95049765": {
   "at": "2026-12-02",
   "bike": {
@@ -2353,6 +2826,20 @@
    ],
    "min": 41,
    "walk": 20
+  }
+ },
+ "95053749": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
   }
  },
  "95056815": {
@@ -2525,6 +3012,20 @@
    "walk": 18
   }
  },
+ "95103345": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 29,
+   "walk": 12
+  }
+ },
  "95105616": {
   "at": "2026-12-02",
   "bike": {
@@ -2542,6 +3043,20 @@
    "walk": 10
   },
   "walk": null
+ },
+ "95106897": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 33,
+   "walk": 13
+  }
  },
  "95121702": {
   "at": "2026-12-02",
@@ -2663,6 +3178,20 @@
    "walk": 19
   },
   "walk": null
+ },
+ "95147208": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 31,
+   "walk": 13
+  }
  },
  "95149650": {
   "at": "2026-12-02",
@@ -3043,6 +3572,21 @@
    "walk": 25
   }
  },
+ "95275398": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Hammersmith & City",
+    "bus 88"
+   ],
+   "min": 40,
+   "walk": 12
+  }
+ },
  "95283909": {
   "at": "2026-12-02",
   "bike": {
@@ -3090,6 +3634,21 @@
   },
   "walk": null
  },
+ "95290716": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 32,
+   "walk": 21
+  }
+ },
  "95292786": {
   "at": "2026-12-02",
   "bike": {
@@ -3103,6 +3662,20 @@
    ],
    "min": 41,
    "walk": 29
+  }
+ },
+ "95311992": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 14
   }
  },
  "95316648": {
@@ -3119,6 +3692,20 @@
    ],
    "min": 38,
    "walk": 25
+  }
+ },
+ "95324589": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 29,
+   "walk": 12
   }
  },
  "95338056": {
@@ -3245,6 +3832,20 @@
    ],
    "min": 38,
    "walk": 26
+  }
+ },
+ "95368395": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 17
   }
  },
  "95368590": {
@@ -3417,6 +4018,20 @@
    "walk": 24
   }
  },
+ "95400186": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
  "95403468": {
   "at": "2026-12-02",
   "bike": {
@@ -3432,6 +4047,21 @@
    "walk": 18
   },
   "walk": null
+ },
+ "95404092": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 17
+  }
  },
  "95411058": {
   "at": "2026-12-02",
@@ -3492,6 +4122,20 @@
    ],
    "min": 40,
    "walk": 27
+  }
+ },
+ "95420313": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 16
   }
  },
  "95421348": {
@@ -3772,6 +4416,20 @@
    "walk": 18
   }
  },
+ "95518707": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 34,
+   "walk": 17
+  }
+ },
  "95522997": {
   "at": "2026-12-02",
   "bike": {
@@ -3783,6 +4441,20 @@
     "District"
    ],
    "min": 37,
+   "walk": 16
+  }
+ },
+ "95534424": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
    "walk": 16
   }
  },
@@ -3893,6 +4565,21 @@
    "walk": 26
   }
  },
+ "95552076": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 17
+  }
+ },
  "95553528": {
   "at": "2026-12-02",
   "bike": {
@@ -3942,6 +4629,20 @@
    "walk": 9
   },
   "walk": null
+ },
+ "95556732": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 15
+  }
  },
  "95556885": {
   "at": "2026-12-02",
@@ -4005,6 +4706,20 @@
    "walk": 23
   }
  },
+ "95569983": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 16
+  }
+ },
  "95570226": {
   "at": "2026-12-02",
   "bike": {
@@ -4017,6 +4732,21 @@
    ],
    "min": 44,
    "walk": 23
+  }
+ },
+ "95571012": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 21
   }
  },
  "95572179": {
@@ -4033,6 +4763,36 @@
    ],
    "min": 37,
    "walk": 21
+  }
+ },
+ "95575050": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 70",
+    "Circle"
+   ],
+   "min": 41,
+   "walk": 16
+  }
+ },
+ "95575941": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 70",
+    "Circle"
+   ],
+   "min": 41,
+   "walk": 16
   }
  },
  "95584665": {
@@ -4129,6 +4889,21 @@
    "walk": 21
   }
  },
+ "95615394": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 32,
+   "walk": 18
+  }
+ },
  "95625384": {
   "at": "2026-12-03",
   "bike": {
@@ -4173,6 +4948,20 @@
    ],
    "min": 38,
    "walk": 17
+  }
+ },
+ "95629746": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 33,
+   "walk": 13
   }
  },
  "95629758": {
@@ -4393,6 +5182,20 @@
    ],
    "min": 36,
    "walk": 23
+  }
+ },
+ "95656344": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 14
   }
  },
  "95657175": {
@@ -4685,6 +5488,20 @@
    "walk": 23
   }
  },
+ "95695872": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
  "95696235": {
   "at": "2026-12-02",
   "bike": {
@@ -4833,6 +5650,21 @@
   },
   "walk": null
  },
+ "95731914": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 38
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 38,
+   "walk": 18
+  }
+ },
  "95737398": {
   "at": "2026-12-02",
   "bike": {
@@ -4894,6 +5726,21 @@
    "walk": 9
   },
   "walk": null
+ },
+ "95741106": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 33,
+   "walk": 22
+  }
  },
  "95741307": {
   "at": "2026-12-02",
@@ -5654,6 +6501,35 @@
    "walk": 19
   }
  },
+ "95819616": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 33,
+   "walk": 13
+  }
+ },
+ "95820705": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 36,
+   "walk": 22
+  }
+ },
  "95827203": {
   "at": "2026-12-02",
   "bike": {
@@ -5699,6 +6575,21 @@
    "walk": 21
   },
   "walk": null
+ },
+ "95837358": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 24
+  }
  },
  "95837559": {
   "at": "2026-12-02",
@@ -5774,6 +6665,21 @@
    ],
    "min": 40,
    "walk": 10
+  }
+ },
+ "95845575": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 20
   }
  },
  "95845695": {
@@ -6047,6 +6953,21 @@
    "walk": 23
   }
  },
+ "95885496": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 24
+  }
+ },
  "95886147": {
   "at": "2026-12-02",
   "bike": {
@@ -6110,6 +7031,34 @@
    "walk": 26
   }
  },
+ "95888538": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
+ "95888748": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 17
+  }
+ },
  "95888967": {
   "at": "2026-12-02",
   "bike": {
@@ -6123,6 +7072,20 @@
    ],
    "min": 39,
    "walk": 27
+  }
+ },
+ "95911437": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 32,
+   "walk": 12
   }
  },
  "95920377": {
@@ -6829,6 +7792,20 @@
   },
   "walk": null
  },
+ "95988609": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
+  }
+ },
  "95989014": {
   "at": "2026-12-02",
   "bike": {
@@ -6996,6 +7973,21 @@
    "walk": 23
   }
  },
+ "96000495": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
+  }
+ },
  "96002178": {
   "at": "2026-12-02",
   "bike": {
@@ -7118,6 +8110,21 @@
    ],
    "min": 38,
    "walk": 25
+  }
+ },
+ "96009348": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 17
   }
  },
  "96011073": {
@@ -7971,6 +8978,35 @@
    "walk": 14
   }
  },
+ "96087804": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
+  }
+ },
+ "96088029": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 32,
+   "walk": 21
+  }
+ },
  "96088956": {
   "at": "2026-12-02",
   "bike": {
@@ -8235,6 +9271,21 @@
    "walk": 16
   }
  },
+ "96096969": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 20
+  }
+ },
  "96097158": {
   "at": "2026-12-03",
   "bike": {
@@ -8359,6 +9410,20 @@
    "walk": 26
   }
  },
+ "96107415": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 33,
+   "walk": 13
+  }
+ },
  "96108465": {
   "at": "2026-12-03",
   "bike": {
@@ -8423,6 +9488,35 @@
    "walk": 21
   }
  },
+ "96111471": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 31,
+   "walk": 14
+  }
+ },
+ "96112680": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
+  }
+ },
  "96114546": {
   "at": "2026-12-03",
   "bike": {
@@ -8435,6 +9529,21 @@
    ],
    "min": 28,
    "walk": 20
+  }
+ },
+ "96115311": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 38,
+   "walk": 27
   }
  },
  "96116775": {
@@ -8640,6 +9749,20 @@
    "walk": 22
   }
  },
+ "96127809": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
  "96127848": {
   "at": "2026-12-03",
   "bike": {
@@ -8686,6 +9809,35 @@
    ],
    "min": 45,
    "walk": 11
+  }
+ },
+ "96132600": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 32,
+   "walk": 15
+  }
+ },
+ "96132891": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 70",
+    "Circle"
+   ],
+   "min": 42,
+   "walk": 17
   }
  },
  "96133158": {
@@ -9039,6 +10191,21 @@
    "walk": 22
   }
  },
+ "96161025": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 33,
+   "walk": 22
+  }
+ },
  "96167892": {
   "at": "2026-12-04",
   "bike": {
@@ -9085,6 +10252,21 @@
    ],
    "min": 39,
    "walk": 22
+  }
+ },
+ "96169179": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
   }
  },
  "96169476": {
@@ -9224,6 +10406,20 @@
    "walk": 19
   }
  },
+ "96179571": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 33,
+   "walk": 13
+  }
+ },
  "96180075": {
   "at": "2026-12-05",
   "bike": {
@@ -9239,6 +10435,21 @@
    ],
    "min": 41,
    "walk": 11
+  }
+ },
+ "96180282": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 23
   }
  },
  "96181299": {
@@ -9857,6 +11068,21 @@
    "walk": 12
   }
  },
+ "96218457": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 38,
+   "walk": 24
+  }
+ },
  "96220074": {
   "at": "2026-12-07",
   "bike": {
@@ -9870,6 +11096,20 @@
    ],
    "min": 38,
    "walk": 17
+  }
+ },
+ "96221619": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
   }
  },
  "96223314": {
@@ -9966,6 +11206,21 @@
    "walk": 19
   }
  },
+ "96225153": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 70",
+    "Circle"
+   ],
+   "min": 39,
+   "walk": 14
+  }
+ },
  "96226671": {
   "at": "2026-12-07",
   "bike": {
@@ -10029,6 +11284,34 @@
    "walk": 22
   }
  },
+ "96228291": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
+ "96228564": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 34,
+   "walk": 11
+  }
+ },
  "96229521": {
   "at": "2026-12-08",
   "bike": {
@@ -10072,6 +11355,585 @@
    ],
    "min": 42,
    "walk": 11
+  }
+ },
+ "96240378": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 67",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 46,
+   "walk": 14
+  }
+ },
+ "96240822": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 67",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 41,
+   "walk": 10
+  }
+ },
+ "96240828": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 34,
+   "walk": 17
+  }
+ },
+ "96241098": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96241134": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96241164": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96241188": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96241353": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 381",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 34,
+   "walk": 19
+  }
+ },
+ "96241548": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Boat RB1",
+    "District"
+   ],
+   "min": 48,
+   "walk": 16
+  }
+ },
+ "96242970": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 25
+  }
+ },
+ "96245310": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 47,
+   "walk": 14
+  }
+ },
+ "96245316": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Hammersmith & City",
+    "District"
+   ],
+   "min": 42,
+   "walk": 22
+  }
+ },
+ "96248766": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 46,
+   "walk": 13
+  }
+ },
+ "96251187": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 36,
+   "walk": 23
+  }
+ },
+ "96251625": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 27
+  }
+ },
+ "96252633": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 24
+  }
+ },
+ "96252753": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 25
+  }
+ },
+ "96253593": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96257016": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 38",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 43,
+   "walk": 9
+  }
+ },
+ "96257532": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96257937": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 15
+  }
+ },
+ "96259725": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 344",
+    "Northern"
+   ],
+   "min": 38,
+   "walk": 12
+  }
+ },
+ "96260028": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 46,
+   "walk": 29
+  }
+ },
+ "96260988": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96261648": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96263481": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96263538": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96267378": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 25
+  }
+ },
+ "96267384": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 28
+  }
+ },
+ "96268272": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 29,
+   "walk": 12
+  }
+ },
+ "96269232": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 49,
+   "walk": 16
+  }
+ },
+ "96272946": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 36
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 45,
+   "walk": 20
+  }
+ },
+ "96273732": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96273792": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96273828": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96273870": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 30",
+    "Windrush",
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 49,
+   "walk": 16
+  }
+ },
+ "96274914": {
+  "at": "2026-12-08",
+  "bike": {
+   "min": 37
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 35",
+    "Northern"
+   ],
+   "min": 43,
+   "walk": 16
   }
  }
 }

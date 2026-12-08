@@ -1,27 +1,27 @@
 [
  {
-  "addedOrReduced": "Added on 23/11/2026",
+  "addedOrReduced": "Reduced yesterday",
   "auction": false,
   "bathrooms": 1,
-  "bedrooms": 1,
+  "bedrooms": 0,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95739849",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95569983",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "CityZEN, London",
-   "branchId": 29861,
-   "branchLandingPageUrl": "/estate-agents/agent/CityZEN/London-29861.html",
+   "branchDisplayName": "City Relay, London",
+   "branchId": 209042,
+   "branchLandingPageUrl": "/estate-agents/agent/City-Relay/London-209042.html",
    "branchName": "London",
-   "brandPlusLogoURI": "/partner-logo/69846-PRODUCTS_LOGO-1766061817.jpg",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/69846-PRODUCTS_LOGO-1766061817.jpg",
-   "brandTradingName": "CityZEN",
+   "brandPlusLogoURI": "/partner-logo/22536368-PRODUCTS_LOGO-1766066948.png",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/22536368-PRODUCTS_LOGO-1766066948.png",
+   "brandTradingName": "City Relay",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3879 9100",
+   "contactTelephone": "020 3834 8305",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -36,11 +36,11 @@
    "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-06-17T17:14:39Z"
+   "updateDate": "2026-12-04T11:39:02Z"
   },
   "development": false,
-  "displayAddress": "Claremont House, 24-28 Quebec Way, London",
-  "displaySize": "",
+  "displayAddress": "Kensington Gardens Square, W2",
+  "displaySize": "162 sq. ft.",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -50,450 +50,104 @@
   "featuredProperty": true,
   "feesApply": true,
   "feesApplyText": null,
-  "firstVisibleDate": "2026-11-23T09:39:27Z",
-  "formattedBranchName": " by CityZEN, London",
+  "firstVisibleDate": "2026-11-17T14:10:51Z",
+  "formattedBranchName": " by City Relay, London",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "Featured Property",
   "hidden": false,
-  "id": 95739849,
+  "id": 95569983,
   "images": [
    {
-    "caption": "RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c_max_476x317.jpeg",
-    "url": "property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c.jpeg"
+    "caption": "29  (3).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0_max_476x317.jpeg",
+    "url": "property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0.jpeg"
    },
    {
-    "caption": "KITCHEN/RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fed5a2f7a/95739849/fed5a2f7a43b84bef66510acc9fd9a84_max_476x317.jpeg",
-    "url": "property-photo/fed5a2f7a/95739849/fed5a2f7a43b84bef66510acc9fd9a84.jpeg"
+    "caption": "29  (4).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f540dcc8f/95569983/f540dcc8fc4b537abe0a6e5d558e512f_max_476x317.jpeg",
+    "url": "property-photo/f540dcc8f/95569983/f540dcc8fc4b537abe0a6e5d558e512f.jpeg"
    },
    {
-    "caption": "BEDROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05bbe8bab/95739849/05bbe8babd308ecc09d175adc2a8fc62_max_476x317.jpeg",
-    "url": "property-photo/05bbe8bab/95739849/05bbe8babd308ecc09d175adc2a8fc62.jpeg"
+    "caption": "29  (9).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/73b074295/95569983/73b07429510c0b0d143be7522d6f3bf6_max_476x317.jpeg",
+    "url": "property-photo/73b074295/95569983/73b07429510c0b0d143be7522d6f3bf6.jpeg"
    },
    {
-    "caption": "RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4534628ec/95739849/4534628ec44076690b0247d6da35de9a_max_476x317.jpeg",
-    "url": "property-photo/4534628ec/95739849/4534628ec44076690b0247d6da35de9a.jpeg"
+    "caption": "29  (8).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/091fb8e25/95569983/091fb8e257c7aac45c3314d72edc15e4_max_476x317.jpeg",
+    "url": "property-photo/091fb8e25/95569983/091fb8e257c7aac45c3314d72edc15e4.jpeg"
    },
    {
-    "caption": "RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7df104e8/95739849/d7df104e856dbc0f523fa5ec28615514_max_476x317.jpeg",
-    "url": "property-photo/d7df104e8/95739849/d7df104e856dbc0f523fa5ec28615514.jpeg"
-   },
-   {
-    "caption": "RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e6251aca/95739849/8e6251aca1a7d5dced8007258bfaa701_max_476x317.jpeg",
-    "url": "property-photo/8e6251aca/95739849/8e6251aca1a7d5dced8007258bfaa701.jpeg"
-   },
-   {
-    "caption": "RECEPTION ROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92b89420c/95739849/92b89420ca15f06363a342c77a390633_max_476x317.jpeg",
-    "url": "property-photo/92b89420c/95739849/92b89420ca15f06363a342c77a390633.jpeg"
-   },
-   {
-    "caption": "BEDROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b33f867ed/95739849/b33f867ed4b48c8a567f0d1d4044beb7_max_476x317.jpeg",
-    "url": "property-photo/b33f867ed/95739849/b33f867ed4b48c8a567f0d1d4044beb7.jpeg"
-   },
-   {
-    "caption": "BATHROOM",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0e5d0448c/95739849/0e5d0448c7897cee85dd9ebd753b59d7_max_476x317.jpeg",
-    "url": "property-photo/0e5d0448c/95739849/0e5d0448c7897cee85dd9ebd753b59d7.jpeg"
-   },
-   {
-    "caption": "BALCONY",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42c3dee10/95739849/42c3dee10875a1b1f1d815cba258f49c_max_476x317.jpeg",
-    "url": "property-photo/42c3dee10/95739849/42c3dee10875a1b1f1d815cba258f49c.jpeg"
-   },
-   {
-    "caption": "VIEW FROM BALCONY",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b3dac02c/95739849/5b3dac02ced8695b9914bbb5a57b2143_max_476x317.jpeg",
-    "url": "property-photo/5b3dac02c/95739849/5b3dac02ced8695b9914bbb5a57b2143.jpeg"
-   },
-   {
-    "caption": "CLAREMONT HOUSE",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5248e4458/95739849/5248e44584a5308c5c302474d4832747_max_476x317.jpeg",
-    "url": "property-photo/5248e4458/95739849/5248e44584a5308c5c302474d4832747.jpeg"
-   },
-   {
-    "caption": "CLAREMONT HOUSE",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0dc0c769e/95739849/0dc0c769e8f5ca24d29ec5040cd5b48e_max_476x317.jpeg",
-    "url": "property-photo/0dc0c769e/95739849/0dc0c769e8f5ca24d29ec5040cd5b48e.jpeg"
-   }
-  ],
-  "isRecent": false,
-  "keyFeatures": [
-   {
-    "description": "AVAILABLE FROM 25.01.2027",
-    "htmlDescription": "AVAILABLE FROM 25.01.2027",
-    "order": 1
-   },
-   {
-    "description": "1 BEDROOM",
-    "htmlDescription": "1 BEDROOM",
-    "order": 2
-   },
-   {
-    "description": "BALCONY",
-    "htmlDescription": "BALCONY",
-    "order": 3
-   },
-   {
-    "description": "NEAR CANADA WATER STATION",
-    "htmlDescription": "NEAR CANADA WATER STATION",
-    "order": 4
-   },
-   {
-    "description": "1 STOP TO CANARY WHARF",
-    "htmlDescription": "1 STOP TO CANARY WHARF",
-    "order": 5
-   },
-   {
-    "description": "ZONE 2",
-    "htmlDescription": "ZONE 2",
-    "order": 6
-   },
-   {
-    "description": "WOODLANDS NEARBY",
-    "htmlDescription": "WOODLANDS NEARBY",
-    "order": 7
-   },
-   {
-    "description": "NEW LONDON QUARTER IN SE16",
-    "htmlDescription": "NEW LONDON QUARTER IN SE16",
-    "order": 8
-   },
-   {
-    "description": "CONCIERGE SERVICE",
-    "htmlDescription": "CONCIERGE SERVICE",
-    "order": 9
-   },
-   {
-    "description": "FURNISHED",
-    "htmlDescription": "FURNISHED",
-    "order": 10
-   }
-  ],
-  "keywordMatchType": "no_keyword",
-  "keywords": [],
-  "letAvailableDate": "2027-01-25T00:00:00Z",
-  "listingUpdate": {
-   "listingUpdateDate": "2026-11-23T09:45:09Z",
-   "listingUpdateReason": "new"
-  },
-  "location": {
-   "latitude": 51.497764,
-   "longitude": -0.041451
-  },
-  "lozengeModel": {
-   "matchingLozenges": []
-  },
-  "numberOfFloorplans": 1,
-  "numberOfImages": 13,
-  "numberOfVirtualTours": 1,
-  "onlineViewingsAvailable": false,
-  "premiumListing": true,
-  "price": {
-   "amount": 500,
-   "currencyCode": "GBP",
-   "displayPrices": [
-    {
-     "abbreviatedPrice": "£2.2k",
-     "displayPrice": "£2,167 pcm",
-     "displayPriceQualifier": ""
-    },
-    {
-     "abbreviatedPrice": "£500",
-     "displayPrice": "£500 pw",
-     "displayPriceQualifier": ""
-    }
-   ],
-   "frequency": "weekly"
-  },
-  "productLabel": {
-   "productLabelText": "Premium Listing",
-   "spotlightLabel": false
-  },
-  "propertyImages": {
-   "images": [
-    {
-     "caption": "RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c_max_476x317.jpeg",
-     "url": "property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c.jpeg"
-    },
-    {
-     "caption": "KITCHEN/RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/fed5a2f7a/95739849/fed5a2f7a43b84bef66510acc9fd9a84_max_476x317.jpeg",
-     "url": "property-photo/fed5a2f7a/95739849/fed5a2f7a43b84bef66510acc9fd9a84.jpeg"
-    },
-    {
-     "caption": "BEDROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/05bbe8bab/95739849/05bbe8babd308ecc09d175adc2a8fc62_max_476x317.jpeg",
-     "url": "property-photo/05bbe8bab/95739849/05bbe8babd308ecc09d175adc2a8fc62.jpeg"
-    },
-    {
-     "caption": "RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4534628ec/95739849/4534628ec44076690b0247d6da35de9a_max_476x317.jpeg",
-     "url": "property-photo/4534628ec/95739849/4534628ec44076690b0247d6da35de9a.jpeg"
-    },
-    {
-     "caption": "RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7df104e8/95739849/d7df104e856dbc0f523fa5ec28615514_max_476x317.jpeg",
-     "url": "property-photo/d7df104e8/95739849/d7df104e856dbc0f523fa5ec28615514.jpeg"
-    },
-    {
-     "caption": "RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/8e6251aca/95739849/8e6251aca1a7d5dced8007258bfaa701_max_476x317.jpeg",
-     "url": "property-photo/8e6251aca/95739849/8e6251aca1a7d5dced8007258bfaa701.jpeg"
-    },
-    {
-     "caption": "RECEPTION ROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/92b89420c/95739849/92b89420ca15f06363a342c77a390633_max_476x317.jpeg",
-     "url": "property-photo/92b89420c/95739849/92b89420ca15f06363a342c77a390633.jpeg"
-    },
-    {
-     "caption": "BEDROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b33f867ed/95739849/b33f867ed4b48c8a567f0d1d4044beb7_max_476x317.jpeg",
-     "url": "property-photo/b33f867ed/95739849/b33f867ed4b48c8a567f0d1d4044beb7.jpeg"
-    },
-    {
-     "caption": "BATHROOM",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0e5d0448c/95739849/0e5d0448c7897cee85dd9ebd753b59d7_max_476x317.jpeg",
-     "url": "property-photo/0e5d0448c/95739849/0e5d0448c7897cee85dd9ebd753b59d7.jpeg"
-    },
-    {
-     "caption": "BALCONY",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/42c3dee10/95739849/42c3dee10875a1b1f1d815cba258f49c_max_476x317.jpeg",
-     "url": "property-photo/42c3dee10/95739849/42c3dee10875a1b1f1d815cba258f49c.jpeg"
-    },
-    {
-     "caption": "VIEW FROM BALCONY",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5b3dac02c/95739849/5b3dac02ced8695b9914bbb5a57b2143_max_476x317.jpeg",
-     "url": "property-photo/5b3dac02c/95739849/5b3dac02ced8695b9914bbb5a57b2143.jpeg"
-    },
-    {
-     "caption": "CLAREMONT HOUSE",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5248e4458/95739849/5248e44584a5308c5c302474d4832747_max_476x317.jpeg",
-     "url": "property-photo/5248e4458/95739849/5248e44584a5308c5c302474d4832747.jpeg"
-    },
-    {
-     "caption": "CLAREMONT HOUSE",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0dc0c769e/95739849/0dc0c769e8f5ca24d29ec5040cd5b48e_max_476x317.jpeg",
-     "url": "property-photo/0dc0c769e/95739849/0dc0c769e8f5ca24d29ec5040cd5b48e.jpeg"
-    }
-   ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/70b16f21f/95739849/70b16f21f018fdc8c3154bbfecbb973c_max_296x197.jpeg"
-  },
-  "propertySubType": "Flat",
-  "propertyTypeFullDescription": "1 bedroom flat",
-  "propertyUrl": "/properties/95739849#/?channel=RES_LET",
-  "residential": true,
-  "reviews": null,
-  "saved": false,
-  "showOnMap": true,
-  "staticMapUrl": null,
-  "streetView": {
-   "showStreetView": true
-  },
-  "students": false,
-  "summary": "A 1 bedroom apartment for rent within the residential district of Quebec Quarter, SE16. Quebec Quarter is located less than 10 minutes’ walk from Canada Water station (Jubilee & London overground) making it one stop to Canary Wharf. The Greenland Pier is close by offering water taxis ",
-  "tags": [],
-  "tenure": {
-   "tenureType": null
-  },
-  "transactionType": "rent",
-  "ukCountry": "England",
-  "updateDate": "2026-12-03T05:32:35Z",
-  "virtualTours": [
-   {
-    "provider": "OTHER",
-    "url": "https://spec.co/properties/60adf6cb0799d10a3e48aba0/details"
-   }
-  ]
- },
- {
-  "addedOrReduced": "Reduced today",
-  "auction": false,
-  "bathrooms": 1,
-  "bedrooms": 1,
-  "channel": "RENT",
-  "commercial": false,
-  "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95259345",
-  "countryCode": "GB",
-  "customer": {
-   "branchDisplayName": "OpenRent, London",
-   "branchId": 96668,
-   "branchLandingPageUrl": "/estate-agents/agent/OpenRent/London-96668.html",
-   "branchName": "London",
-   "brandPlusLogoURI": "/partner-logo/11437829-PRODUCTS_LOGO-1766057581.png",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/11437829-PRODUCTS_LOGO-1766057581.png",
-   "brandTradingName": "OpenRent",
-   "buildToRent": false,
-   "buildToRentBenefits": [],
-   "buildToRentListing": false,
-   "commercial": false,
-   "contactTelephone": "020 3322 3265",
-   "development": false,
-   "developmentContent": null,
-   "enhancedListing": false,
-   "hasBrandPlus": true,
-   "mediaServerUrl": "https://media.rightmove.co.uk:443",
-   "premiumListingFeatures": [
-    "KEY_FEATURES",
-    "VIDEO",
-    "LARGER_LISTING",
-    "MAP"
-   ],
-   "primaryBrandColour": null,
-   "showOnMap": true,
-   "showReducedProperties": true,
-   "updateDate": "2026-10-12T13:02:54Z"
-  },
-  "development": false,
-  "displayAddress": "Quebec Way, London, SE16",
-  "displaySize": "",
-  "displayStatus": "",
-  "distance": null,
-  "enhancedListing": false,
-  "enquiredTimestamp": null,
-  "enquiryAddedTimestamp": null,
-  "enquiryCalledTimestamp": null,
-  "featuredProperty": false,
-  "feesApply": true,
-  "feesApplyText": "OpenRent is the UK's largest letting agent, using online services to make renting properties cheaper and more convenient than ever before - while holding quality and security as our top priorities. <br /><br />\nOpenRent has never charged any administration or agency fees. <br /><br />\nUnder the Tenant Fees Act 2019, landlords may charge you a fee if you lose keys or other security devices, or pay your rent late. You may also be asked for other permitted payments, such as a holding deposit when you begin your application. <br /><br />\nThere are no hidden fees or other charges when renting an OpenRent property. <br /><br />\nOpenRent is a proud member of the Property Ombudsman and holds comprehensive Client Money Protection via the government-authorised Propertymark Client Money Protection scheme. <br /><br />\nOpenRent is a registered agent in Scotland with registration number LARN1809026 and is a member of RentSmart Wales with license number #LR-75033-48352. <br /><br />\n",
-  "firstVisibleDate": "2026-11-09T10:20:15Z",
-  "formattedBranchName": " by OpenRent, London",
-  "formattedDistance": "",
-  "hasBrandPlus": true,
-  "heading": "",
-  "hidden": false,
-  "id": 95259345,
-  "images": [
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6_max_476x317.jpeg",
-    "url": "property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a9e74da7/95259345/6a9e74da766b547cbd2ad9bda327a771_max_476x317.jpeg",
-    "url": "property-photo/6a9e74da7/95259345/6a9e74da766b547cbd2ad9bda327a771.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87f3613d0/95259345/87f3613d0e6c230912e175f9b176c56f_max_476x317.jpeg",
-    "url": "property-photo/87f3613d0/95259345/87f3613d0e6c230912e175f9b176c56f.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9031f6a7e/95259345/9031f6a7e97a2d49b14dc9a3d0101d8f_max_476x317.jpeg",
-    "url": "property-photo/9031f6a7e/95259345/9031f6a7e97a2d49b14dc9a3d0101d8f.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5fe3a3ca5/95259345/5fe3a3ca5c9b3488c0fd859bc5424db2_max_476x317.jpeg",
-    "url": "property-photo/5fe3a3ca5/95259345/5fe3a3ca5c9b3488c0fd859bc5424db2.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3fb95d02e/95259345/3fb95d02e850c21733ec87ff56d40a03_max_476x317.jpeg",
-    "url": "property-photo/3fb95d02e/95259345/3fb95d02e850c21733ec87ff56d40a03.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b04a382e6/95259345/b04a382e61162131e0696cd441bf8e71_max_476x317.jpeg",
-    "url": "property-photo/b04a382e6/95259345/b04a382e61162131e0696cd441bf8e71.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0773ebd34/95259345/0773ebd34fc70786150a5dfce804e788_max_476x317.jpeg",
-    "url": "property-photo/0773ebd34/95259345/0773ebd34fc70786150a5dfce804e788.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97d71246b/95259345/97d71246b07297336924eec9f361f3d6_max_476x317.jpeg",
-    "url": "property-photo/97d71246b/95259345/97d71246b07297336924eec9f361f3d6.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b65be07bb/95259345/b65be07bb8bc41cb418a9b212e3f0af3_max_476x317.jpeg",
-    "url": "property-photo/b65be07bb/95259345/b65be07bb8bc41cb418a9b212e3f0af3.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae20f0dee/95259345/ae20f0deecd175e095eedeb6efb0dd1e_max_476x317.jpeg",
-    "url": "property-photo/ae20f0dee/95259345/ae20f0deecd175e095eedeb6efb0dd1e.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e81576acd/95259345/e81576acdd5c20420ca50c3be2a86f5e_max_476x317.jpeg",
-    "url": "property-photo/e81576acd/95259345/e81576acdd5c20420ca50c3be2a86f5e.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26569e67/95259345/f26569e670aadf3aa4ba5db06d6a76ed_max_476x317.jpeg",
-    "url": "property-photo/f26569e67/95259345/f26569e670aadf3aa4ba5db06d6a76ed.jpeg"
-   },
-   {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a2a00e0a/95259345/9a2a00e0a8338cb0f247236c9daa2ae9_max_476x317.jpeg",
-    "url": "property-photo/9a2a00e0a/95259345/9a2a00e0a8338cb0f247236c9daa2ae9.jpeg"
+    "caption": "29  (12).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/903f9f4e0/95569983/903f9f4e0eeafd5468d488b05f4ed50e_max_476x317.jpeg",
+    "url": "property-photo/903f9f4e0/95569983/903f9f4e0eeafd5468d488b05f4ed50e.jpeg"
    }
   ],
   "isRecent": true,
   "keyFeatures": [
    {
-    "description": "No Agent Fees",
-    "htmlDescription": "No Agent Fees",
+    "description": "Newly refurbished fourth-floor studio",
+    "htmlDescription": "Newly refurbished fourth-floor studio",
     "order": 1
    },
    {
-    "description": "Students Can Enquire",
-    "htmlDescription": "Students Can Enquire",
+    "description": "Plenty of natural light",
+    "htmlDescription": "Plenty of natural light",
     "order": 2
    },
    {
-    "description": "Property Reference Number: 3070827",
-    "htmlDescription": "Property Reference Number: 3070827",
+    "description": "Fitted kitchen with induction hob and integrated oven",
+    "htmlDescription": "Fitted kitchen with induction hob and integrated oven",
     "order": 3
+   },
+   {
+    "description": "Contemporary shower room with walk-in shower",
+    "htmlDescription": "Contemporary shower room with walk-in shower",
+    "order": 4
+   },
+   {
+    "description": "Access to communal gardens",
+    "htmlDescription": "Access to communal gardens",
+    "order": 5
+   },
+   {
+    "description": "Utilities Package provided at £200 of top of the rent",
+    "htmlDescription": "Utilities Package provided at £200 of top of the rent",
+    "order": 6
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2026-12-05T00:00:00Z",
+  "letAvailableDate": "2026-12-30T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-03T12:11:37Z",
+   "listingUpdateDate": "2026-12-07T17:55:51Z",
    "listingUpdateReason": "price_reduced"
   },
   "location": {
-   "latitude": 51.49709,
-   "longitude": -0.041271
+   "latitude": 51.514344,
+   "longitude": -0.190821
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
-  "numberOfFloorplans": 0,
-  "numberOfImages": 14,
+  "numberOfFloorplans": 1,
+  "numberOfImages": 5,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
   "price": {
-   "amount": 2200,
+   "amount": 1800,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£2.2k",
-     "displayPrice": "£2,200 pcm",
+     "abbreviatedPrice": "£1.8k",
+     "displayPrice": "£1,800 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£2.2k",
-     "displayPrice": "£508 pw",
+     "abbreviatedPrice": "£1.8k",
+     "displayPrice": "£415 pw",
      "displayPriceQualifier": ""
     }
    ],
@@ -506,82 +160,37 @@
   "propertyImages": {
    "images": [
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6_max_476x317.jpeg",
-     "url": "property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6.jpeg"
+     "caption": "29  (3).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0_max_476x317.jpeg",
+     "url": "property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/6a9e74da7/95259345/6a9e74da766b547cbd2ad9bda327a771_max_476x317.jpeg",
-     "url": "property-photo/6a9e74da7/95259345/6a9e74da766b547cbd2ad9bda327a771.jpeg"
+     "caption": "29  (4).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f540dcc8f/95569983/f540dcc8fc4b537abe0a6e5d558e512f_max_476x317.jpeg",
+     "url": "property-photo/f540dcc8f/95569983/f540dcc8fc4b537abe0a6e5d558e512f.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/87f3613d0/95259345/87f3613d0e6c230912e175f9b176c56f_max_476x317.jpeg",
-     "url": "property-photo/87f3613d0/95259345/87f3613d0e6c230912e175f9b176c56f.jpeg"
+     "caption": "29  (9).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/73b074295/95569983/73b07429510c0b0d143be7522d6f3bf6_max_476x317.jpeg",
+     "url": "property-photo/73b074295/95569983/73b07429510c0b0d143be7522d6f3bf6.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9031f6a7e/95259345/9031f6a7e97a2d49b14dc9a3d0101d8f_max_476x317.jpeg",
-     "url": "property-photo/9031f6a7e/95259345/9031f6a7e97a2d49b14dc9a3d0101d8f.jpeg"
+     "caption": "29  (8).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/091fb8e25/95569983/091fb8e257c7aac45c3314d72edc15e4_max_476x317.jpeg",
+     "url": "property-photo/091fb8e25/95569983/091fb8e257c7aac45c3314d72edc15e4.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/5fe3a3ca5/95259345/5fe3a3ca5c9b3488c0fd859bc5424db2_max_476x317.jpeg",
-     "url": "property-photo/5fe3a3ca5/95259345/5fe3a3ca5c9b3488c0fd859bc5424db2.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3fb95d02e/95259345/3fb95d02e850c21733ec87ff56d40a03_max_476x317.jpeg",
-     "url": "property-photo/3fb95d02e/95259345/3fb95d02e850c21733ec87ff56d40a03.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b04a382e6/95259345/b04a382e61162131e0696cd441bf8e71_max_476x317.jpeg",
-     "url": "property-photo/b04a382e6/95259345/b04a382e61162131e0696cd441bf8e71.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0773ebd34/95259345/0773ebd34fc70786150a5dfce804e788_max_476x317.jpeg",
-     "url": "property-photo/0773ebd34/95259345/0773ebd34fc70786150a5dfce804e788.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97d71246b/95259345/97d71246b07297336924eec9f361f3d6_max_476x317.jpeg",
-     "url": "property-photo/97d71246b/95259345/97d71246b07297336924eec9f361f3d6.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/b65be07bb/95259345/b65be07bb8bc41cb418a9b212e3f0af3_max_476x317.jpeg",
-     "url": "property-photo/b65be07bb/95259345/b65be07bb8bc41cb418a9b212e3f0af3.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ae20f0dee/95259345/ae20f0deecd175e095eedeb6efb0dd1e_max_476x317.jpeg",
-     "url": "property-photo/ae20f0dee/95259345/ae20f0deecd175e095eedeb6efb0dd1e.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e81576acd/95259345/e81576acdd5c20420ca50c3be2a86f5e_max_476x317.jpeg",
-     "url": "property-photo/e81576acd/95259345/e81576acdd5c20420ca50c3be2a86f5e.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f26569e67/95259345/f26569e670aadf3aa4ba5db06d6a76ed_max_476x317.jpeg",
-     "url": "property-photo/f26569e67/95259345/f26569e670aadf3aa4ba5db06d6a76ed.jpeg"
-    },
-    {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/9a2a00e0a/95259345/9a2a00e0a8338cb0f247236c9daa2ae9_max_476x317.jpeg",
-     "url": "property-photo/9a2a00e0a/95259345/9a2a00e0a8338cb0f247236c9daa2ae9.jpeg"
+     "caption": "29  (12).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/903f9f4e0/95569983/903f9f4e0eeafd5468d488b05f4ed50e_max_476x317.jpeg",
+     "url": "property-photo/903f9f4e0/95569983/903f9f4e0eeafd5468d488b05f4ed50e.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/61744cc66/95259345/61744cc66d44f9d04084832abb8826e6_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bd893e2ad/95569983/bd893e2ad651ab00a73c64c7fa7c85f0_max_296x197.jpeg"
   },
-  "propertySubType": "Flat",
-  "propertyTypeFullDescription": "1 bedroom flat",
-  "propertyUrl": "/properties/95259345#/?channel=RES_LET",
+  "propertySubType": "Studio",
+  "propertyTypeFullDescription": "Studio flat",
+  "propertyUrl": "/properties/95569983#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -591,13 +200,212 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "Bright, oversized one-bedroom flat with park views — moments from Canada Water.Set on the first floor of a modern five-storey building, this immaculate apartment offers far more space than your av... ** Property Reference: 3070827 **",
+  "summary": "A newly refurbished fourth-floor studio in a period building in Bayswater, W2, with two tall arched sash windows, a sleek fitted kitchen, a stylish shower room and clever built-in storage throughout.",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-03T12:11:40Z"
+  "updateDate": "2026-12-07T17:58:47Z"
+ },
+ {
+  "addedOrReduced": "Reduced today",
+  "auction": false,
+  "bathrooms": 1,
+  "bedrooms": 1,
+  "channel": "RENT",
+  "commercial": false,
+  "commercialSearchProminenceSelected": false,
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=89262417",
+  "countryCode": "GB",
+  "customer": {
+   "branchDisplayName": "Winkworth, West End",
+   "branchId": 75847,
+   "branchLandingPageUrl": "/estate-agents/agent/Winkworth/West-End-75847.html",
+   "branchName": "West End",
+   "brandPlusLogoURI": "/partner-logo/35966184-PRODUCTS_LOGO-1794391327136.jpeg",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/35966184-PRODUCTS_LOGO-1794391327136.jpeg",
+   "brandTradingName": "Winkworth",
+   "buildToRent": false,
+   "buildToRentBenefits": [],
+   "buildToRentListing": false,
+   "commercial": false,
+   "contactTelephone": "020 3835 3492",
+   "development": false,
+   "developmentContent": null,
+   "enhancedListing": false,
+   "hasBrandPlus": true,
+   "mediaServerUrl": "https://media.rightmove.co.uk:443",
+   "premiumListingFeatures": [
+    "KEY_FEATURES",
+    "VIDEO",
+    "LARGER_LISTING",
+    "MAP"
+   ],
+   "primaryBrandColour": null,
+   "showOnMap": true,
+   "showReducedProperties": true,
+   "updateDate": "2026-12-01T12:25:04Z"
+  },
+  "development": false,
+  "displayAddress": "Craven Hill, London, W2",
+  "displaySize": "367 sq. ft.",
+  "displayStatus": "",
+  "distance": null,
+  "enhancedListing": false,
+  "enquiredTimestamp": null,
+  "enquiryAddedTimestamp": null,
+  "enquiryCalledTimestamp": null,
+  "featuredProperty": false,
+  "feesApply": true,
+  "feesApplyText": "<p>Winkworth West End</p>\r\t\t<p><b>Tenant Fees Schedule</b></p>\r\t\t<p>NEW ASSURED SHORTHOLD TENANCIES (ASTs) SIGNED ON OR AFTER 1 JUNE 2019</p>\r\t\t<p><b>Holding Deposit (per tenancy) </b></p>\r\t\t<p>One week's rent. This is to reserve a property. Please Note: This will be withheld if any relevant person (including any guarantor(s)) withdraw from the tenancy, fail a Right-to-Rent check, provide materially significant false or misleading information, or fail to sign their tenancy agreement (and / or Deed of Guarantee) within 15 calendar days (or other Deadline for Agreement as mutually agreed in writing).</p>\r\t\t<p><b>Security Deposit </b>(per tenancy. Rent under £50,000 per year)</p>\r\t\t<p>Five weeks' rent. This covers damages or defaults on the part of the tenant during the tenancy.</p>\r\t\t<p><b>Security Deposit </b>(per tenancy. Rent of £50,000 or over per year)</p>\r\t\t<p>Six weeks' rent. This covers damages or defaults on the part of the tenant during the tenancy.</p>\r\t\t<p><b>Unpaid Rent</b></p>\r\t\t<p>Interest at 3% above the Bank of England Base Rate from Rent Due Date until paid in order to pursue non-payment of rent. Please Note: This will not be levied until the rent is more than 14 days in arrears.</p>\r\t\t<p><b>Lost Key(s) or other Security Device(s)</b></p>\r\t\t<p>Tenants are liable to the actual cost of replacing any lost key(s) or other security device(s). If the loss results in locks needing to be changed, the actual costs of a locksmith, new lock and replacement keys for the tenant, landlord any other persons requiring keys will be charged to the tenant. If extra costs are incurred there will be a charge of £15 per hour (inc. VAT) for the time taken replacing lost key(s) or other security device(s).</p>\r\t\t<p><b>Variation of Contract </b>(Tenant's Request)</p>\r\t\t<p>£50 (inc. VAT) per agreed variation. To cover the costs associated with taking landlord's instructions as well as the preparation and execution of new legal documents.</p>\r\t\t<p><b>Change of Sharer </b>(Tenant's Request)</p>\r\t\t<p>£50 (inc. VAT) per replacement tenant or any reasonable costs incurred if higher. To cover the costs associated with taking landlord's instructions, new tenant referencing and Right-to-Rent checks, deposit registration as well as the preparation and execution of new legal documents.</p>\r\t\t<p><b>Early Termination </b>(Tenant's Request)</p>\r\t\t<p>Should the tenant wish to leave their contract early, they shall be liable to the landlord's costs in re-letting the property as well as all rent due under the tenancy until the start date of the replacement tenancy. These costs will be no more than the maximum amount of rent outstanding on the tenancy.</p>\r\t\t<p>If you have any questions on our fees, please ask a member of staff.</p>\r\t\t<p>Client Money Protection (CMP)<br />The office stated above protect their client money through \r\t\t PropertyMark.</p>\r\t\t <p><i>All Winkworth offices are registered with Property Redress Scheme and a copy of our Dispute Resolution Procedure is available on request.</i></p>",
+  "firstVisibleDate": "2026-06-03T16:48:21Z",
+  "formattedBranchName": " by Winkworth, West End",
+  "formattedDistance": "",
+  "hasBrandPlus": true,
+  "heading": "",
+  "hidden": false,
+  "id": 89262417,
+  "images": [
+   {
+    "caption": "Picture No. 11",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659_max_476x317.jpeg",
+    "url": "property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659.jpeg"
+   },
+   {
+    "caption": "Picture No. 05",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4d8c99cf3/89262417/4d8c99cf31a092af3ae31b5bf3a204f8_max_476x317.jpeg",
+    "url": "property-photo/4d8c99cf3/89262417/4d8c99cf31a092af3ae31b5bf3a204f8.jpeg"
+   },
+   {
+    "caption": "Picture No. 01",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7e57079a/89262417/d7e57079a5f6c16575ebf6ffdd108e4c_max_476x317.jpeg",
+    "url": "property-photo/d7e57079a/89262417/d7e57079a5f6c16575ebf6ffdd108e4c.jpeg"
+   },
+   {
+    "caption": "Picture No. 02",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d73fa3b14/89262417/d73fa3b14d560237d02c349555dda9ad_max_476x317.jpeg",
+    "url": "property-photo/d73fa3b14/89262417/d73fa3b14d560237d02c349555dda9ad.jpeg"
+   },
+   {
+    "caption": "Picture No. 03",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/036b187c6/89262417/036b187c62c4c12cd8cc38617e805078_max_476x317.jpeg",
+    "url": "property-photo/036b187c6/89262417/036b187c62c4c12cd8cc38617e805078.jpeg"
+   },
+   {
+    "caption": "Picture No. 04",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5bae90fd/89262417/a5bae90fd6636f34f28a5b6120ecb84a_max_476x317.jpeg",
+    "url": "property-photo/a5bae90fd/89262417/a5bae90fd6636f34f28a5b6120ecb84a.jpeg"
+   },
+   {
+    "caption": "Picture No. 06",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1b98456aa/89262417/1b98456aaa10244464ccea82c9c33f9e_max_476x317.jpeg",
+    "url": "property-photo/1b98456aa/89262417/1b98456aaa10244464ccea82c9c33f9e.jpeg"
+   }
+  ],
+  "isRecent": true,
+  "keyFeatures": [],
+  "keywordMatchType": "no_keyword",
+  "keywords": [],
+  "letAvailableDate": "2027-02-10T00:00:00Z",
+  "listingUpdate": {
+   "listingUpdateDate": "2026-12-08T17:14:02Z",
+   "listingUpdateReason": "price_reduced"
+  },
+  "location": {
+   "latitude": 51.513105,
+   "longitude": -0.181008
+  },
+  "lozengeModel": {
+   "matchingLozenges": []
+  },
+  "numberOfFloorplans": 1,
+  "numberOfImages": 7,
+  "numberOfVirtualTours": 0,
+  "onlineViewingsAvailable": false,
+  "premiumListing": false,
+  "price": {
+   "amount": 404,
+   "currencyCode": "GBP",
+   "displayPrices": [
+    {
+     "abbreviatedPrice": "£1.8k",
+     "displayPrice": "£1,751 pcm",
+     "displayPriceQualifier": ""
+    },
+    {
+     "abbreviatedPrice": "£404",
+     "displayPrice": "£404 pw",
+     "displayPriceQualifier": ""
+    }
+   ],
+   "frequency": "weekly"
+  },
+  "productLabel": {
+   "productLabelText": null,
+   "spotlightLabel": false
+  },
+  "propertyImages": {
+   "images": [
+    {
+     "caption": "Picture No. 11",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659_max_476x317.jpeg",
+     "url": "property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659.jpeg"
+    },
+    {
+     "caption": "Picture No. 05",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4d8c99cf3/89262417/4d8c99cf31a092af3ae31b5bf3a204f8_max_476x317.jpeg",
+     "url": "property-photo/4d8c99cf3/89262417/4d8c99cf31a092af3ae31b5bf3a204f8.jpeg"
+    },
+    {
+     "caption": "Picture No. 01",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d7e57079a/89262417/d7e57079a5f6c16575ebf6ffdd108e4c_max_476x317.jpeg",
+     "url": "property-photo/d7e57079a/89262417/d7e57079a5f6c16575ebf6ffdd108e4c.jpeg"
+    },
+    {
+     "caption": "Picture No. 02",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d73fa3b14/89262417/d73fa3b14d560237d02c349555dda9ad_max_476x317.jpeg",
+     "url": "property-photo/d73fa3b14/89262417/d73fa3b14d560237d02c349555dda9ad.jpeg"
+    },
+    {
+     "caption": "Picture No. 03",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/036b187c6/89262417/036b187c62c4c12cd8cc38617e805078_max_476x317.jpeg",
+     "url": "property-photo/036b187c6/89262417/036b187c62c4c12cd8cc38617e805078.jpeg"
+    },
+    {
+     "caption": "Picture No. 04",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a5bae90fd/89262417/a5bae90fd6636f34f28a5b6120ecb84a_max_476x317.jpeg",
+     "url": "property-photo/a5bae90fd/89262417/a5bae90fd6636f34f28a5b6120ecb84a.jpeg"
+    },
+    {
+     "caption": "Picture No. 06",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1b98456aa/89262417/1b98456aaa10244464ccea82c9c33f9e_max_476x317.jpeg",
+     "url": "property-photo/1b98456aa/89262417/1b98456aaa10244464ccea82c9c33f9e.jpeg"
+    }
+   ],
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/71e2d60e2/89262417/71e2d60e23dc6b89eeb20d77d00ff659_max_296x197.jpeg"
+  },
+  "propertySubType": "Apartment",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "propertyUrl": "/properties/89262417#/?channel=RES_LET",
+  "residential": true,
+  "reviews": null,
+  "saved": false,
+  "showOnMap": true,
+  "staticMapUrl": null,
+  "streetView": {
+   "showStreetView": true
+  },
+  "students": false,
+  "summary": "A one-bedroom apartment situated on the fourth floor - no lift - of an attractive, stucco-fronted period building, ideally located in the sought-after Craven Hill area, moments from Hyde Park.",
+  "tags": [],
+  "tenure": {
+   "tenureType": null
+  },
+  "transactionType": "rent",
+  "ukCountry": "England",
+  "updateDate": "2026-12-08T17:14:04Z"
  }
 ]

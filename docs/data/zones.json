@@ -34,5 +34,11 @@
   "name": "Canada Water",
   "note": "South East London",
   "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E93754&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "bayswater",
+  "name": "Bayswater",
+  "note": "Junto a Hyde Park",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85356&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
  }
 ]
