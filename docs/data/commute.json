@@ -12473,5 +12473,114 @@
    "min": 41,
    "walk": 16
   }
+ },
+ "96316059": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96317949": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 26
+  }
+ },
+ "96318033": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 135",
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 47,
+   "walk": 19
+  }
+ },
+ "96318789": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96320625": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 42,
+   "walk": 11
+  }
+ },
+ "96321201": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 18
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Boat RB6"
+   ],
+   "min": 30,
+   "walk": 15
+  }
+ },
+ "96322878": {
+  "at": "2026-12-10",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 23
+  }
  }
 }
