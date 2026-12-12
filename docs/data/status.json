@@ -1,24 +1,18 @@
 {
  "gone": [
-  "148240874",
-  "94070832",
-  "94091208",
-  "95926089",
-  "96101073",
-  "96305193",
-  "96347517"
+  "96118173",
+  "96253593"
  ],
  "new": [
-  "96408303",
-  "96398265",
-  "96399582",
-  "96397320",
-  "96409482"
+  "96417786",
+  "92453751",
+  "96414147",
+  "96418128",
+  "96414468",
+  "96414924"
  ],
- "reduced": [
-  "96205932"
- ],
- "updated": "2026-12-12T09:07+00:00",
+ "reduced": [],
+ "updated": "2026-12-12T18:40+00:00",
  "zones": {
   "battersea": {
    "kept": 111,
@@ -28,11 +22,11 @@
    "total_rightmove": 120
   },
   "bayswater": {
-   "kept": 94,
+   "kept": 95,
    "name": "Bayswater",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 98
+   "total_rightmove": 99
   },
   "canada-water": {
    "kept": 12,
@@ -43,11 +37,11 @@
    "warning": "solo 12/18 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 239,
+   "kept": 242,
    "name": "Canary Wharf",
    "ok": true,
-   "pages": 11,
-   "total_rightmove": 262
+   "pages": 12,
+   "total_rightmove": 265
   },
   "dalston-hackney": {
    "kept": 50,
