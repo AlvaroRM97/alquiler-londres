@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/scrape.py", "scripts/commute.py", "zones.json", ".github/workflows/actualizar.yml"]
+    paths: ["scripts/scrape.py", "scripts/commute.py", "scripts/council.py", "zones.json", ".github/workflows/actualizar.yml"]
 permissions:
   contents: write
   issues: write
@@ -26,11 +26,15 @@ jobs:
         continue-on-error: true
         timeout-minutes: 50
         run: python3 scripts/commute.py
+      - name: Council tax (municipio, banda y tarifas)
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python3 scripts/council.py
       - name: Guardar datos
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          mkdir -p docs/data && cp data/listings.json data/status.json zones.json docs/data/; cp data/commute.json docs/data/ 2>/dev/null || true
+          mkdir -p docs/data && cp data/listings.json data/status.json zones.json docs/data/; cp data/commute.json data/council.json data/council_rates.json docs/data/ 2>/dev/null || true
           rm -f data/_muestra.json.bak
           git add -A data docs
           git diff --cached --quiet || git commit -m "Actualización $(date -u +%F\ %H:%M) UTC"
