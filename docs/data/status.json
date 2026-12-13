@@ -1,23 +1,19 @@
 {
  "gone": [
-  "95635737",
-  "96251625",
-  "95797143",
-  "96397320"
+  "95034054"
  ],
- "new": [
-  "96416286",
-  "96418308"
+ "new": [],
+ "reduced": [
+  "96193299"
  ],
- "reduced": [],
- "updated": "2026-12-13T09:27+00:00",
+ "updated": "2026-12-13T18:27+00:00",
  "zones": {
   "battersea": {
-   "kept": 111,
+   "kept": 110,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 120
+   "total_rightmove": 119
   },
   "bayswater": {
    "kept": 95,
