@@ -75,6 +75,7 @@ INCL = re.compile(r"council\s*tax[^<.]{0,40}(included|inclusive)|(included|inclu
 
 
 def parse_page(body):
+    body = re.sub(r"<script.*?</script>", "", body, flags=re.S | re.I)
     band, src = None, None
     m = BAND_FIELD.search(body)
     if m:
@@ -114,7 +115,7 @@ def main():
     save("data/council.json", co)
     # 2) banda anunciada en la ficha
     t0 = time.time()
-    todo = [d for d in act if not (co.get(d["id"]) or {}).get("checked")]
+    todo = [d for d in act if (co.get(d["id"]) or {}).get("v") != 2]
     todo.sort(key=lambda d: d.get("first_seen", ""), reverse=True)
     done = 0
     for d in todo:
@@ -126,13 +127,13 @@ def main():
             continue
         band, src, incl = parse_page(body)
         e = co.setdefault(d["id"], {})
-        e.update(checked=dt.date.today().isoformat(), band=band, band_src=src, included=incl)
+        e.update(v=2, checked=dt.date.today().isoformat(), band=band, band_src=src, included=incl)
         done += 1
         if done % 25 == 0:
             save("data/council.json", co)
         time.sleep(1.2)
     save("data/council.json", co)
-    left = len([1 for d in act if not (co.get(d["id"]) or {}).get("checked")])
+    left = len([1 for d in act if (co.get(d["id"]) or {}).get("v") != 2])
     withband = sum(1 for e in co.values() if e.get("band"))
     print("tarifas=%s municipios=%d fichas_leidas=%d pendientes=%d con_banda=%d" % (rates.get("year"), len(rates.get("boroughs", {})), done, left, withband))
 
