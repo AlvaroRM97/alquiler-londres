@@ -1,12 +1,18 @@
-133086422 :: Flag\":7,\"ownershipPercentage\":4,\"rentPrice\":4,\"rentFrequency\":233},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":7,\"councilTaxIncluded\":7,\"annualGroundRent\":4,\"groundRentReviewPeriodInYears\":4,\"groundRentPercentageIncrease\":4,\"annualServiceCharge
-133086422 campo: Ask agent
-144480446 :: Flag\":6,\"ownershipPercentage\":3,\"rentPrice\":3,\"rentFrequency\":160},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":6,\"councilTaxIncluded\":6,\"annualGroundRent\":3,\"groundRentReviewPeriodInYears\":3,\"groundRentPercentageIncrease\":3,\"annualServiceCharge
-144480446 campo: Ask agent
-147747080 :: Flag\":7,\"ownershipPercentage\":4,\"rentPrice\":4,\"rentFrequency\":185},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":7,\"councilTaxIncluded\":7,\"annualGroundRent\":4,\"groundRentReviewPeriodInYears\":4,\"groundRentPercentageIncrease\":4,\"annualServiceCharge
-147747080 campo: Ask agent
-150056147 :: Flag\":7,\"ownershipPercentage\":4,\"rentPrice\":4,\"rentFrequency\":306},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":7,\"councilTaxIncluded\":7,\"annualGroundRent\":4,\"groundRentReviewPeriodInYears\":4,\"groundRentPercentageIncrease\":4,\"annualServiceCharge
-150056147 campo: Ask agent
-158207954 :: Flag\":7,\"ownershipPercentage\":4,\"rentPrice\":4,\"rentFrequency\":201},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":7,\"councilTaxIncluded\":7,\"annualGroundRent\":4,\"groundRentReviewPeriodInYears\":4,\"groundRentPercentageIncrease\":4,\"annualServiceCharge
-158207954 campo: Ask agent
-160206128 :: Flag\":7,\"ownershipPercentage\":4,\"rentPrice\":4,\"rentFrequency\":202},\"(for payment frequency, ask the agent)\",{\"councilTaxExempt\":7,\"councilTaxIncluded\":7,\"annualGroundRent\":4,\"groundRentReviewPeriodInYears\":4,\"groundRentPercentageIncrease\":4,\"annualServiceCharge
-160206128 campo: Ask agent
+133086422 KEY: councilTaxExempt\":7
+133086422 KEY: councilTaxIncluded\":7
+133086422 KEY: councilTaxBand\":235
+144480446 KEY: councilTaxExempt\":6
+144480446 KEY: councilTaxIncluded\":6
+144480446 KEY: councilTaxBand\":3
+147747080 KEY: councilTaxExempt\":7
+147747080 KEY: councilTaxIncluded\":7
+147747080 KEY: councilTaxBand\":4
+94490190 KEY: councilTaxExempt\":7
+94490190 KEY: councilTaxIncluded\":7
+94490190 KEY: councilTaxBand\":227
+94495572 KEY: councilTaxExempt\":7
+94495572 KEY: councilTaxIncluded\":7
+94495572 KEY: councilTaxBand\":4
+95805975 KEY: councilTaxExempt\":7
+95805975 KEY: councilTaxIncluded\":7
+95805975 KEY: councilTaxBand\":240
