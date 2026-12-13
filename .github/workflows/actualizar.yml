@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Leer Rightmove
         env:
           SAVE_SAMPLE: ${{ github.event_name != 'schedule' && '1' || '' }}
@@ -38,7 +40,7 @@ jobs:
           rm -f data/_muestra.json.bak
           git add -A data docs
           git diff --cached --quiet || git commit -m "Actualización $(date -u +%F\ %H:%M) UTC"
-          git pull --rebase -q || true
+          git pull --rebase -X theirs -q || true
           git push
       - name: Avisar por email
         if: always()
