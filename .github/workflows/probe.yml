@@ -2,7 +2,7 @@ name: Prueba council tax
 on:
   push:
     branches: [main]
-    paths: ["scripts/probe.py", "scripts/probe2.py", ".github/workflows/probe.yml"]
+    paths: ["scripts/probe.py", "scripts/probe2.py", "scripts/probe3.py", ".github/workflows/probe.yml"]
 permissions:
   contents: write
 jobs:
@@ -10,11 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/probe2.py
+      - run: python3 scripts/probe3.py
       - run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add data/_probe.json data/_probe2.txt
+          git add data/_probe.json data/_probe2.txt data/_probe3.txt
           git commit -m "Resultado de la prueba de council tax" || true
           git pull --rebase -q || true
           git push || true
