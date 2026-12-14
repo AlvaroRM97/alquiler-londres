@@ -100,7 +100,7 @@ textarea{resize:vertical;min-height:64px}
     <div class="field"><label for="f-size">Tamaño mín. (sq ft)</label><input id="f-size" type="number" inputmode="numeric" min="0" step="25" placeholder="p. ej. 350"></div>
     <div class="field"><label for="f-avail">Disponible antes de</label><input id="f-avail" type="date"></div>
     <div class="field"><label for="f-tmax">Transporte a la oficina (máx. min)</label><input id="f-tmax" type="number" inputmode="numeric" min="0" step="5" placeholder="p. ej. 35"></div>
-    <div class="field"><label for="f-safe">Delitos cerca (nivel máx.)</label><select id="f-safe"><option value="">Todos</option><option value="2">Muy bajo y bajo</option><option value="3">Hasta medio</option><option value="4">Hasta alto</option></select></div>
+    <div class="field"><label for="f-safe">Seguridad (puntuación mín.)</label><select id="f-safe"><option value="">Todas</option><option value="4">4 o más</option><option value="6">6 o más</option><option value="8">8 o más</option></select></div>
     <div class="field"><label for="f-dist">A menos de (km) del punto</label><input id="f-dist" type="number" inputmode="decimal" min="0" step="0.5" placeholder="p. ej. 2"></div>
     <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option><option value="tot">Menor coste total (alquiler + council tax)</option><option value="tt">Más rápido a la oficina (transporte)</option><option value="near">Más cerca del punto (oficina)</option><option value="size">Más grandes primero</option><option value="ppsf">Menor precio por sq ft</option></select></div>
   </section>
@@ -203,8 +203,14 @@ textarea{resize:vertical;min-height:64px}
     if(!cr._q){var v=Object.keys(cr.cells).map(function(x){return cr.cells[x].per_month;}).sort(function(a,b){return a-b;});cr._q=[.2,.4,.6,.8].map(function(p){return v[Math.floor(p*(v.length-1))];});}
     var lv=1+cr._q.filter(function(q){return c.per_month>q;}).length;return {c:c,lv:lv};}
   function topCats(c,n){var t=0,k;for(k in c.cats)t+=c.cats[k];return Object.keys(c.cats).sort(function(a,b){return c.cats[b]-c.cats[a];}).slice(0,n).map(function(x){return (CATS[x]||x)+" "+Math.round(c.cats[x]/t*100)+"%";}).join(", ");}
-  function crimeLine(d){var i=crInfo(d);if(!i)return null;
-    return h("p",{class:"meta crime"},h("span",null,"🛡 Delitos en 1 milla: ~"+i.c.per_month.toLocaleString("es-ES")+"/mes · nivel "+LV[i.lv]+" · sobre todo "+topCats(i.c,3)));}
+  var SC=function(x){return x>=7.5?"#1a7f37":x>=5?"#9a6700":x>=3?"#bc4c00":"#cf222e";};
+  function placesTxt(c){var p=c.places||{},ks=Object.keys(p).filter(function(k){return k!=="aparcamiento"&&p[k]>=10;}).sort(function(a,b){return p[b]-p[a];}).slice(0,3);
+    return ks.length?ks.map(function(k){return k+" (~"+Math.round(p[k])+"/mes)";}).join(", "):"";}
+  function crimeLine(d){var i=crInfo(d);if(!i)return null;var c=i.c,sc=c.score,kids=[];
+    if(sc!=null)kids.push(h("strong",{style:"color:"+SC(sc)},"🛡 Seguridad "+sc.toFixed(1).replace(".",",")+"/10"));
+    kids.push(h("span",null,(sc!=null?" · ":"🛡 ")+"~"+c.per_month.toLocaleString("es-ES")+" delitos/mes en 1 milla"+(c.residents?" (~"+Math.round(c.residents/1000)+" mil habitantes)":"")+" · sobre todo "+topCats(c,3)));
+    var pt=placesTxt(c);if(pt)kids.push(h("span",null," · cerca hay "+pt+": suben las cifras"));
+    return h("p",{class:"meta crime"},kids);}
   function tm(d){var c=com[d.id];return c&&c.transit?c.transit.min:1e9;}
   function commute(d){var c=com[d.id]||{},t=c.transit,parts=[],wm=walkMin(d);if(!t&&!c.bike&&wm==null)return null;
     if(t)parts.push(h("span",null,"🚇 "+t.min+" min"+(t.lines&&t.lines.length?" ("+t.lines.join(" › ")+(t.changes?", "+t.changes+(t.changes===1?" cambio":" cambios"):", directo")+")":"")));
@@ -225,7 +231,7 @@ textarea{resize:vertical;min-height:64px}
       if(f.unseen&&us.seen)return false;if(f.red&&!(d.prev_price&&d.prev_price>d.price))return false;if(f.fav&&!us.fav)return false;
       if(f.furn&&!d.furnished)return false;if(f.bills&&!d.bills)return false;
       if(dist){var k=km(d);if(k==null||k>dist)return false;}
-      var sf=Number(f.safe)||0;if(sf){var ci=crInfo(d);if(!ci||ci.lv>sf)return false;}
+      var sf=Number(f.safe)||0;if(sf){var ci=crInfo(d);if(!ci||ci.c.score==null||ci.c.score<sf)return false;}
       var tmax=Number(f.tmax)||0;if(tmax){var cm=com[d.id];if(!(cm&&cm.transit&&cm.transit.min<=tmax))return false;}
       if(q&&((d.address||"")+" "+(d.agent||"")+" "+(us.note||"")+" "+d.id+" "+(d.summary||"")+" "+(d.features||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;return true;});
     var c={recent:function(a,b){return (b.listed||"").localeCompare(a.listed||"")||a.price-b.price;},asc:function(a,b){return a.price-b.price;},desc:function(a,b){return b.price-a.price;},
@@ -301,12 +307,12 @@ textarea{resize:vertical;min-height:64px}
       ["f-q","f-min","f-max","f-size","f-avail","f-dist","f-tmax"].forEach(function(i){$(i).value="";});["f-zone","f-type","f-safe"].forEach(function(i){$(i).value="";});
       $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-red","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
   function safeTable(){if(!cr||!cr.zones)return;var t=$("safetab");t.textContent="";
-    var rows=Object.keys(cr.zones).map(function(z){return {z:z,v:cr.zones[z]};}).sort(function(a,b){return a.v.per_month-b.v.per_month;});
+    var rows=Object.keys(cr.zones).map(function(z){return {z:z,v:cr.zones[z]};}).sort(function(a,b){return (b.v.score||0)-(a.v.score||0);});
     function cat(v,ks){return ks.reduce(function(s,k){return s+(v.cats[k]||0);},0);}
     var th=function(x){return h("th",{style:"text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);font-size:12px;color:var(--fg-2)"},x);},td=function(x,b){return h("td",{style:"padding:6px 8px;border-bottom:1px solid var(--line)"+(b?";font-weight:600":"")},x);};
-    t.appendChild(h("tr",null,th("Zona"),th("Delitos/mes (1 milla)"),th("Violencia"),th("Robo a personas + atracos"),th("Allanamientos"),th("Antisocial"),th("Principales tipos")));
-    rows.forEach(function(r){var v=r.v;t.appendChild(h("tr",null,td(zname(r.z),true),td(v.per_month.toLocaleString("es-ES"),true),td(String(Math.round(cat(v,["violent-crime"])))),td(String(Math.round(cat(v,["theft-from-the-person","robbery"])))),td(String(Math.round(cat(v,["burglary"])))),td(String(Math.round(cat(v,["anti-social-behaviour"])))),td(topCats(v,3))));});
-    $("safenote").textContent="Media mensual de los últimos "+(cr.months?cr.months.length:3)+" meses con datos ("+(cr.months?cr.months.slice().reverse().join(", "):"")+"), en un radio de 1 milla (1,6 km) alrededor de los pisos de cada zona. Son delitos registrados, no tasas por habitante: las zonas céntricas y turísticas suman más delitos porque tienen mucha más gente de paso. Los niveles de cada piso comparan su entorno con el resto de entornos de esta lista. Fuente: data.police.uk.";
+    t.appendChild(h("tr",null,th("Zona"),th("Seguridad (1–10)"),th("Delitos/mes (1 milla)"),th("Violencia"),th("Robo a personas + atracos"),th("Allanamientos"),th("Antisocial"),th("Principales tipos")));
+    rows.forEach(function(r){var v=r.v;t.appendChild(h("tr",null,td(zname(r.z),true),td(v.score!=null?v.score.toFixed(1).replace(".",","):"–",true),td(v.per_month.toLocaleString("es-ES"),true),td(String(Math.round(cat(v,["violent-crime"])))),td(String(Math.round(cat(v,["theft-from-the-person","robbery"])))),td(String(Math.round(cat(v,["burglary"])))),td(String(Math.round(cat(v,["anti-social-behaviour"])))),td(topCats(v,3))));if(cr.notes&&cr.notes[r.z]){var tr=h("tr",null,h("td",{colspan:"8",style:"padding:2px 8px 10px;border-bottom:1px solid var(--line);font-size:13px;color:var(--fg-2)"},"ℹ️ "+cr.notes[r.z]));t.appendChild(tr);}});
+    $("safenote").textContent="Media mensual de los últimos "+(cr.months?cr.months.length:3)+" meses con datos ("+(cr.months?cr.months.slice().reverse().join(", "):"")+"), en un radio de 1 milla (1,6 km) alrededor de los pisos de cada zona. Puntuación 1–10 (10 = más seguro): delitos ponderados por gravedad (violencia, robos y atracos pesan más; antisocial, drogas y orden público menos; tiendas, bicis y otros hurtos no cuentan) divididos entre los habitantes a 1 milla (Censo 2021), y ordenados frente al resto de entornos de esta lista, no frente a todo Londres. Es orientativa: los centros comerciales, la vida nocturna, las estaciones y los barrios de oficinas generan delitos de gente que no vive allí (en Canary Wharf, pocos residentes elevan la tasa). Fuentes: data.police.uk y ONS/Nomis.";
     $("safebox").hidden=false;}
   function get(p){return fetch(p,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(p);return r.json();});}
   load();
