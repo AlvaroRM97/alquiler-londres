@@ -3603,6 +3603,20 @@
    "walk": 18
   }
  },
+ "95097162": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Southeastern"
+   ],
+   "min": 30,
+   "walk": 22
+  }
+ },
  "95103345": {
   "at": "2026-12-08",
   "bike": {
@@ -16031,6 +16045,78 @@
    ],
    "min": 22,
    "walk": 11
+  }
+ },
+ "96427281": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 13
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Bakerloo"
+   ],
+   "min": 29,
+   "walk": 23
+  }
+ },
+ "96429111": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 44,
+   "walk": 23
+  }
+ },
+ "96429228": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96429249": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Boat RB6"
+   ],
+   "min": 28,
+   "walk": 13
+  }
+ },
+ "96430260": {
+  "at": "2026-12-14",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Southeastern"
+   ],
+   "min": 30,
+   "walk": 22
   }
  }
 }
