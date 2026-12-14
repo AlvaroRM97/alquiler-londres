@@ -2,7 +2,7 @@
  "gone": [],
  "new": [],
  "reduced": [],
- "updated": "2026-12-14T07:50+00:00",
+ "updated": "2026-12-14T08:03+00:00",
  "zones": {
   "battersea": {
    "kept": 109,
@@ -34,11 +34,9 @@
    "total_rightmove": 263
   },
   "dalston-hackney": {
-   "kept": 49,
+   "error": "la página no trae __NEXT_DATA__ (¿bloqueo de Rightmove?)",
    "name": "Dalston (Hackney)",
-   "ok": true,
-   "pages": 3,
-   "total_rightmove": 54
+   "ok": false
   },
   "hammersmith": {
    "kept": 84,

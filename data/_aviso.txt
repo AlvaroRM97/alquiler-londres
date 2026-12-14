@@ -1,0 +1,2 @@
+ERRORES DE LECTURA:
+  Dalston (Hackney): la página no trae __NEXT_DATA__ (¿bloqueo de Rightmove?)

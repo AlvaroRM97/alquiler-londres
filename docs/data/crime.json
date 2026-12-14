@@ -1,6 +1,100 @@
 {
  "cells": {
   "51.45,-0.16": {
+   "_lsoas": [
+    [
+     "Wandsworth 027F",
+     2
+    ],
+    [
+     "Wandsworth 015E",
+     2
+    ],
+    [
+     "Wandsworth 027C",
+     1
+    ],
+    [
+     "Wandsworth 030B",
+     1
+    ],
+    [
+     "Wandsworth 026E",
+     1
+    ],
+    [
+     "Wandsworth 027E",
+     1
+    ],
+    [
+     "Wandsworth 027A",
+     1
+    ],
+    [
+     "Wandsworth 021D",
+     1
+    ],
+    [
+     "Wandsworth 021B",
+     1
+    ],
+    [
+     "Lambeth 023C",
+     1
+    ],
+    [
+     "Wandsworth 024D",
+     1
+    ],
+    [
+     "Wandsworth 017C",
+     1
+    ],
+    [
+     "Wandsworth 021A",
+     1
+    ],
+    [
+     "Wandsworth 026C",
+     1
+    ],
+    [
+     "Wandsworth 015B",
+     1
+    ],
+    [
+     "Wandsworth 017E",
+     1
+    ],
+    [
+     "Wandsworth 017A",
+     1
+    ],
+    [
+     "Lambeth 019D",
+     1
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Lambeth 019A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 117.7,
     "bicycle-theft": 12.7,
@@ -18,9 +112,122 @@
     "violent-crime": 146.3
    },
    "months_ok": 3,
-   "per_month": 660
+   "per_month": 660,
+   "places": {
+    "aparcamiento": 3.7,
+    "comercio": 120.0,
+    "hospital": 1.7,
+    "ocio nocturno": 6.0,
+    "ocio y cultura": 12.0,
+    "parque": 8.0,
+    "transporte": 1.7
+   },
+   "rate": 4.03,
+   "residents": 79100.0,
+   "score": 9.9,
+   "streets": {
+    "Belleville Road": 11.7,
+    "Clapham South": 12.0,
+    "College Gardens": 13.7
+   },
+   "v": 2,
+   "weighted": 319
   },
   "51.45,-0.17": {
+   "_lsoas": [
+    [
+     "Wandsworth 027E",
+     2
+    ],
+    [
+     "Wandsworth 017C",
+     2
+    ],
+    [
+     "Wandsworth 031D",
+     1
+    ],
+    [
+     "Wandsworth 024C",
+     1
+    ],
+    [
+     "Wandsworth 027F",
+     1
+    ],
+    [
+     "Wandsworth 027C",
+     1
+    ],
+    [
+     "Wandsworth 030B",
+     1
+    ],
+    [
+     "Wandsworth 024B",
+     1
+    ],
+    [
+     "Wandsworth 027A",
+     1
+    ],
+    [
+     "Wandsworth 021E",
+     1
+    ],
+    [
+     "Wandsworth 019E",
+     1
+    ],
+    [
+     "Wandsworth 024D",
+     1
+    ],
+    [
+     "Wandsworth 015E",
+     1
+    ],
+    [
+     "Wandsworth 019B",
+     1
+    ],
+    [
+     "Wandsworth 019D",
+     1
+    ],
+    [
+     "Wandsworth 015B",
+     1
+    ],
+    [
+     "Wandsworth 015C",
+     1
+    ],
+    [
+     "Wandsworth 017B",
+     1
+    ],
+    [
+     "Wandsworth 012C",
+     1
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 131.7,
     "bicycle-theft": 16.0,
@@ -38,9 +245,126 @@
     "violent-crime": 182.7
    },
    "months_ok": 3,
-   "per_month": 738
+   "per_month": 738,
+   "places": {
+    "aparcamiento": 4.0,
+    "comercio": 132.3,
+    "hospital": 21.7,
+    "ocio nocturno": 6.0,
+    "ocio y cultura": 22.7,
+    "parque": 4.0,
+    "transporte": 1.7
+   },
+   "rate": 4.4,
+   "residents": 83500.0,
+   "score": 9.7,
+   "streets": {
+    "Clapham South": 12.0,
+    "College Gardens": 13.7,
+    "Prested Road": 12.3
+   },
+   "v": 2,
+   "weighted": 367
   },
   "51.46,-0.16": {
+   "_lsoas": [
+    [
+     "Wandsworth 015E",
+     2
+    ],
+    [
+     "Wandsworth 024D",
+     1
+    ],
+    [
+     "Wandsworth 017C",
+     1
+    ],
+    [
+     "Wandsworth 021A",
+     1
+    ],
+    [
+     "Wandsworth 026C",
+     1
+    ],
+    [
+     "Wandsworth 015B",
+     1
+    ],
+    [
+     "Wandsworth 017E",
+     1
+    ],
+    [
+     "Wandsworth 017A",
+     1
+    ],
+    [
+     "Lambeth 019D",
+     1
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Lambeth 019A",
+     1
+    ],
+    [
+     "Wandsworth 007B",
+     1
+    ],
+    [
+     "Wandsworth 008E",
+     1
+    ],
+    [
+     "Wandsworth 008D",
+     1
+    ],
+    [
+     "Wandsworth 005C",
+     1
+    ],
+    [
+     "Lambeth 013C",
+     1
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Wandsworth 003B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 013A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 215.0,
     "bicycle-theft": 24.0,
@@ -58,9 +382,121 @@
     "violent-crime": 212.0
    },
    "months_ok": 3,
-   "per_month": 938
+   "per_month": 938,
+   "places": {
+    "aparcamiento": 9.0,
+    "comercio": 74.3,
+    "ocio nocturno": 7.7,
+    "ocio y cultura": 17.7,
+    "parque": 9.0,
+    "transporte": 11.7
+   },
+   "rate": 4.92,
+   "residents": 97300.0,
+   "score": 8.8,
+   "streets": {
+    "Clapham Common": 16.3,
+    "Clapham Common South Side": 23.3,
+    "The Pavement": 20.0
+   },
+   "v": 2,
+   "weighted": 479
   },
   "51.46,-0.17": {
+   "_lsoas": [
+    [
+     "Wandsworth 017C",
+     2
+    ],
+    [
+     "Wandsworth 008A",
+     2
+    ],
+    [
+     "Wandsworth 019E",
+     1
+    ],
+    [
+     "Wandsworth 024D",
+     1
+    ],
+    [
+     "Wandsworth 015E",
+     1
+    ],
+    [
+     "Wandsworth 019B",
+     1
+    ],
+    [
+     "Wandsworth 019D",
+     1
+    ],
+    [
+     "Wandsworth 015B",
+     1
+    ],
+    [
+     "Wandsworth 015C",
+     1
+    ],
+    [
+     "Wandsworth 017B",
+     1
+    ],
+    [
+     "Wandsworth 012C",
+     1
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Wandsworth 004H",
+     1
+    ],
+    [
+     "Wandsworth 007B",
+     1
+    ],
+    [
+     "Wandsworth 012E",
+     1
+    ],
+    [
+     "Wandsworth 008D",
+     1
+    ],
+    [
+     "Wandsworth 005C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023D",
+     1
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 197.7,
     "bicycle-theft": 25.3,
@@ -78,9 +514,125 @@
     "violent-crime": 205.7
    },
    "months_ok": 3,
-   "per_month": 868
+   "per_month": 868,
+   "places": {
+    "aparcamiento": 9.3,
+    "comercio": 90.7,
+    "ocio nocturno": 10.0,
+    "ocio y cultura": 16.7,
+    "parque": 8.0,
+    "transporte": 12.3
+   },
+   "rate": 4.74,
+   "residents": 94300.0,
+   "score": 9.1,
+   "streets": {
+    "Belleville Road": 11.7,
+    "Prested Road": 12.3,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 447
   },
   "51.46,-0.18": {
+   "_lsoas": [
+    [
+     "Wandsworth 015E",
+     2
+    ],
+    [
+     "Wandsworth 025A",
+     1
+    ],
+    [
+     "Wandsworth 018A",
+     1
+    ],
+    [
+     "Wandsworth 019D",
+     1
+    ],
+    [
+     "Wandsworth 017C",
+     1
+    ],
+    [
+     "Wandsworth 018F",
+     1
+    ],
+    [
+     "Wandsworth 019B",
+     1
+    ],
+    [
+     "Wandsworth 019F",
+     1
+    ],
+    [
+     "Wandsworth 015C",
+     1
+    ],
+    [
+     "Wandsworth 010B",
+     1
+    ],
+    [
+     "Wandsworth 012C",
+     1
+    ],
+    [
+     "Wandsworth 012D",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 025B",
+     1
+    ],
+    [
+     "Wandsworth 010I",
+     1
+    ],
+    [
+     "Wandsworth 007C",
+     1
+    ],
+    [
+     "Wandsworth 008B",
+     1
+    ],
+    [
+     "Wandsworth 008E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 025C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023D",
+     1
+    ],
+    [
+     "Wandsworth 004G",
+     1
+    ],
+    [
+     "Wandsworth 007D",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 189.3,
     "bicycle-theft": 26.3,
@@ -98,9 +650,129 @@
     "violent-crime": 220.7
    },
    "months_ok": 3,
-   "per_month": 916
+   "per_month": 916,
+   "places": {
+    "aparcamiento": 12.3,
+    "comercio": 131.7,
+    "ocio nocturno": 7.7,
+    "ocio y cultura": 17.0,
+    "parque": 4.0,
+    "transporte": 29.7
+   },
+   "rate": 4.92,
+   "residents": 97100.0,
+   "score": 8.7,
+   "streets": {
+    "Prested Road": 12.3,
+    "Simpson Street": 12.3,
+    "Wandsworth High Street": 12.3
+   },
+   "v": 2,
+   "weighted": 478
   },
   "51.47,-0.13": {
+   "_lsoas": [
+    [
+     "Lambeth 013D",
+     1
+    ],
+    [
+     "Lambeth 017B",
+     1
+    ],
+    [
+     "Lambeth 017D",
+     1
+    ],
+    [
+     "Lambeth 015E",
+     1
+    ],
+    [
+     "Lambeth 016B",
+     1
+    ],
+    [
+     "Lambeth 013B",
+     1
+    ],
+    [
+     "Lambeth 013C",
+     1
+    ],
+    [
+     "Lambeth 012D",
+     1
+    ],
+    [
+     "Lambeth 010D",
+     1
+    ],
+    [
+     "Lambeth 011F",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010B",
+     1
+    ],
+    [
+     "Lambeth 011D",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039C",
+     1
+    ],
+    [
+     "Lambeth 006C",
+     1
+    ],
+    [
+     "Lambeth 006D",
+     1
+    ],
+    [
+     "Lambeth 007C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 004D",
+     1
+    ],
+    [
+     "Lambeth 004E",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 393.0,
     "bicycle-theft": 32.3,
@@ -118,9 +790,121 @@
     "violent-crime": 380.3
    },
    "months_ok": 3,
-   "per_month": 1778
+   "per_month": 1778,
+   "places": {
+    "aparcamiento": 19.0,
+    "comercio": 155.0,
+    "ocio nocturno": 80.0,
+    "ocio y cultura": 32.0,
+    "parque": 1.0,
+    "transporte": 37.3
+   },
+   "rate": 8.05,
+   "residents": 128700.0,
+   "score": 2.8,
+   "streets": {
+    "Brixton": 79.3,
+    "Circus Road West": 29.3,
+    "Further/higher Educational Building": 37.0
+   },
+   "v": 2,
+   "weighted": 1035
   },
   "51.47,-0.14": {
+   "_lsoas": [
+    [
+     "Lambeth 013D",
+     2
+    ],
+    [
+     "Wandsworth 038E",
+     2
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Lambeth 017B",
+     1
+    ],
+    [
+     "Lambeth 017D",
+     1
+    ],
+    [
+     "Lambeth 015E",
+     1
+    ],
+    [
+     "Wandsworth 005C",
+     1
+    ],
+    [
+     "Lambeth 013C",
+     1
+    ],
+    [
+     "Lambeth 012B",
+     1
+    ],
+    [
+     "Lambeth 010D",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 012A",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010C",
+     1
+    ],
+    [
+     "Wandsworth 001A",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039A",
+     1
+    ],
+    [
+     "Lambeth 008A",
+     1
+    ],
+    [
+     "Lambeth 006D",
+     1
+    ],
+    [
+     "Wandsworth 001B",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Lambeth 004I",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 290.3,
     "bicycle-theft": 26.7,
@@ -138,9 +922,125 @@
     "violent-crime": 276.7
    },
    "months_ok": 3,
-   "per_month": 1304
+   "per_month": 1304,
+   "places": {
+    "aparcamiento": 14.3,
+    "comercio": 121.3,
+    "ocio nocturno": 40.7,
+    "ocio y cultura": 34.7,
+    "parque": 5.3,
+    "transporte": 3.7
+   },
+   "rate": 7.23,
+   "residents": 103000.0,
+   "score": 4.0,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Clapham Common South Side": 23.3,
+    "Edgeley Lane": 20.7
+   },
+   "v": 2,
+   "weighted": 744
   },
   "51.47,-0.15": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     2
+    ],
+    [
+     "Wandsworth 008C",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Lambeth 019A",
+     1
+    ],
+    [
+     "Lambeth 017C",
+     1
+    ],
+    [
+     "Wandsworth 008E",
+     1
+    ],
+    [
+     "Wandsworth 009E",
+     1
+    ],
+    [
+     "Lambeth 013E",
+     1
+    ],
+    [
+     "Lambeth 013C",
+     1
+    ],
+    [
+     "Lambeth 012B",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 012A",
+     1
+    ],
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Wandsworth 003C",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Lambeth 008A",
+     1
+    ],
+    [
+     "Wandsworth 001C",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Wandsworth 038B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 261.7,
     "bicycle-theft": 30.0,
@@ -158,9 +1058,125 @@
     "violent-crime": 258.0
    },
    "months_ok": 3,
-   "per_month": 1204
+   "per_month": 1204,
+   "places": {
+    "aparcamiento": 21.0,
+    "comercio": 96.3,
+    "ocio nocturno": 36.7,
+    "ocio y cultura": 51.0,
+    "parque": 10.7,
+    "transporte": 13.0
+   },
+   "rate": 6.46,
+   "residents": 102400.0,
+   "score": 5.3,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Clapham Common South Side": 23.3,
+    "Edgeley Lane": 20.7
+   },
+   "v": 2,
+   "weighted": 661
   },
   "51.47,-0.16": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     2
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Lambeth 019A",
+     1
+    ],
+    [
+     "Wandsworth 007B",
+     1
+    ],
+    [
+     "Wandsworth 008E",
+     1
+    ],
+    [
+     "Wandsworth 008D",
+     1
+    ],
+    [
+     "Wandsworth 005C",
+     1
+    ],
+    [
+     "Lambeth 013C",
+     1
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Wandsworth 003B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 013A",
+     1
+    ],
+    [
+     "Wandsworth 004D",
+     1
+    ],
+    [
+     "Wandsworth 003C",
+     1
+    ],
+    [
+     "Wandsworth 039E",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021A",
+     1
+    ],
+    [
+     "Wandsworth 001C",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 231.0,
     "bicycle-theft": 26.0,
@@ -178,9 +1194,117 @@
     "violent-crime": 217.0
    },
    "months_ok": 3,
-   "per_month": 909
+   "per_month": 909,
+   "places": {
+    "aparcamiento": 11.3,
+    "comercio": 79.0,
+    "ocio nocturno": 5.3,
+    "ocio y cultura": 21.7,
+    "parque": 8.3,
+    "transporte": 12.7
+   },
+   "rate": 5.32,
+   "residents": 94200.0,
+   "score": 7.9,
+   "streets": {
+    "Belleville Road": 11.7,
+    "Prested Road": 12.3,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 501
   },
   "51.47,-0.17": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     3
+    ],
+    [
+     "Wandsworth 008A",
+     2
+    ],
+    [
+     "Wandsworth 012C",
+     1
+    ],
+    [
+     "Wandsworth 012A",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 009A",
+     1
+    ],
+    [
+     "Wandsworth 009D",
+     1
+    ],
+    [
+     "Wandsworth 004H",
+     1
+    ],
+    [
+     "Wandsworth 007B",
+     1
+    ],
+    [
+     "Wandsworth 012E",
+     1
+    ],
+    [
+     "Wandsworth 008D",
+     1
+    ],
+    [
+     "Wandsworth 005C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023D",
+     1
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023G",
+     1
+    ],
+    [
+     "Wandsworth 004D",
+     1
+    ],
+    [
+     "Wandsworth 004B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021A",
+     1
+    ],
+    [
+     "Wandsworth 001D",
+     1
+    ],
+    [
+     "Wandsworth 001B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 250.0,
     "bicycle-theft": 29.3,
@@ -198,9 +1322,129 @@
     "violent-crime": 254.3
    },
    "months_ok": 3,
-   "per_month": 1004
+   "per_month": 1004,
+   "places": {
+    "aparcamiento": 16.7,
+    "comercio": 103.3,
+    "ocio nocturno": 10.7,
+    "ocio y cultura": 26.7,
+    "parque": 7.7,
+    "transporte": 12.3
+   },
+   "rate": 5.68,
+   "residents": 96400.0,
+   "score": 6.8,
+   "streets": {
+    "Belleville Road": 11.7,
+    "Prested Road": 12.3,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 548
   },
   "51.47,-0.18": {
+   "_lsoas": [
+    [
+     "Wandsworth 010B",
+     1
+    ],
+    [
+     "Wandsworth 012C",
+     1
+    ],
+    [
+     "Wandsworth 012D",
+     1
+    ],
+    [
+     "Wandsworth 015A",
+     1
+    ],
+    [
+     "Wandsworth 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 025B",
+     1
+    ],
+    [
+     "Wandsworth 010I",
+     1
+    ],
+    [
+     "Wandsworth 007C",
+     1
+    ],
+    [
+     "Wandsworth 008B",
+     1
+    ],
+    [
+     "Wandsworth 008E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 025C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023D",
+     1
+    ],
+    [
+     "Wandsworth 004G",
+     1
+    ],
+    [
+     "Wandsworth 007D",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023G",
+     1
+    ],
+    [
+     "Wandsworth 004B",
+     1
+    ],
+    [
+     "Wandsworth 003C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 021F",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021B",
+     1
+    ],
+    [
+     "Wandsworth 001D",
+     1
+    ],
+    [
+     "Wandsworth 001A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 232.3,
     "bicycle-theft": 30.3,
@@ -218,9 +1462,130 @@
     "violent-crime": 263.7
    },
    "months_ok": 3,
-   "per_month": 1020
+   "per_month": 1020,
+   "places": {
+    "aparcamiento": 14.7,
+    "comercio": 110.0,
+    "hospital": 17.0,
+    "ocio nocturno": 20.3,
+    "ocio y cultura": 27.7,
+    "parque": 4.3,
+    "transporte": 12.3
+   },
+   "rate": 5.52,
+   "residents": 100700.0,
+   "score": 6.9,
+   "streets": {
+    "Barclay Road": 17.0,
+    "Prested Road": 12.3,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 556
   },
   "51.48,-0.13": {
+   "_lsoas": [
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010B",
+     1
+    ],
+    [
+     "Lambeth 011D",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039C",
+     1
+    ],
+    [
+     "Lambeth 006C",
+     1
+    ],
+    [
+     "Lambeth 006D",
+     1
+    ],
+    [
+     "Lambeth 007C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 004D",
+     1
+    ],
+    [
+     "Lambeth 004C",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ],
+    [
+     "Westminster 023F",
+     1
+    ],
+    [
+     "Westminster 024B",
+     1
+    ],
+    [
+     "Wandsworth 038A",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 005B",
+     1
+    ],
+    [
+     "Westminster 022C",
+     1
+    ],
+    [
+     "Westminster 022A",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003F",
+     1
+    ],
+    [
+     "Lambeth 003B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 351.0,
     "bicycle-theft": 33.3,
@@ -238,9 +1603,129 @@
     "violent-crime": 289.3
    },
    "months_ok": 3,
-   "per_month": 1445
+   "per_month": 1445,
+   "places": {
+    "aparcamiento": 19.3,
+    "comercio": 119.7,
+    "hospital": 3.7,
+    "ocio nocturno": 30.0,
+    "ocio y cultura": 23.7,
+    "transporte": 33.3
+   },
+   "rate": 6.94,
+   "residents": 129900.0,
+   "score": 4.5,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Parry Street": 18.0,
+    "Vauxhall": 24.3
+   },
+   "v": 2,
+   "weighted": 901
   },
   "51.48,-0.14": {
+   "_lsoas": [
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Lambeth 012A",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010B",
+     1
+    ],
+    [
+     "Wandsworth 001A",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039A",
+     1
+    ],
+    [
+     "Lambeth 004D",
+     1
+    ],
+    [
+     "Lambeth 006D",
+     1
+    ],
+    [
+     "Wandsworth 001B",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Wandsworth 038B",
+     1
+    ],
+    [
+     "Lambeth 004I",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018C",
+     1
+    ],
+    [
+     "Westminster 023F",
+     1
+    ],
+    [
+     "Westminster 024A",
+     1
+    ],
+    [
+     "Wandsworth 038A",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018D",
+     1
+    ],
+    [
+     "Westminster 023G",
+     1
+    ],
+    [
+     "Westminster 022D",
+     1
+    ],
+    [
+     "Westminster 024C",
+     1
+    ],
+    [
+     "Lambeth 003F",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 301.3,
     "bicycle-theft": 28.0,
@@ -258,9 +1743,126 @@
     "violent-crime": 266.7
    },
    "months_ok": 3,
-   "per_month": 1289
+   "per_month": 1289,
+   "places": {
+    "aparcamiento": 21.0,
+    "comercio": 114.3,
+    "hospital": 4.0,
+    "ocio nocturno": 30.0,
+    "ocio y cultura": 15.3,
+    "parque": 4.0,
+    "transporte": 74.7
+   },
+   "rate": 6.43,
+   "residents": 121500.0,
+   "score": 5.6,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Parry Street": 18.0,
+    "Vauxhall": 24.3
+   },
+   "v": 2,
+   "weighted": 782
   },
   "51.48,-0.15": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     2
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 012A",
+     1
+    ],
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Wandsworth 003C",
+     1
+    ],
+    [
+     "Wandsworth 039B",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Lambeth 008A",
+     1
+    ],
+    [
+     "Wandsworth 001C",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Wandsworth 038B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018C",
+     1
+    ],
+    [
+     "Westminster 023F",
+     1
+    ],
+    [
+     "Westminster 024A",
+     1
+    ],
+    [
+     "Westminster 024G",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018D",
+     1
+    ],
+    [
+     "Westminster 023H",
+     1
+    ],
+    [
+     "Westminster 022E",
+     1
+    ],
+    [
+     "Westminster 024F",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 274.0,
     "bicycle-theft": 23.7,
@@ -278,9 +1880,121 @@
     "violent-crime": 234.7
    },
    "months_ok": 3,
-   "per_month": 1093
+   "per_month": 1093,
+   "places": {
+    "aparcamiento": 31.3,
+    "comercio": 116.0,
+    "hospital": 4.0,
+    "ocio y cultura": 21.7,
+    "parque": 4.0,
+    "transporte": 42.3
+   },
+   "rate": 5.4,
+   "residents": 112600.0,
+   "score": 7.5,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Eccleston Place": 13.7,
+    "Glasgow Terrace": 16.3
+   },
+   "v": 2,
+   "weighted": 608
   },
   "51.48,-0.16": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     2
+    ],
+    [
+     "Kensington and Chelsea 018B",
+     2
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 008A",
+     1
+    ],
+    [
+     "Wandsworth 003B",
+     1
+    ],
+    [
+     "Wandsworth 005A",
+     1
+    ],
+    [
+     "Lambeth 013A",
+     1
+    ],
+    [
+     "Wandsworth 004D",
+     1
+    ],
+    [
+     "Wandsworth 003C",
+     1
+    ],
+    [
+     "Wandsworth 039E",
+     1
+    ],
+    [
+     "Wandsworth 039D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021A",
+     1
+    ],
+    [
+     "Wandsworth 001C",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019D",
+     1
+    ],
+    [
+     "Westminster 023F",
+     1
+    ],
+    [
+     "Westminster 023D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 016F",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018E",
+     1
+    ],
+    [
+     "Westminster 023H",
+     1
+    ],
+    [
+     "Westminster 022C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 228.7,
     "bicycle-theft": 23.0,
@@ -298,9 +2012,118 @@
     "violent-crime": 239.3
    },
    "months_ok": 3,
-   "per_month": 994
+   "per_month": 994,
+   "places": {
+    "aparcamiento": 38.3,
+    "comercio": 81.7,
+    "hospital": 23.0,
+    "ocio nocturno": 8.0,
+    "ocio y cultura": 21.7,
+    "parque": 4.0,
+    "transporte": 42.3
+   },
+   "rate": 5.34,
+   "residents": 99900.0,
+   "score": 7.8,
+   "streets": {
+    "Circus Road West": 29.3,
+    "Glasgow Terrace": 16.3,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 533
   },
   "51.48,-0.17": {
+   "_lsoas": [
+    [
+     "Wandsworth 001A",
+     3
+    ],
+    [
+     "Wandsworth 008A",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 023D",
+     1
+    ],
+    [
+     "Wandsworth 004E",
+     1
+    ],
+    [
+     "Wandsworth 005B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 023G",
+     1
+    ],
+    [
+     "Wandsworth 004D",
+     1
+    ],
+    [
+     "Wandsworth 004B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 021A",
+     1
+    ],
+    [
+     "Wandsworth 001C",
+     1
+    ],
+    [
+     "Wandsworth 038C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 017C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 017E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 020F",
+     1
+    ],
+    [
+     "Kensington and Chelsea 019E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 018E",
+     1
+    ],
+    [
+     "Westminster 023H",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 212.0,
     "bicycle-theft": 22.0,
@@ -318,9 +2141,122 @@
     "violent-crime": 229.7
    },
    "months_ok": 3,
-   "per_month": 922
+   "per_month": 922,
+   "places": {
+    "aparcamiento": 25.3,
+    "comercio": 83.3,
+    "hospital": 23.0,
+    "ocio nocturno": 17.3,
+    "ocio y cultura": 20.7,
+    "parque": 4.0,
+    "transporte": 2.7
+   },
+   "rate": 5.76,
+   "residents": 86600.0,
+   "score": 6.6,
+   "streets": {
+    "Bramlands Close": 11.0,
+    "Further/higher Educational Building": 13.0,
+    "Simpson Street": 12.3
+   },
+   "v": 2,
+   "weighted": 499
   },
   "51.48,-0.21": {
+   "_lsoas": [
+    [
+     "Hammersmith and Fulham 024A",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 018B",
+     2
+    ],
+    [
+     "Wandsworth 006B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 024D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 024C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 025C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 022C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 021B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 019C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 021F",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 017A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 201.3,
     "bicycle-theft": 32.3,
@@ -338,9 +2274,117 @@
     "violent-crime": 211.3
    },
    "months_ok": 3,
-   "per_month": 896
+   "per_month": 896,
+   "places": {
+    "aparcamiento": 3.0,
+    "comercio": 98.7,
+    "ocio nocturno": 7.3,
+    "ocio y cultura": 18.3,
+    "parque": 3.7,
+    "transporte": 1.7
+   },
+   "rate": 4.0,
+   "residents": 114000.0,
+   "score": 10.0,
+   "streets": {
+    "Barclay Road": 17.3,
+    "Claybrook Road": 21.7,
+    "Fulham Broadway": 18.3
+   },
+   "v": 2,
+   "weighted": 456
   },
   "51.48,-0.22": {
+   "_lsoas": [
+    [
+     "Richmond upon Thames 001C",
+     3
+    ],
+    [
+     "Richmond upon Thames 001F",
+     2
+    ],
+    [
+     "Wandsworth 006B",
+     1
+    ],
+    [
+     "Wandsworth 006C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 024A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 024C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 022C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 021B",
+     1
+    ],
+    [
+     "Richmond upon Thames 001D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 022A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017C",
+     1
+    ],
+    [
+     "Richmond upon Thames 001G",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 016D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 195.7,
     "bicycle-theft": 30.0,
@@ -358,9 +2402,116 @@
     "violent-crime": 201.0
    },
    "months_ok": 3,
-   "per_month": 873
+   "per_month": 873,
+   "places": {
+    "aparcamiento": 2.3,
+    "comercio": 119.3,
+    "ocio y cultura": 55.0,
+    "parque": 1.3,
+    "transporte": 1.7
+   },
+   "rate": 4.54,
+   "residents": 94800.0,
+   "score": 9.4,
+   "streets": {
+    "Barclay Road": 17.3,
+    "Claybrook Road": 21.7,
+    "Hammersmith Broadway": 31.3
+   },
+   "v": 2,
+   "weighted": 430
   },
   "51.49,-0.00": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     3
+    ],
+    [
+     "Greenwich 038B",
+     2
+    ],
+    [
+     "Greenwich 035G",
+     1
+    ],
+    [
+     "Greenwich 037B",
+     1
+    ],
+    [
+     "Greenwich 016D",
+     1
+    ],
+    [
+     "Greenwich 016C",
+     1
+    ],
+    [
+     "Tower Hamlets 031C",
+     1
+    ],
+    [
+     "Greenwich 040E",
+     1
+    ],
+    [
+     "Greenwich 037G",
+     1
+    ],
+    [
+     "Greenwich 037C",
+     1
+    ],
+    [
+     "Tower Hamlets 031B",
+     1
+    ],
+    [
+     "Tower Hamlets 030C",
+     1
+    ],
+    [
+     "Greenwich 040D",
+     1
+    ],
+    [
+     "Greenwich 037E",
+     1
+    ],
+    [
+     "Greenwich 037D",
+     1
+    ],
+    [
+     "Tower Hamlets 036E",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Greenwich 041D",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ],
+    [
+     "Greenwich 041A",
+     1
+    ],
+    [
+     "Newham 042F",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 159.3,
     "bicycle-theft": 17.0,
@@ -378,9 +2529,108 @@
     "violent-crime": 221.7
    },
    "months_ok": 3,
-   "per_month": 772
+   "per_month": 772,
+   "places": {
+    "aparcamiento": 48.0,
+    "comercio": 67.3,
+    "ocio y cultura": 47.3,
+    "parque": 6.7,
+    "transporte": 4.0
+   },
+   "rate": 4.94,
+   "residents": 90800.0,
+   "score": 8.5,
+   "streets": {
+    "Cutty Sark For Maritime Greenwich": 16.7,
+    "Further/higher Educational Building": 15.3,
+    "Mell Street": 15.7
+   },
+   "v": 2,
+   "weighted": 449
   },
   "51.49,-0.01": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     4
+    ],
+    [
+     "Tower Hamlets 030C",
+     3
+    ],
+    [
+     "Lewisham 002E",
+     1
+    ],
+    [
+     "Greenwich 035H",
+     1
+    ],
+    [
+     "Greenwich 038B",
+     1
+    ],
+    [
+     "Greenwich 037B",
+     1
+    ],
+    [
+     "Greenwich 016D",
+     1
+    ],
+    [
+     "Lewisham 002C",
+     1
+    ],
+    [
+     "Tower Hamlets 031C",
+     1
+    ],
+    [
+     "Greenwich 040E",
+     1
+    ],
+    [
+     "Greenwich 037G",
+     1
+    ],
+    [
+     "Tower Hamlets 031G",
+     1
+    ],
+    [
+     "Tower Hamlets 031B",
+     1
+    ],
+    [
+     "Tower Hamlets 030D",
+     1
+    ],
+    [
+     "Greenwich 037E",
+     1
+    ],
+    [
+     "Tower Hamlets 032A",
+     1
+    ],
+    [
+     "Tower Hamlets 032E",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 188.7,
     "bicycle-theft": 18.7,
@@ -398,9 +2648,119 @@
     "violent-crime": 228.7
    },
    "months_ok": 3,
-   "per_month": 857
+   "per_month": 857,
+   "places": {
+    "aparcamiento": 45.0,
+    "comercio": 74.7,
+    "ocio y cultura": 13.0,
+    "parque": 0.3
+   },
+   "rate": 5.42,
+   "residents": 89600.0,
+   "score": 7.3,
+   "streets": {
+    "Bruford Court": 40.3,
+    "Cutty Sark For Maritime Greenwich": 16.7,
+    "Mell Street": 15.7
+   },
+   "v": 2,
+   "weighted": 486
   },
   "51.49,-0.02": {
+   "_lsoas": [
+    [
+     "Greenwich 038B",
+     2
+    ],
+    [
+     "Tower Hamlets 030C",
+     2
+    ],
+    [
+     "Lewisham 039B",
+     1
+    ],
+    [
+     "Lewisham 002E",
+     1
+    ],
+    [
+     "Greenwich 035B",
+     1
+    ],
+    [
+     "Lewisham 002A",
+     1
+    ],
+    [
+     "Lewisham 002C",
+     1
+    ],
+    [
+     "Greenwich 035C",
+     1
+    ],
+    [
+     "Greenwich 040E",
+     1
+    ],
+    [
+     "Lewisham 001A",
+     1
+    ],
+    [
+     "Lewisham 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 031A",
+     1
+    ],
+    [
+     "Tower Hamlets 030D",
+     1
+    ],
+    [
+     "Southwark 008C",
+     1
+    ],
+    [
+     "Tower Hamlets 031F",
+     1
+    ],
+    [
+     "Tower Hamlets 032E",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Tower Hamlets 030B",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Greenwich 040A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 205.0,
     "bicycle-theft": 21.0,
@@ -418,9 +2778,127 @@
     "violent-crime": 246.7
    },
    "months_ok": 3,
-   "per_month": 926
+   "per_month": 926,
+   "places": {
+    "aparcamiento": 33.3,
+    "comercio": 73.0,
+    "ocio y cultura": 13.0,
+    "transporte": 0.7
+   },
+   "rate": 4.62,
+   "residents": 117000.0,
+   "score": 9.3,
+   "streets": {
+    "Bruford Court": 40.3,
+    "Cutty Sark For Maritime Greenwich": 16.7,
+    "Deptford High Street": 26.7
+   },
+   "v": 2,
+   "weighted": 541
   },
   "51.49,-0.03": {
+   "_lsoas": [
+    [
+     "Lewisham 003C",
+     1
+    ],
+    [
+     "Lewisham 039B",
+     1
+    ],
+    [
+     "Lewisham 002E",
+     1
+    ],
+    [
+     "Greenwich 035B",
+     1
+    ],
+    [
+     "Greenwich 038B",
+     1
+    ],
+    [
+     "Lewisham 003A",
+     1
+    ],
+    [
+     "Lewisham 002A",
+     1
+    ],
+    [
+     "Lewisham 002C",
+     1
+    ],
+    [
+     "Greenwich 035C",
+     1
+    ],
+    [
+     "Tower Hamlets 031C",
+     1
+    ],
+    [
+     "Lewisham 001B",
+     1
+    ],
+    [
+     "Lewisham 001H",
+     1
+    ],
+    [
+     "Lewisham 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 031A",
+     1
+    ],
+    [
+     "Tower Hamlets 031B",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Tower Hamlets 031F",
+     1
+    ],
+    [
+     "Tower Hamlets 032A",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 194.3,
     "bicycle-theft": 26.7,
@@ -438,9 +2916,124 @@
     "violent-crime": 264.0
    },
    "months_ok": 3,
-   "per_month": 962
+   "per_month": 962,
+   "places": {
+    "aparcamiento": 26.0,
+    "comercio": 53.0,
+    "ocio y cultura": 21.7,
+    "parque": 2.3,
+    "transporte": 1.7
+   },
+   "rate": 5.01,
+   "residents": 118600.0,
+   "score": 8.2,
+   "streets": {
+    "Bruford Court": 40.3,
+    "Deptford High Street": 26.7,
+    "Welland Street": 12.3
+   },
+   "v": 2,
+   "weighted": 594
   },
   "51.49,-0.21": {
+   "_lsoas": [
+    [
+     "Hammersmith and Fulham 018B",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 018C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 019C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 020A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 017A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 012A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 011D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 011B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 007B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 011C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 283.7,
     "bicycle-theft": 41.0,
@@ -458,9 +3051,122 @@
     "violent-crime": 321.0
    },
    "months_ok": 3,
-   "per_month": 1312
+   "per_month": 1312,
+   "places": {
+    "aparcamiento": 6.7,
+    "comercio": 129.0,
+    "hospital": 1.3,
+    "ocio nocturno": 16.7,
+    "ocio y cultura": 55.0,
+    "parque": 2.0,
+    "transporte": 47.3
+   },
+   "rate": 5.99,
+   "residents": 112200.0,
+   "score": 6.2,
+   "streets": {
+    "Claybrook Road": 21.7,
+    "Earl's Court Road": 24.0,
+    "Hammersmith Broadway": 31.3
+   },
+   "v": 2,
+   "weighted": 672
   },
   "51.49,-0.22": {
+   "_lsoas": [
+    [
+     "Richmond upon Thames 001F",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 011A",
+     2
+    ],
+    [
+     "Richmond upon Thames 001D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 019D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 017C",
+     1
+    ],
+    [
+     "Richmond upon Thames 001G",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 016D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 012A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 015A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 269.7,
     "bicycle-theft": 34.3,
@@ -478,9 +3184,117 @@
     "violent-crime": 302.3
    },
    "months_ok": 3,
-   "per_month": 1251
+   "per_month": 1251,
+   "places": {
+    "aparcamiento": 7.0,
+    "comercio": 177.3,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 56.7,
+    "parque": 17.0,
+    "transporte": 40.3
+   },
+   "rate": 6.42,
+   "residents": 98000.0,
+   "score": 5.7,
+   "streets": {
+    "A402": 24.0,
+    "Hammersmith Broadway": 31.3,
+    "Richford Street": 24.3
+   },
+   "v": 2,
+   "weighted": 630
   },
   "51.49,-0.23": {
+   "_lsoas": [
+    [
+     "Richmond upon Thames 001F",
+     2
+    ],
+    [
+     "Richmond upon Thames 001G",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 011A",
+     2
+    ],
+    [
+     "Richmond upon Thames 001A",
+     1
+    ],
+    [
+     "Richmond upon Thames 001D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 022A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 016B",
+     1
+    ],
+    [
+     "Hounslow 001E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014A",
+     1
+    ],
+    [
+     "Hounslow 001D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 012E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 204.7,
     "bicycle-theft": 24.0,
@@ -498,9 +3312,121 @@
     "violent-crime": 242.0
    },
    "months_ok": 3,
-   "per_month": 1003
+   "per_month": 1003,
+   "places": {
+    "aparcamiento": 6.3,
+    "comercio": 130.3,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 56.3,
+    "parque": 2.3,
+    "transporte": 41.7
+   },
+   "rate": 5.85,
+   "residents": 84400.0,
+   "score": 6.5,
+   "streets": {
+    "Claybrook Road": 21.7,
+    "Hammersmith Broadway": 31.3,
+    "Richford Street": 24.3
+   },
+   "v": 2,
+   "weighted": 494
   },
   "51.49,-0.24": {
+   "_lsoas": [
+    [
+     "Richmond upon Thames 001F",
+     2
+    ],
+    [
+     "Hounslow 001E",
+     2
+    ],
+    [
+     "Hounslow 007B",
+     1
+    ],
+    [
+     "Richmond upon Thames 001B",
+     1
+    ],
+    [
+     "Richmond upon Thames 001A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018C",
+     1
+    ],
+    [
+     "Hounslow 001A",
+     1
+    ],
+    [
+     "Hounslow 007A",
+     1
+    ],
+    [
+     "Richmond upon Thames 001G",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 018B",
+     1
+    ],
+    [
+     "Hounslow 007E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hounslow 029D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Ealing 034B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 007B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 152.7,
     "bicycle-theft": 24.0,
@@ -518,9 +3444,105 @@
     "violent-crime": 198.0
    },
    "months_ok": 3,
-   "per_month": 846
+   "per_month": 846,
+   "places": {
+    "aparcamiento": 23.7,
+    "comercio": 73.7,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 49.3,
+    "parque": 5.3,
+    "transporte": 41.7
+   },
+   "rate": 5.47,
+   "residents": 74800.0,
+   "score": 7.2,
+   "streets": {
+    "Claybrook Road": 21.7,
+    "Hammersmith Broadway": 31.3,
+    "Richford Street": 24.3
+   },
+   "v": 2,
+   "weighted": 409
   },
   "51.50,-0.01": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     6
+    ],
+    [
+     "Tower Hamlets 033B",
+     2
+    ],
+    [
+     "Tower Hamlets 031G",
+     1
+    ],
+    [
+     "Tower Hamlets 031B",
+     1
+    ],
+    [
+     "Tower Hamlets 030C",
+     1
+    ],
+    [
+     "Tower Hamlets 030D",
+     1
+    ],
+    [
+     "Greenwich 037E",
+     1
+    ],
+    [
+     "Tower Hamlets 032A",
+     1
+    ],
+    [
+     "Tower Hamlets 032E",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Tower Hamlets 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 034C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 212.3,
     "bicycle-theft": 20.7,
@@ -538,9 +3560,124 @@
     "violent-crime": 266.0
    },
    "months_ok": 3,
-   "per_month": 920
+   "per_month": 920,
+   "places": {
+    "aparcamiento": 46.0,
+    "comercio": 60.3,
+    "ocio y cultura": 42.0,
+    "parque": 0.3,
+    "transporte": 3.0
+   },
+   "rate": 6.93,
+   "residents": 77400.0,
+   "score": 4.7,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Further/higher Educational Building": 17.3,
+    "North Colonnade": 16.0
+   },
+   "v": 2,
+   "weighted": 537
   },
   "51.50,-0.02": {
+   "_lsoas": [
+    [
+     "Tower Hamlets 035D",
+     2
+    ],
+    [
+     "Lewisham 001A",
+     1
+    ],
+    [
+     "Lewisham 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 031A",
+     1
+    ],
+    [
+     "Tower Hamlets 030C",
+     1
+    ],
+    [
+     "Tower Hamlets 030D",
+     1
+    ],
+    [
+     "Southwark 008C",
+     1
+    ],
+    [
+     "Tower Hamlets 031F",
+     1
+    ],
+    [
+     "Tower Hamlets 032E",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Tower Hamlets 030B",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Greenwich 040A",
+     1
+    ],
+    [
+     "Southwark 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 035C",
+     1
+    ],
+    [
+     "Tower Hamlets 023F",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024C",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Tower Hamlets 035A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 248.7,
     "bicycle-theft": 23.0,
@@ -558,9 +3695,119 @@
     "violent-crime": 267.7
    },
    "months_ok": 3,
-   "per_month": 972
+   "per_month": 972,
+   "places": {
+    "aparcamiento": 31.7,
+    "comercio": 60.3,
+    "ocio y cultura": 3.7,
+    "transporte": 1.3
+   },
+   "rate": 4.42,
+   "residents": 129300.0,
+   "score": 9.6,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Further/higher Educational Building": 14.7,
+    "North Colonnade": 16.0
+   },
+   "v": 2,
+   "weighted": 571
   },
   "51.50,-0.03": {
+   "_lsoas": [
+    [
+     "Tower Hamlets 033B",
+     2
+    ],
+    [
+     "Tower Hamlets 033A",
+     2
+    ],
+    [
+     "Lewisham 001B",
+     1
+    ],
+    [
+     "Lewisham 001F",
+     1
+    ],
+    [
+     "Lewisham 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 031A",
+     1
+    ],
+    [
+     "Tower Hamlets 031B",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Tower Hamlets 031F",
+     1
+    ],
+    [
+     "Tower Hamlets 032A",
+     1
+    ],
+    [
+     "Tower Hamlets 036D",
+     1
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Southwark 001C",
+     1
+    ],
+    [
+     "Southwark 001E",
+     1
+    ],
+    [
+     "Tower Hamlets 025D",
+     1
+    ],
+    [
+     "Tower Hamlets 025E",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024C",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 262.3,
     "bicycle-theft": 32.3,
@@ -578,9 +3825,128 @@
     "violent-crime": 273.3
    },
    "months_ok": 3,
-   "per_month": 1077
+   "per_month": 1077,
+   "places": {
+    "aparcamiento": 26.7,
+    "comercio": 78.0,
+    "ocio y cultura": 8.7,
+    "parque": 2.7,
+    "transporte": 17.0
+   },
+   "rate": 5.49,
+   "residents": 118900.0,
+   "score": 7.0,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Further/higher Educational Building": 19.7,
+    "North Colonnade": 16.0
+   },
+   "v": 2,
+   "weighted": 653
   },
   "51.50,-0.04": {
+   "_lsoas": [
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Lewisham 001B",
+     1
+    ],
+    [
+     "Lewisham 001H",
+     1
+    ],
+    [
+     "Lewisham 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 031G",
+     1
+    ],
+    [
+     "Southwark 011D",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Southwark 008C",
+     1
+    ],
+    [
+     "Tower Hamlets 032A",
+     1
+    ],
+    [
+     "Southwark 007C",
+     1
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Southwark 008A",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Tower Hamlets 027A",
+     1
+    ],
+    [
+     "Southwark 001C",
+     1
+    ],
+    [
+     "Southwark 001E",
+     1
+    ],
+    [
+     "Southwark 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 025C",
+     1
+    ],
+    [
+     "Tower Hamlets 022B",
+     1
+    ],
+    [
+     "Tower Hamlets 025F",
+     1
+    ],
+    [
+     "Tower Hamlets 023D",
+     1
+    ],
+    [
+     "Tower Hamlets 024H",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 230.7,
     "bicycle-theft": 33.7,
@@ -598,9 +3964,124 @@
     "violent-crime": 254.0
    },
    "months_ok": 3,
-   "per_month": 999
+   "per_month": 999,
+   "places": {
+    "aparcamiento": 24.7,
+    "comercio": 48.0,
+    "ocio y cultura": 16.3,
+    "parque": 2.7,
+    "transporte": 17.0
+   },
+   "rate": 4.96,
+   "residents": 123900.0,
+   "score": 8.4,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "North Colonnade": 16.0,
+    "West Lane": 12.3
+   },
+   "v": 2,
+   "weighted": 614
   },
   "51.50,-0.05": {
+   "_lsoas": [
+    [
+     "Southwark 007D",
+     2
+    ],
+    [
+     "Southwark 010E",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Lewisham 001H",
+     1
+    ],
+    [
+     "Lewisham 001A",
+     1
+    ],
+    [
+     "Southwark 004H",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Southwark 008C",
+     1
+    ],
+    [
+     "Southwark 004F",
+     1
+    ],
+    [
+     "Southwark 007C",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Southwark 008A",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ],
+    [
+     "Tower Hamlets 027A",
+     1
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 001C",
+     1
+    ],
+    [
+     "Southwark 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 026E",
+     1
+    ],
+    [
+     "Tower Hamlets 025B",
+     1
+    ],
+    [
+     "Tower Hamlets 022B",
+     1
+    ],
+    [
+     "Tower Hamlets 025F",
+     1
+    ],
+    [
+     "Tower Hamlets 023F",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 201.7,
     "bicycle-theft": 30.7,
@@ -618,9 +4099,121 @@
     "violent-crime": 223.3
    },
    "months_ok": 3,
-   "per_month": 963
+   "per_month": 963,
+   "places": {
+    "aparcamiento": 32.0,
+    "comercio": 69.7,
+    "ocio nocturno": 1.7,
+    "ocio y cultura": 21.0,
+    "parque": 2.7,
+    "transporte": 15.7
+   },
+   "rate": 5.39,
+   "residents": 114000.0,
+   "score": 7.6,
+   "streets": {
+    "Cope Street": 10.0,
+    "Maritime Street": 11.3,
+    "West Lane": 12.3
+   },
+   "v": 2,
+   "weighted": 615
   },
   "51.50,-0.22": {
+   "_lsoas": [
+    [
+     "Hammersmith and Fulham 011A",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 004A",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 015D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 012A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 015A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 005C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 002A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 004D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 005B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 311.0,
     "bicycle-theft": 34.3,
@@ -638,9 +4231,125 @@
     "violent-crime": 377.7
    },
    "months_ok": 3,
-   "per_month": 1666
+   "per_month": 1666,
+   "places": {
+    "aparcamiento": 78.0,
+    "comercio": 298.0,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 73.3,
+    "parque": 17.0,
+    "transporte": 49.3
+   },
+   "rate": 8.4,
+   "residents": 94700.0,
+   "score": 2.5,
+   "streets": {
+    "A402": 25.7,
+    "Hammersmith Broadway": 31.3,
+    "Wood Lane": 36.7
+   },
+   "v": 2,
+   "weighted": 796
   },
   "51.50,-0.23": {
+   "_lsoas": [
+    [
+     "Hammersmith and Fulham 004A",
+     2
+    ],
+    [
+     "Hounslow 001E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 014A",
+     1
+    ],
+    [
+     "Hounslow 001D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 012E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 010B",
+     1
+    ],
+    [
+     "Ealing 024F",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 005D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009E",
+     1
+    ],
+    [
+     "Ealing 024D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 002A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 004D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 005A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 295.0,
     "bicycle-theft": 31.0,
@@ -658,9 +4367,121 @@
     "violent-crime": 339.3
    },
    "months_ok": 3,
-   "per_month": 1576
+   "per_month": 1576,
+   "places": {
+    "aparcamiento": 79.0,
+    "comercio": 302.7,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 66.0,
+    "parque": 17.3,
+    "transporte": 41.7
+   },
+   "rate": 7.2,
+   "residents": 100600.0,
+   "score": 4.1,
+   "streets": {
+    "Hammersmith Broadway": 31.3,
+    "Richford Street": 24.3,
+    "Wood Lane": 36.7
+   },
+   "v": 2,
+   "weighted": 724
   },
   "51.50,-0.24": {
+   "_lsoas": [
+    [
+     "Hounslow 001E",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 004A",
+     2
+    ],
+    [
+     "Hounslow 007E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 011C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013E",
+     1
+    ],
+    [
+     "Hounslow 029D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 013C",
+     1
+    ],
+    [
+     "Ealing 034B",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 008C",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 009A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 007B",
+     1
+    ],
+    [
+     "Ealing 034D",
+     1
+    ],
+    [
+     "Ealing 024F",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 006E",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 005D",
+     1
+    ],
+    [
+     "Ealing 024C",
+     1
+    ],
+    [
+     "Ealing 024D",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 003A",
+     1
+    ],
+    [
+     "Hammersmith and Fulham 004C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 271.3,
     "bicycle-theft": 28.3,
@@ -678,9 +4499,113 @@
     "violent-crime": 311.0
    },
    "months_ok": 3,
-   "per_month": 1344
+   "per_month": 1344,
+   "places": {
+    "aparcamiento": 92.3,
+    "comercio": 175.3,
+    "ocio nocturno": 2.7,
+    "ocio y cultura": 67.0,
+    "parque": 19.3,
+    "transporte": 43.0
+   },
+   "rate": 7.12,
+   "residents": 92900.0,
+   "score": 4.2,
+   "streets": {
+    "A402": 24.0,
+    "Hammersmith Broadway": 31.3,
+    "Richford Street": 24.3
+   },
+   "v": 2,
+   "weighted": 662
   },
   "51.51,-0.00": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     2
+    ],
+    [
+     "Newham 042F",
+     2
+    ],
+    [
+     "Tower Hamlets 034C",
+     2
+    ],
+    [
+     "Newham 034A",
+     2
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ],
+    [
+     "Greenwich 041A",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Newham 034M",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Newham 034L",
+     1
+    ],
+    [
+     "Tower Hamlets 018F",
+     1
+    ],
+    [
+     "Tower Hamlets 018D",
+     1
+    ],
+    [
+     "Tower Hamlets 018A",
+     1
+    ],
+    [
+     "Newham 034K",
+     1
+    ],
+    [
+     "Newham 034J",
+     1
+    ],
+    [
+     "Tower Hamlets 012F",
+     1
+    ],
+    [
+     "Tower Hamlets 018C",
+     1
+    ],
+    [
+     "Newham 030C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 216.0,
     "bicycle-theft": 17.3,
@@ -698,9 +4623,113 @@
     "violent-crime": 276.3
    },
    "months_ok": 3,
-   "per_month": 1087
+   "per_month": 1087,
+   "places": {
+    "aparcamiento": 46.3,
+    "comercio": 61.3,
+    "ocio nocturno": 6.7,
+    "ocio y cultura": 39.3,
+    "parque": 0.3,
+    "transporte": 21.3
+   },
+   "rate": 7.29,
+   "residents": 82800.0,
+   "score": 3.8,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Leven Road": 28.0,
+    "Western Gateway": 17.7
+   },
+   "v": 2,
+   "weighted": 603
   },
   "51.51,-0.01": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     4
+    ],
+    [
+     "Newham 034A",
+     2
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Tower Hamlets 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 034C",
+     1
+    ],
+    [
+     "Tower Hamlets 014I",
+     1
+    ],
+    [
+     "Tower Hamlets 020F",
+     1
+    ],
+    [
+     "Tower Hamlets 018F",
+     1
+    ],
+    [
+     "Tower Hamlets 018A",
+     1
+    ],
+    [
+     "Tower Hamlets 034A",
+     1
+    ],
+    [
+     "Tower Hamlets 014C",
+     1
+    ],
+    [
+     "Tower Hamlets 012G",
+     1
+    ],
+    [
+     "Tower Hamlets 018C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 280.0,
     "bicycle-theft": 28.7,
@@ -718,9 +4747,124 @@
     "violent-crime": 361.0
    },
    "months_ok": 3,
-   "per_month": 1431
+   "per_month": 1431,
+   "places": {
+    "aparcamiento": 39.3,
+    "comercio": 81.0,
+    "ocio nocturno": 6.7,
+    "ocio y cultura": 39.3,
+    "transporte": 22.7
+   },
+   "rate": 5.99,
+   "residents": 126100.0,
+   "score": 6.0,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Harston Walk": 40.7,
+    "Julia Scurr Street": 82.7
+   },
+   "v": 2,
+   "weighted": 755
   },
   "51.51,-0.02": {
+   "_lsoas": [
+    [
+     "Tower Hamlets 035D",
+     2
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Greenwich 040A",
+     1
+    ],
+    [
+     "Southwark 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 035C",
+     1
+    ],
+    [
+     "Tower Hamlets 023F",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024C",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Tower Hamlets 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 019C",
+     1
+    ],
+    [
+     "Tower Hamlets 014H",
+     1
+    ],
+    [
+     "Tower Hamlets 024F",
+     1
+    ],
+    [
+     "Tower Hamlets 018F",
+     1
+    ],
+    [
+     "Tower Hamlets 020A",
+     1
+    ],
+    [
+     "Tower Hamlets 014B",
+     1
+    ],
+    [
+     "Tower Hamlets 014C",
+     1
+    ],
+    [
+     "Tower Hamlets 012G",
+     1
+    ],
+    [
+     "Tower Hamlets 018C",
+     1
+    ],
+    [
+     "Newham 034A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 304.7,
     "bicycle-theft": 30.0,
@@ -738,9 +4882,119 @@
     "violent-crime": 356.7
    },
    "months_ok": 3,
-   "per_month": 1398
+   "per_month": 1398,
+   "places": {
+    "aparcamiento": 23.3,
+    "comercio": 72.3,
+    "ocio y cultura": 7.7,
+    "transporte": 1.3
+   },
+   "rate": 6.2,
+   "residents": 123800.0,
+   "score": 5.9,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Julia Scurr Street": 82.7,
+    "Leven Road": 28.0
+   },
+   "v": 2,
+   "weighted": 768
   },
   "51.51,-0.03": {
+   "_lsoas": [
+    [
+     "Tower Hamlets 033B",
+     2
+    ],
+    [
+     "Tower Hamlets 033A",
+     2
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Tower Hamlets 033C",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Southwark 001C",
+     1
+    ],
+    [
+     "Southwark 001E",
+     1
+    ],
+    [
+     "Tower Hamlets 025D",
+     1
+    ],
+    [
+     "Tower Hamlets 025E",
+     1
+    ],
+    [
+     "Tower Hamlets 023C",
+     1
+    ],
+    [
+     "Tower Hamlets 024C",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ],
+    [
+     "Tower Hamlets 016C",
+     1
+    ],
+    [
+     "Tower Hamlets 019C",
+     1
+    ],
+    [
+     "Tower Hamlets 023A",
+     1
+    ],
+    [
+     "Tower Hamlets 024F",
+     1
+    ],
+    [
+     "Tower Hamlets 018F",
+     1
+    ],
+    [
+     "Tower Hamlets 016D",
+     1
+    ],
+    [
+     "Tower Hamlets 019E",
+     1
+    ],
+    [
+     "Tower Hamlets 014C",
+     1
+    ],
+    [
+     "Tower Hamlets 012B",
+     1
+    ],
+    [
+     "Tower Hamlets 018C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 322.7,
     "bicycle-theft": 35.7,
@@ -758,9 +5012,128 @@
     "violent-crime": 350.3
    },
    "months_ok": 3,
-   "per_month": 1382
+   "per_month": 1382,
+   "places": {
+    "aparcamiento": 21.7,
+    "comercio": 66.3,
+    "ocio y cultura": 11.7,
+    "parque": 0.3,
+    "transporte": 1.3
+   },
+   "rate": 6.46,
+   "residents": 119000.0,
+   "score": 5.1,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Julia Scurr Street": 82.7,
+    "Toby Lane": 17.3
+   },
+   "v": 2,
+   "weighted": 769
   },
   "51.51,-0.04": {
+   "_lsoas": [
+    [
+     "Southwark 007C",
+     1
+    ],
+    [
+     "Southwark 001A",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Southwark 008A",
+     1
+    ],
+    [
+     "Tower Hamlets 032C",
+     1
+    ],
+    [
+     "Tower Hamlets 027C",
+     1
+    ],
+    [
+     "Southwark 001C",
+     1
+    ],
+    [
+     "Southwark 001E",
+     1
+    ],
+    [
+     "Southwark 001D",
+     1
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 025C",
+     1
+    ],
+    [
+     "Tower Hamlets 022B",
+     1
+    ],
+    [
+     "Tower Hamlets 025F",
+     1
+    ],
+    [
+     "Tower Hamlets 023D",
+     1
+    ],
+    [
+     "Tower Hamlets 024H",
+     1
+    ],
+    [
+     "Tower Hamlets 017D",
+     1
+    ],
+    [
+     "Tower Hamlets 016C",
+     1
+    ],
+    [
+     "Tower Hamlets 019C",
+     1
+    ],
+    [
+     "Tower Hamlets 023A",
+     1
+    ],
+    [
+     "Tower Hamlets 024E",
+     1
+    ],
+    [
+     "Tower Hamlets 013C",
+     1
+    ],
+    [
+     "Tower Hamlets 016A",
+     1
+    ],
+    [
+     "Tower Hamlets 019F",
+     1
+    ],
+    [
+     "Tower Hamlets 014B",
+     1
+    ],
+    [
+     "Tower Hamlets 012B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 321.7,
     "bicycle-theft": 42.0,
@@ -778,9 +5151,105 @@
     "violent-crime": 343.7
    },
    "months_ok": 3,
-   "per_month": 1473
+   "per_month": 1473,
+   "places": {
+    "aparcamiento": 14.7,
+    "comercio": 80.3,
+    "hospital": 0.3,
+    "ocio y cultura": 16.7,
+    "parque": 2.7,
+    "transporte": 17.0
+   },
+   "rate": 5.89,
+   "residents": 136700.0,
+   "score": 6.3,
+   "streets": {
+    "Canary Wharf": 33.0,
+    "Julia Scurr Street": 82.7,
+    "Stepney Green": 36.7
+   },
+   "v": 2,
+   "weighted": 805
   },
   "51.51,-0.17": {
+   "_lsoas": [
+    [
+     "Westminster 019G",
+     6
+    ],
+    [
+     "Westminster 015B",
+     2
+    ],
+    [
+     "Kensington and Chelsea 010C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 012A",
+     1
+    ],
+    [
+     "Westminster 019E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008C",
+     1
+    ],
+    [
+     "Westminster 017C",
+     1
+    ],
+    [
+     "Westminster 016C",
+     1
+    ],
+    [
+     "Westminster 015A",
+     1
+    ],
+    [
+     "Westminster 011E",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Westminster 016B",
+     1
+    ],
+    [
+     "Westminster 012B",
+     1
+    ],
+    [
+     "Westminster 011B",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 016A",
+     1
+    ],
+    [
+     "Westminster 015G",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 008C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 392.7,
     "bicycle-theft": 45.3,
@@ -798,9 +5267,105 @@
     "violent-crime": 306.7
    },
    "months_ok": 3,
-   "per_month": 2136
+   "per_month": 2136,
+   "places": {
+    "aparcamiento": 198.0,
+    "comercio": 216.7,
+    "hospital": 38.7,
+    "ocio nocturno": 24.3,
+    "ocio y cultura": 2.0,
+    "transporte": 0.3
+   },
+   "rate": 14.13,
+   "residents": 72200.0,
+   "score": 1.0,
+   "streets": {
+    "Lancelot Place": 54.3,
+    "Marble Arch": 46.7,
+    "Red Place": 57.3
+   },
+   "v": 2,
+   "weighted": 1020
   },
   "51.51,-0.18": {
+   "_lsoas": [
+    [
+     "Westminster 019G",
+     7
+    ],
+    [
+     "Kensington and Chelsea 011E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 010C",
+     1
+    ],
+    [
+     "Westminster 019F",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008D",
+     1
+    ],
+    [
+     "Westminster 016C",
+     1
+    ],
+    [
+     "Westminster 014A",
+     1
+    ],
+    [
+     "Westminster 017F",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Westminster 015G",
+     1
+    ],
+    [
+     "Westminster 015A",
+     1
+    ],
+    [
+     "Westminster 010F",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 016A",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 369.3,
     "bicycle-theft": 44.3,
@@ -818,9 +5383,117 @@
     "violent-crime": 288.0
    },
    "months_ok": 3,
-   "per_month": 1790
+   "per_month": 1790,
+   "places": {
+    "aparcamiento": 111.7,
+    "comercio": 89.0,
+    "hospital": 32.0,
+    "ocio nocturno": 14.0,
+    "ocio y cultura": 21.7,
+    "transporte": 0.3
+   },
+   "rate": 11.85,
+   "residents": 77600.0,
+   "score": 1.3,
+   "streets": {
+    "Brendon Street": 22.3,
+    "Harrowby Street": 34.3,
+    "Marble Arch": 46.7
+   },
+   "v": 2,
+   "weighted": 919
   },
   "51.51,-0.19": {
+   "_lsoas": [
+    [
+     "Westminster 019G",
+     3
+    ],
+    [
+     "Westminster 010F",
+     2
+    ],
+    [
+     "Kensington and Chelsea 009A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 011E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 010B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 010D",
+     1
+    ],
+    [
+     "Westminster 019F",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006B",
+     1
+    ],
+    [
+     "Westminster 017C",
+     1
+    ],
+    [
+     "Westminster 017E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007A",
+     1
+    ],
+    [
+     "Westminster 014A",
+     1
+    ],
+    [
+     "Westminster 017F",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Westminster 016B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001D",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 331.0,
     "bicycle-theft": 37.0,
@@ -838,9 +5511,125 @@
     "violent-crime": 304.7
    },
    "months_ok": 3,
-   "per_month": 1729
+   "per_month": 1729,
+   "places": {
+    "aparcamiento": 58.7,
+    "comercio": 77.3,
+    "hospital": 32.0,
+    "ocio nocturno": 6.3,
+    "ocio y cultura": 31.3,
+    "transporte": 10.7
+   },
+   "rate": 9.55,
+   "residents": 95000.0,
+   "score": 1.7,
+   "streets": {
+    "Lancaster Road": 23.7,
+    "Tavistock Road": 23.3,
+    "Westbourne Park": 21.7
+   },
+   "v": 2,
+   "weighted": 907
   },
   "51.51,-0.20": {
+   "_lsoas": [
+    [
+     "Kensington and Chelsea 009A",
+     2
+    ],
+    [
+     "Hammersmith and Fulham 010B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 010B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 010D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 009D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 005A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006D",
+     1
+    ],
+    [
+     "Westminster 017E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 003C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 004C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 004D",
+     1
+    ],
+    [
+     "Westminster 014B",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 003E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001D",
+     1
+    ],
+    [
+     "Westminster 010G",
+     1
+    ],
+    [
+     "Westminster 010F",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 343.0,
     "bicycle-theft": 37.7,
@@ -858,9 +5647,116 @@
     "violent-crime": 377.3
    },
    "months_ok": 3,
-   "per_month": 2032
+   "per_month": 2032,
+   "places": {
+    "aparcamiento": 109.3,
+    "comercio": 227.3,
+    "ocio nocturno": 6.3,
+    "ocio y cultura": 32.3,
+    "transporte": 10.7
+   },
+   "rate": 8.97,
+   "residents": 113500.0,
+   "score": 1.9,
+   "streets": {
+    "A402": 25.7,
+    "Ladbroke Grove": 39.3,
+    "Lancaster Road": 23.7
+   },
+   "v": 2,
+   "weighted": 1018
   },
   "51.52,-0.16": {
+   "_lsoas": [
+    [
+     "Westminster 011E",
+     2
+    ],
+    [
+     "Westminster 013G",
+     2
+    ],
+    [
+     "Westminster 008D",
+     2
+    ],
+    [
+     "Westminster 016C",
+     1
+    ],
+    [
+     "Westminster 019G",
+     1
+    ],
+    [
+     "Westminster 016B",
+     1
+    ],
+    [
+     "Westminster 015E",
+     1
+    ],
+    [
+     "Westminster 012A",
+     1
+    ],
+    [
+     "Westminster 011B",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 012D",
+     1
+    ],
+    [
+     "Westminster 011D",
+     1
+    ],
+    [
+     "Westminster 013A",
+     1
+    ],
+    [
+     "Westminster 009F",
+     1
+    ],
+    [
+     "Westminster 009G",
+     1
+    ],
+    [
+     "Westminster 008B",
+     1
+    ],
+    [
+     "Westminster 011C",
+     1
+    ],
+    [
+     "Camden 021B",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ],
+    [
+     "Camden 023C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 425.0,
     "bicycle-theft": 40.7,
@@ -878,9 +5774,118 @@
     "violent-crime": 344.3
    },
    "months_ok": 3,
-   "per_month": 2563
+   "per_month": 2563,
+   "places": {
+    "aparcamiento": 174.0,
+    "comercio": 232.3,
+    "hospital": 62.3,
+    "ocio nocturno": 38.7,
+    "ocio y cultura": 15.7,
+    "parque": 6.3,
+    "transporte": 0.3
+   },
+   "rate": 12.73,
+   "residents": 96200.0,
+   "score": 1.1,
+   "streets": {
+    "Dering Street": 68.7,
+    "Hills Place": 74.3,
+    "Red Place": 57.3
+   },
+   "v": 2,
+   "weighted": 1224
   },
   "51.52,-0.17": {
+   "_lsoas": [
+    [
+     "Westminster 008D",
+     3
+    ],
+    [
+     "Westminster 015B",
+     2
+    ],
+    [
+     "Westminster 017C",
+     1
+    ],
+    [
+     "Westminster 016C",
+     1
+    ],
+    [
+     "Westminster 015A",
+     1
+    ],
+    [
+     "Westminster 011E",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Westminster 016A",
+     1
+    ],
+    [
+     "Westminster 012B",
+     1
+    ],
+    [
+     "Westminster 011B",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 009E",
+     1
+    ],
+    [
+     "Westminster 015G",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 008C",
+     1
+    ],
+    [
+     "Westminster 007H",
+     1
+    ],
+    [
+     "Westminster 007B",
+     1
+    ],
+    [
+     "Westminster 009H",
+     1
+    ],
+    [
+     "Westminster 008A",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 440.7,
     "bicycle-theft": 43.3,
@@ -898,9 +5903,122 @@
     "violent-crime": 325.0
    },
    "months_ok": 3,
-   "per_month": 2173
+   "per_month": 2173,
+   "places": {
+    "aparcamiento": 176.0,
+    "comercio": 235.3,
+    "hospital": 62.7,
+    "ocio nocturno": 5.7,
+    "ocio y cultura": 8.7,
+    "parque": 5.0,
+    "transporte": 0.3
+   },
+   "rate": 10.62,
+   "residents": 99400.0,
+   "score": 1.4,
+   "streets": {
+    "Harrowby Street": 34.3,
+    "Marble Arch": 46.7,
+    "Red Place": 57.3
+   },
+   "v": 2,
+   "weighted": 1055
   },
   "51.52,-0.18": {
+   "_lsoas": [
+    [
+     "Westminster 019G",
+     2
+    ],
+    [
+     "Westminster 016A",
+     2
+    ],
+    [
+     "Kensington and Chelsea 006C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 008D",
+     1
+    ],
+    [
+     "Westminster 016C",
+     1
+    ],
+    [
+     "Westminster 014A",
+     1
+    ],
+    [
+     "Westminster 017F",
+     1
+    ],
+    [
+     "Westminster 015G",
+     1
+    ],
+    [
+     "Westminster 015A",
+     1
+    ],
+    [
+     "Westminster 010F",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 006A",
+     1
+    ],
+    [
+     "Westminster 007H",
+     1
+    ],
+    [
+     "Westminster 007B",
+     1
+    ],
+    [
+     "Westminster 009K",
+     1
+    ],
+    [
+     "Westminster 008A",
+     1
+    ],
+    [
+     "Brent 034A",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 008D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 447.3,
     "bicycle-theft": 44.7,
@@ -918,9 +6036,125 @@
     "violent-crime": 345.7
    },
    "months_ok": 3,
-   "per_month": 1978
+   "per_month": 1978,
+   "places": {
+    "aparcamiento": 108.3,
+    "comercio": 80.0,
+    "hospital": 45.7,
+    "ocio nocturno": 4.3,
+    "ocio y cultura": 20.0,
+    "transporte": 2.0
+   },
+   "rate": 9.75,
+   "residents": 107600.0,
+   "score": 1.6,
+   "streets": {
+    "Brendon Street": 22.3,
+    "Harrowby Street": 34.3,
+    "Marble Arch": 30.3
+   },
+   "v": 2,
+   "weighted": 1049
   },
   "51.52,-0.19": {
+   "_lsoas": [
+    [
+     "Westminster 010F",
+     2
+    ],
+    [
+     "Kensington and Chelsea 007E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006B",
+     1
+    ],
+    [
+     "Westminster 017C",
+     1
+    ],
+    [
+     "Westminster 017E",
+     1
+    ],
+    [
+     "Westminster 019G",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007A",
+     1
+    ],
+    [
+     "Westminster 014A",
+     1
+    ],
+    [
+     "Westminster 017F",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Westminster 016B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001D",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001E",
+     1
+    ],
+    [
+     "Westminster 005B",
+     1
+    ],
+    [
+     "Westminster 006E",
+     1
+    ],
+    [
+     "Westminster 007D",
+     1
+    ],
+    [
+     "Westminster 009K",
+     1
+    ],
+    [
+     "Westminster 004E",
+     1
+    ],
+    [
+     "Brent 034A",
+     1
+    ],
+    [
+     "Westminster 006C",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 471.3,
     "bicycle-theft": 42.3,
@@ -938,9 +6172,129 @@
     "violent-crime": 436.7
    },
    "months_ok": 3,
-   "per_month": 2220
+   "per_month": 2220,
+   "places": {
+    "aparcamiento": 52.0,
+    "comercio": 113.3,
+    "hospital": 32.0,
+    "ocio nocturno": 4.3,
+    "ocio y cultura": 37.0,
+    "transporte": 3.0
+   },
+   "rate": 8.87,
+   "residents": 139400.0,
+   "score": 2.0,
+   "streets": {
+    "Ladbroke Grove": 39.3,
+    "Lancaster Road": 23.7,
+    "Tavistock Road": 23.3
+   },
+   "v": 2,
+   "weighted": 1236
   },
   "51.52,-0.20": {
+   "_lsoas": [
+    [
+     "Kensington and Chelsea 005A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 007E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 006D",
+     1
+    ],
+    [
+     "Westminster 017E",
+     1
+    ],
+    [
+     "Kensington and Chelsea 003C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 004C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 004D",
+     1
+    ],
+    [
+     "Westminster 014B",
+     1
+    ],
+    [
+     "Westminster 016D",
+     1
+    ],
+    [
+     "Kensington and Chelsea 002B",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001D",
+     1
+    ],
+    [
+     "Westminster 010G",
+     1
+    ],
+    [
+     "Westminster 010F",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001A",
+     1
+    ],
+    [
+     "Kensington and Chelsea 001E",
+     1
+    ],
+    [
+     "Westminster 005B",
+     1
+    ],
+    [
+     "Westminster 006E",
+     1
+    ],
+    [
+     "Westminster 007D",
+     1
+    ],
+    [
+     "Brent 032E",
+     1
+    ],
+    [
+     "Westminster 004B",
+     1
+    ],
+    [
+     "Westminster 005C",
+     1
+    ],
+    [
+     "Westminster 006B",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 424.0,
     "bicycle-theft": 34.0,
@@ -958,9 +6312,117 @@
     "violent-crime": 442.0
    },
    "months_ok": 3,
-   "per_month": 2208
+   "per_month": 2208,
+   "places": {
+    "aparcamiento": 31.0,
+    "comercio": 217.0,
+    "ocio nocturno": 4.3,
+    "ocio y cultura": 40.3,
+    "parque": 19.0,
+    "transporte": 2.7
+   },
+   "rate": 8.46,
+   "residents": 139000.0,
+   "score": 2.3,
+   "streets": {
+    "B450": 24.7,
+    "Ladbroke Grove": 64.0,
+    "Lancaster Road": 23.7
+   },
+   "v": 2,
+   "weighted": 1176
   },
   "51.53,-0.16": {
+   "_lsoas": [
+    [
+     "Westminster 008D",
+     3
+    ],
+    [
+     "Camden 021D",
+     2
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 012D",
+     1
+    ],
+    [
+     "Westminster 011D",
+     1
+    ],
+    [
+     "Westminster 013A",
+     1
+    ],
+    [
+     "Westminster 009F",
+     1
+    ],
+    [
+     "Westminster 009G",
+     1
+    ],
+    [
+     "Westminster 011C",
+     1
+    ],
+    [
+     "Camden 021B",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ],
+    [
+     "Camden 023C",
+     1
+    ],
+    [
+     "Westminster 001B",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Westminster 001D",
+     1
+    ],
+    [
+     "Camden 017B",
+     1
+    ],
+    [
+     "Camden 017D",
+     1
+    ],
+    [
+     "Camden 018A",
+     1
+    ],
+    [
+     "Camden 018E",
+     1
+    ],
+    [
+     "Camden 021A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 307.3,
     "bicycle-theft": 24.7,
@@ -978,9 +6440,118 @@
     "violent-crime": 266.3
    },
    "months_ok": 3,
-   "per_month": 1504
+   "per_month": 1504,
+   "places": {
+    "aparcamiento": 66.3,
+    "comercio": 112.0,
+    "hospital": 32.7,
+    "ocio nocturno": 23.0,
+    "ocio y cultura": 62.7,
+    "parque": 6.3,
+    "transporte": 0.3
+   },
+   "rate": 8.72,
+   "residents": 91400.0,
+   "score": 2.2,
+   "streets": {
+    "Baker Street": 27.7,
+    "Camden Town": 41.7,
+    "Harrowby Street": 34.3
+   },
+   "v": 2,
+   "weighted": 797
   },
   "51.53,-0.17": {
+   "_lsoas": [
+    [
+     "Westminster 008D",
+     3
+    ],
+    [
+     "Westminster 001D",
+     2
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 009E",
+     1
+    ],
+    [
+     "Westminster 009J",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 008C",
+     1
+    ],
+    [
+     "Westminster 007H",
+     1
+    ],
+    [
+     "Westminster 007B",
+     1
+    ],
+    [
+     "Westminster 009H",
+     1
+    ],
+    [
+     "Westminster 008A",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ],
+    [
+     "Westminster 002B",
+     1
+    ],
+    [
+     "Westminster 002A",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Camden 020E",
+     1
+    ],
+    [
+     "Camden 017B",
+     1
+    ],
+    [
+     "Camden 017D",
+     1
+    ],
+    [
+     "Camden 018A",
+     1
+    ],
+    [
+     "Camden 018C",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 296.0,
     "bicycle-theft": 24.7,
@@ -998,9 +6569,125 @@
     "violent-crime": 222.3
    },
    "months_ok": 3,
-   "per_month": 1241
+   "per_month": 1241,
+   "places": {
+    "aparcamiento": 59.0,
+    "comercio": 46.3,
+    "hospital": 53.0,
+    "ocio y cultura": 12.7,
+    "parque": 6.3,
+    "transporte": 0.3
+   },
+   "rate": 6.5,
+   "residents": 97100.0,
+   "score": 4.8,
+   "streets": {
+    "Baker Street": 27.7,
+    "Brendon Street": 22.3,
+    "Harrowby Street": 34.3
+   },
+   "v": 2,
+   "weighted": 631
   },
   "51.53,-0.18": {
+   "_lsoas": [
+    [
+     "Camden 017D",
+     2
+    ],
+    [
+     "Westminster 010F",
+     1
+    ],
+    [
+     "Westminster 010C",
+     1
+    ],
+    [
+     "Westminster 016A",
+     1
+    ],
+    [
+     "Westminster 015F",
+     1
+    ],
+    [
+     "Westminster 012C",
+     1
+    ],
+    [
+     "Westminster 006A",
+     1
+    ],
+    [
+     "Westminster 007H",
+     1
+    ],
+    [
+     "Westminster 007B",
+     1
+    ],
+    [
+     "Westminster 009F",
+     1
+    ],
+    [
+     "Westminster 008A",
+     1
+    ],
+    [
+     "Brent 034A",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 008D",
+     1
+    ],
+    [
+     "Brent 034B",
+     1
+    ],
+    [
+     "Camden 020B",
+     1
+    ],
+    [
+     "Westminster 002A",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Westminster 001D",
+     1
+    ],
+    [
+     "Brent 028D",
+     1
+    ],
+    [
+     "Camden 020A",
+     1
+    ],
+    [
+     "Camden 020D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 381.7,
     "bicycle-theft": 30.0,
@@ -1018,9 +6705,130 @@
     "violent-crime": 296.3
    },
    "months_ok": 3,
-   "per_month": 1426
+   "per_month": 1426,
+   "places": {
+    "aparcamiento": 48.7,
+    "comercio": 87.7,
+    "hospital": 45.7,
+    "ocio nocturno": 3.0,
+    "ocio y cultura": 16.7,
+    "parque": 0.7,
+    "transporte": 0.3
+   },
+   "rate": 6.96,
+   "residents": 111300.0,
+   "score": 4.4,
+   "streets": {
+    "Bishop's Bridge Road": 17.7,
+    "Chantry Close": 22.3,
+    "London Street": 21.0
+   },
+   "v": 2,
+   "weighted": 775
   },
   "51.54,-0.06": {
+   "_lsoas": [
+    [
+     "Hackney 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 006E",
+     1
+    ],
+    [
+     "Tower Hamlets 002C",
+     1
+    ],
+    [
+     "Tower Hamlets 007D",
+     1
+    ],
+    [
+     "Tower Hamlets 010E",
+     1
+    ],
+    [
+     "Hackney 025F",
+     1
+    ],
+    [
+     "Hackney 024C",
+     1
+    ],
+    [
+     "Hackney 023G",
+     1
+    ],
+    [
+     "Hackney 023B",
+     1
+    ],
+    [
+     "Hackney 022A",
+     1
+    ],
+    [
+     "Hackney 031C",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 023F",
+     1
+    ],
+    [
+     "Hackney 023C",
+     1
+    ],
+    [
+     "Hackney 022B",
+     1
+    ],
+    [
+     "Hackney 030B",
+     1
+    ],
+    [
+     "Hackney 031A",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Hackney 017A",
+     1
+    ],
+    [
+     "Hackney 019F",
+     1
+    ],
+    [
+     "Hackney 014B",
+     1
+    ],
+    [
+     "Hackney 020F",
+     1
+    ],
+    [
+     "Hackney 016D",
+     1
+    ],
+    [
+     "Hackney 019D",
+     1
+    ],
+    [
+     "Hackney 015A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 401.3,
     "bicycle-theft": 69.3,
@@ -1038,9 +6846,130 @@
     "violent-crime": 422.7
    },
    "months_ok": 3,
-   "per_month": 1903
+   "per_month": 1903,
+   "places": {
+    "aparcamiento": 10.7,
+    "comercio": 149.3,
+    "hospital": 43.3,
+    "ocio nocturno": 41.3,
+    "ocio y cultura": 39.0,
+    "parque": 1.7,
+    "transporte": 31.3
+   },
+   "rate": 7.62,
+   "residents": 136500.0,
+   "score": 3.4,
+   "streets": {
+    "Gould Terrace": 48.3,
+    "Mare Street": 68.0,
+    "Nazrul Street": 81.0
+   },
+   "v": 2,
+   "weighted": 1040
   },
   "51.54,-0.07": {
+   "_lsoas": [
+    [
+     "Hackney 032C",
+     1
+    ],
+    [
+     "Hackney 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 006E",
+     1
+    ],
+    [
+     "Tower Hamlets 005A",
+     1
+    ],
+    [
+     "Tower Hamlets 002B",
+     1
+    ],
+    [
+     "Hackney 025H",
+     1
+    ],
+    [
+     "Hackney 025D",
+     1
+    ],
+    [
+     "Hackney 024B",
+     1
+    ],
+    [
+     "Tower Hamlets 005B",
+     1
+    ],
+    [
+     "Tower Hamlets 002E",
+     1
+    ],
+    [
+     "Islington 014C",
+     1
+    ],
+    [
+     "Hackney 031D",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 024D",
+     1
+    ],
+    [
+     "Hackney 023C",
+     1
+    ],
+    [
+     "Islington 014A",
+     1
+    ],
+    [
+     "Hackney 030C",
+     1
+    ],
+    [
+     "Hackney 031A",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Hackney 017A",
+     1
+    ],
+    [
+     "Islington 014E",
+     1
+    ],
+    [
+     "Hackney 014B",
+     1
+    ],
+    [
+     "Hackney 020F",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ],
+    [
+     "Hackney 017B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 393.3,
     "bicycle-theft": 82.3,
@@ -1058,9 +6987,129 @@
     "violent-crime": 407.7
    },
    "months_ok": 3,
-   "per_month": 1992
+   "per_month": 1992,
+   "places": {
+    "aparcamiento": 15.0,
+    "comercio": 157.7,
+    "ocio nocturno": 79.0,
+    "ocio y cultura": 48.7,
+    "parque": 1.0,
+    "transporte": 8.7
+   },
+   "rate": 8.27,
+   "residents": 130500.0,
+   "score": 2.6,
+   "streets": {
+    "Gould Terrace": 48.3,
+    "Mare Street": 68.0,
+    "Nazrul Street": 81.0
+   },
+   "v": 2,
+   "weighted": 1079
   },
   "51.54,-0.08": {
+   "_lsoas": [
+    [
+     "Islington 020G",
+     1
+    ],
+    [
+     "Hackney 026D",
+     1
+    ],
+    [
+     "Hackney 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 006E",
+     1
+    ],
+    [
+     "Tower Hamlets 005D",
+     1
+    ],
+    [
+     "Islington 020D",
+     1
+    ],
+    [
+     "Hackney 026E",
+     1
+    ],
+    [
+     "Hackney 025D",
+     1
+    ],
+    [
+     "Hackney 025E",
+     1
+    ],
+    [
+     "Hackney 024C",
+     1
+    ],
+    [
+     "Islington 018B",
+     1
+    ],
+    [
+     "Islington 014C",
+     1
+    ],
+    [
+     "Hackney 031D",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 024D",
+     1
+    ],
+    [
+     "Islington 016A",
+     1
+    ],
+    [
+     "Islington 014A",
+     1
+    ],
+    [
+     "Hackney 030C",
+     1
+    ],
+    [
+     "Hackney 031A",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Islington 009A",
+     1
+    ],
+    [
+     "Islington 014F",
+     1
+    ],
+    [
+     "Islington 012A",
+     1
+    ],
+    [
+     "Hackney 030A",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 361.3,
     "bicycle-theft": 82.0,
@@ -1078,9 +7127,114 @@
     "violent-crime": 377.7
    },
    "months_ok": 3,
-   "per_month": 1864
+   "per_month": 1864,
+   "places": {
+    "aparcamiento": 12.7,
+    "comercio": 108.0,
+    "hospital": 21.7,
+    "ocio nocturno": 76.7,
+    "ocio y cultura": 66.0,
+    "parque": 6.3,
+    "transporte": 8.7
+   },
+   "rate": 7.88,
+   "residents": 134000.0,
+   "score": 3.1,
+   "streets": {
+    "Collins Yard": 25.0,
+    "Conference/exhibition Centre": 17.7,
+    "Nazrul Street": 81.0
+   },
+   "v": 2,
+   "weighted": 1056
   },
   "51.54,-0.15": {
+   "_lsoas": [
+    [
+     "Westminster 001D",
+     3
+    ],
+    [
+     "Westminster 008D",
+     2
+    ],
+    [
+     "Camden 021D",
+     2
+    ],
+    [
+     "Camden 023C",
+     1
+    ],
+    [
+     "Camden 022D",
+     1
+    ],
+    [
+     "Camden 019D",
+     1
+    ],
+    [
+     "Camden 017D",
+     1
+    ],
+    [
+     "Camden 018A",
+     1
+    ],
+    [
+     "Camden 018E",
+     1
+    ],
+    [
+     "Camden 019B",
+     1
+    ],
+    [
+     "Camden 019C",
+     1
+    ],
+    [
+     "Camden 014C",
+     1
+    ],
+    [
+     "Camden 012E",
+     1
+    ],
+    [
+     "Camden 012D",
+     1
+    ],
+    [
+     "Camden 019A",
+     1
+    ],
+    [
+     "Camden 015F",
+     1
+    ],
+    [
+     "Camden 011D",
+     1
+    ],
+    [
+     "Camden 006E",
+     1
+    ],
+    [
+     "Camden 007D",
+     1
+    ],
+    [
+     "Camden 007E",
+     1
+    ],
+    [
+     "Camden 009D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 259.7,
     "bicycle-theft": 17.7,
@@ -1098,9 +7252,122 @@
     "violent-crime": 282.0
    },
    "months_ok": 3,
-   "per_month": 1225
+   "per_month": 1225,
+   "places": {
+    "aparcamiento": 14.7,
+    "comercio": 118.7,
+    "hospital": 2.3,
+    "ocio nocturno": 48.0,
+    "ocio y cultura": 53.7,
+    "parque": 6.3,
+    "transporte": 3.7
+   },
+   "rate": 7.29,
+   "residents": 95900.0,
+   "score": 3.7,
+   "streets": {
+    "Belsize Park": 28.0,
+    "Camden High Street": 27.7,
+    "Camden Town": 41.7
+   },
+   "v": 2,
+   "weighted": 700
   },
   "51.54,-0.16": {
+   "_lsoas": [
+    [
+     "Westminster 008D",
+     2
+    ],
+    [
+     "Camden 021D",
+     2
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ],
+    [
+     "Camden 021B",
+     1
+    ],
+    [
+     "Westminster 001B",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Westminster 001D",
+     1
+    ],
+    [
+     "Camden 017B",
+     1
+    ],
+    [
+     "Camden 017D",
+     1
+    ],
+    [
+     "Camden 018A",
+     1
+    ],
+    [
+     "Camden 018C",
+     1
+    ],
+    [
+     "Camden 021A",
+     1
+    ],
+    [
+     "Camden 008C",
+     1
+    ],
+    [
+     "Camden 011B",
+     1
+    ],
+    [
+     "Camden 012E",
+     1
+    ],
+    [
+     "Camden 012D",
+     1
+    ],
+    [
+     "Camden 019A",
+     1
+    ],
+    [
+     "Camden 008A",
+     1
+    ],
+    [
+     "Camden 011C",
+     1
+    ],
+    [
+     "Camden 006D",
+     1
+    ],
+    [
+     "Camden 007C",
+     1
+    ],
+    [
+     "Camden 007E",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 219.7,
     "bicycle-theft": 18.3,
@@ -1118,9 +7385,121 @@
     "violent-crime": 259.0
    },
    "months_ok": 3,
-   "per_month": 1094
+   "per_month": 1094,
+   "places": {
+    "aparcamiento": 31.0,
+    "comercio": 95.7,
+    "hospital": 32.0,
+    "ocio nocturno": 31.7,
+    "ocio y cultura": 50.7,
+    "parque": 6.3
+   },
+   "rate": 7.76,
+   "residents": 82000.0,
+   "score": 3.2,
+   "streets": {
+    "Belsize Park": 29.3,
+    "Camden High Street": 27.7,
+    "Camden Town": 41.7
+   },
+   "v": 2,
+   "weighted": 636
   },
   "51.54,-0.17": {
+   "_lsoas": [
+    [
+     "Westminster 008D",
+     2
+    ],
+    [
+     "Westminster 001D",
+     2
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003B",
+     1
+    ],
+    [
+     "Westminster 002B",
+     1
+    ],
+    [
+     "Westminster 002A",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Camden 020E",
+     1
+    ],
+    [
+     "Camden 017B",
+     1
+    ],
+    [
+     "Camden 017D",
+     1
+    ],
+    [
+     "Camden 018A",
+     1
+    ],
+    [
+     "Camden 018C",
+     1
+    ],
+    [
+     "Camden 016B",
+     1
+    ],
+    [
+     "Camden 017A",
+     1
+    ],
+    [
+     "Camden 011B",
+     1
+    ],
+    [
+     "Camden 014B",
+     1
+    ],
+    [
+     "Camden 012B",
+     1
+    ],
+    [
+     "Camden 010D",
+     1
+    ],
+    [
+     "Camden 008A",
+     1
+    ],
+    [
+     "Camden 011C",
+     1
+    ],
+    [
+     "Camden 006D",
+     1
+    ],
+    [
+     "Camden 012A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 209.3,
     "bicycle-theft": 14.3,
@@ -1138,9 +7517,125 @@
     "violent-crime": 185.7
    },
    "months_ok": 3,
-   "per_month": 832
+   "per_month": 832,
+   "places": {
+    "aparcamiento": 21.7,
+    "comercio": 40.0,
+    "hospital": 32.0,
+    "ocio nocturno": 1.7,
+    "ocio y cultura": 7.0,
+    "parque": 5.0
+   },
+   "rate": 4.81,
+   "residents": 94400.0,
+   "score": 9.0,
+   "streets": {
+    "B507": 12.3,
+    "Belsize Park": 29.3,
+    "Finchley Road": 11.0
+   },
+   "v": 2,
+   "weighted": 454
   },
   "51.54,-0.18": {
+   "_lsoas": [
+    [
+     "Camden 017D",
+     2
+    ],
+    [
+     "Brent 034A",
+     1
+    ],
+    [
+     "Westminster 007E",
+     1
+    ],
+    [
+     "Westminster 002C",
+     1
+    ],
+    [
+     "Westminster 003C",
+     1
+    ],
+    [
+     "Westminster 008D",
+     1
+    ],
+    [
+     "Brent 034B",
+     1
+    ],
+    [
+     "Camden 020B",
+     1
+    ],
+    [
+     "Westminster 002A",
+     1
+    ],
+    [
+     "Westminster 001A",
+     1
+    ],
+    [
+     "Westminster 001D",
+     1
+    ],
+    [
+     "Brent 028D",
+     1
+    ],
+    [
+     "Camden 020E",
+     1
+    ],
+    [
+     "Camden 020D",
+     1
+    ],
+    [
+     "Camden 016E",
+     1
+    ],
+    [
+     "Camden 016B",
+     1
+    ],
+    [
+     "Camden 017A",
+     1
+    ],
+    [
+     "Camden 011B",
+     1
+    ],
+    [
+     "Camden 014B",
+     1
+    ],
+    [
+     "Camden 010C",
+     1
+    ],
+    [
+     "Camden 010A",
+     1
+    ],
+    [
+     "Camden 008A",
+     1
+    ],
+    [
+     "Camden 008B",
+     1
+    ],
+    [
+     "Camden 011D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 276.0,
     "bicycle-theft": 15.0,
@@ -1158,9 +7653,120 @@
     "violent-crime": 202.7
    },
    "months_ok": 3,
-   "per_month": 1028
+   "per_month": 1028,
+   "places": {
+    "aparcamiento": 21.7,
+    "comercio": 84.3,
+    "hospital": 7.3,
+    "ocio nocturno": 4.0,
+    "ocio y cultura": 11.0
+   },
+   "rate": 5.11,
+   "residents": 106100.0,
+   "score": 8.1,
+   "streets": {
+    "B507": 12.3,
+    "Belsize Park": 29.3,
+    "Kilburn High Road": 16.7
+   },
+   "v": 2,
+   "weighted": 542
   },
   "51.55,-0.05": {
+   "_lsoas": [
+    [
+     "Hackney 022C",
+     2
+    ],
+    [
+     "Hackney 013B",
+     2
+    ],
+    [
+     "Hackney 020D",
+     1
+    ],
+    [
+     "Hackney 023F",
+     1
+    ],
+    [
+     "Hackney 022B",
+     1
+    ],
+    [
+     "Hackney 020B",
+     1
+    ],
+    [
+     "Hackney 017D",
+     1
+    ],
+    [
+     "Hackney 019C",
+     1
+    ],
+    [
+     "Hackney 019F",
+     1
+    ],
+    [
+     "Hackney 018C",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ],
+    [
+     "Hackney 016D",
+     1
+    ],
+    [
+     "Hackney 019D",
+     1
+    ],
+    [
+     "Hackney 015A",
+     1
+    ],
+    [
+     "Hackney 013A",
+     1
+    ],
+    [
+     "Hackney 016A",
+     1
+    ],
+    [
+     "Hackney 010G",
+     1
+    ],
+    [
+     "Hackney 011B",
+     1
+    ],
+    [
+     "Hackney 015C",
+     1
+    ],
+    [
+     "Hackney 013D",
+     1
+    ],
+    [
+     "Hackney 010A",
+     1
+    ],
+    [
+     "Hackney 010D",
+     1
+    ],
+    [
+     "Hackney 011A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 263.0,
     "bicycle-theft": 35.7,
@@ -1178,9 +7784,130 @@
     "violent-crime": 332.7
    },
    "months_ok": 3,
-   "per_month": 1234
+   "per_month": 1234,
+   "places": {
+    "aparcamiento": 8.0,
+    "comercio": 99.7,
+    "hospital": 43.3,
+    "ocio nocturno": 7.3,
+    "ocio y cultura": 14.3,
+    "parque": 0.7,
+    "transporte": 0.7
+   },
+   "rate": 6.43,
+   "residents": 114400.0,
+   "score": 5.4,
+   "streets": {
+    "Clapton Square": 37.7,
+    "Gould Terrace": 48.3,
+    "Mare Street": 18.3
+   },
+   "v": 2,
+   "weighted": 736
   },
   "51.55,-0.06": {
+   "_lsoas": [
+    [
+     "Hackney 031C",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 023F",
+     1
+    ],
+    [
+     "Hackney 023C",
+     1
+    ],
+    [
+     "Hackney 022C",
+     1
+    ],
+    [
+     "Hackney 030B",
+     1
+    ],
+    [
+     "Hackney 020B",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Hackney 017A",
+     1
+    ],
+    [
+     "Hackney 019B",
+     1
+    ],
+    [
+     "Hackney 014B",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ],
+    [
+     "Hackney 016D",
+     1
+    ],
+    [
+     "Hackney 019D",
+     1
+    ],
+    [
+     "Hackney 015A",
+     1
+    ],
+    [
+     "Hackney 014E",
+     1
+    ],
+    [
+     "Hackney 016A",
+     1
+    ],
+    [
+     "Hackney 010G",
+     1
+    ],
+    [
+     "Hackney 011C",
+     1
+    ],
+    [
+     "Hackney 015C",
+     1
+    ],
+    [
+     "Hackney 009C",
+     1
+    ],
+    [
+     "Hackney 010A",
+     1
+    ],
+    [
+     "Hackney 010E",
+     1
+    ],
+    [
+     "Hackney 011A",
+     1
+    ],
+    [
+     "Hackney 013B",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 333.3,
     "bicycle-theft": 49.7,
@@ -1198,9 +7925,130 @@
     "violent-crime": 421.3
    },
    "months_ok": 3,
-   "per_month": 1631
+   "per_month": 1631,
+   "places": {
+    "aparcamiento": 8.3,
+    "comercio": 171.7,
+    "hospital": 43.3,
+    "ocio nocturno": 37.0,
+    "ocio y cultura": 38.3,
+    "parque": 1.7,
+    "transporte": 24.7
+   },
+   "rate": 7.9,
+   "residents": 122400.0,
+   "score": 2.9,
+   "streets": {
+    "Clapton Square": 37.7,
+    "Gould Terrace": 48.3,
+    "Mare Street": 18.3
+   },
+   "v": 2,
+   "weighted": 967
   },
   "51.55,-0.07": {
+   "_lsoas": [
+    [
+     "Hackney 025H",
+     1
+    ],
+    [
+     "Hackney 031D",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 024D",
+     1
+    ],
+    [
+     "Hackney 023C",
+     1
+    ],
+    [
+     "Islington 014A",
+     1
+    ],
+    [
+     "Hackney 030C",
+     1
+    ],
+    [
+     "Hackney 031A",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Hackney 017A",
+     1
+    ],
+    [
+     "Islington 014E",
+     1
+    ],
+    [
+     "Hackney 014B",
+     1
+    ],
+    [
+     "Hackney 020F",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ],
+    [
+     "Hackney 017B",
+     1
+    ],
+    [
+     "Hackney 012D",
+     1
+    ],
+    [
+     "Hackney 014E",
+     1
+    ],
+    [
+     "Hackney 014D",
+     1
+    ],
+    [
+     "Hackney 010G",
+     1
+    ],
+    [
+     "Hackney 011C",
+     1
+    ],
+    [
+     "Hackney 008A",
+     1
+    ],
+    [
+     "Hackney 009C",
+     1
+    ],
+    [
+     "Hackney 006E",
+     1
+    ],
+    [
+     "Hackney 010D",
+     1
+    ],
+    [
+     "Hackney 011A",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 326.7,
     "bicycle-theft": 56.0,
@@ -1218,9 +8066,129 @@
     "violent-crime": 372.7
    },
    "months_ok": 3,
-   "per_month": 1569
+   "per_month": 1569,
+   "places": {
+    "aparcamiento": 10.3,
+    "comercio": 151.7,
+    "ocio nocturno": 37.0,
+    "ocio y cultura": 34.7,
+    "parque": 1.7,
+    "transporte": 24.7
+   },
+   "rate": 7.49,
+   "residents": 122700.0,
+   "score": 3.5,
+   "streets": {
+    "Clapton Square": 37.7,
+    "Gould Terrace": 48.3,
+    "Mare Street": 18.3
+   },
+   "v": 2,
+   "weighted": 918
   },
   "51.55,-0.08": {
+   "_lsoas": [
+    [
+     "Islington 018B",
+     1
+    ],
+    [
+     "Islington 014C",
+     1
+    ],
+    [
+     "Hackney 031D",
+     1
+    ],
+    [
+     "Hackney 020E",
+     1
+    ],
+    [
+     "Hackney 024D",
+     1
+    ],
+    [
+     "Islington 016A",
+     1
+    ],
+    [
+     "Islington 014A",
+     1
+    ],
+    [
+     "Hackney 030C",
+     1
+    ],
+    [
+     "Hackney 031A",
+     1
+    ],
+    [
+     "Hackney 020C",
+     1
+    ],
+    [
+     "Islington 009A",
+     1
+    ],
+    [
+     "Islington 014F",
+     1
+    ],
+    [
+     "Islington 012A",
+     1
+    ],
+    [
+     "Hackney 030A",
+     1
+    ],
+    [
+     "Hackney 016E",
+     1
+    ],
+    [
+     "Islington 009D",
+     1
+    ],
+    [
+     "Hackney 012C",
+     1
+    ],
+    [
+     "Hackney 012A",
+     1
+    ],
+    [
+     "Hackney 014D",
+     1
+    ],
+    [
+     "Hackney 010G",
+     1
+    ],
+    [
+     "Islington 006A",
+     1
+    ],
+    [
+     "Hackney 008A",
+     1
+    ],
+    [
+     "Hackney 009A",
+     1
+    ],
+    [
+     "Hackney 009D",
+     1
+    ],
+    [
+     "Hackney 006D",
+     1
+    ]
+   ],
    "cats": {
     "anti-social-behaviour": 261.7,
     "bicycle-theft": 53.0,
@@ -1238,7 +8206,25 @@
     "violent-crime": 322.7
    },
    "months_ok": 3,
-   "per_month": 1300
+   "per_month": 1300,
+   "places": {
+    "aparcamiento": 6.3,
+    "comercio": 82.3,
+    "ocio nocturno": 44.0,
+    "ocio y cultura": 32.7,
+    "parque": 5.7,
+    "transporte": 24.7
+   },
+   "rate": 6.47,
+   "residents": 121400.0,
+   "score": 5.0,
+   "streets": {
+    "Colvestone Crescent": 14.3,
+    "Glebe Road": 15.0,
+    "Kingsland High Street": 14.0
+   },
+   "v": 2,
+   "weighted": 786
   }
  },
  "map": {
@@ -1872,6 +8858,15 @@
   "2026-09",
   "2026-08"
  ],
+ "notes": {
+  "battersea": "Battersea Power Station (centro comercial y ocio), Clapham Junction y Battersea Park concentran robos y antisocial; el entorno residencial es más tranquilo.",
+  "bayswater": "Queensway, Paddington (estación y hospital St Mary's) y mucho turista: hurtos a personas y delitos en tiendas; el interior residencial es bastante más tranquilo.",
+  "canada-water": "Centro comercial Canada Water, cine y ocio: los delitos de tiendas y de gente de paso inflan las cifras; Rotherhithe residencial es más tranquilo.",
+  "canary-wharf": "Distrito de oficinas con muchísima población trabajadora de día y pocos residentes: la tasa por habitante sale peor de lo que se vive en la calle (la zona es muy vigilada).",
+  "dalston-hackney": "Dalston tiene mucha vida nocturna (bares y clubes) y estaciones: más robos a personas, antisocial y drogas, sobre todo de noche y fines de semana.",
+  "hammersmith": "Centro comercial King's Mall, estación y teatros (Apollo): muchos hurtos en tiendas y gente de paso; varias zonas de pubs.",
+  "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras."
+ },
  "updated": "2026-12-14",
  "zones": {
   "battersea": {
@@ -1892,7 +8887,8 @@
     "violent-crime": 237.0
    },
    "n": 109,
-   "per_month": 1005
+   "per_month": 1005,
+   "score": 7.5
   },
   "bayswater": {
    "cats": {
@@ -1912,7 +8908,8 @@
     "violent-crime": 336.6
    },
    "n": 94,
-   "per_month": 2005
+   "per_month": 2005,
+   "score": 1.5
   },
   "canada-water": {
    "cats": {
@@ -1932,7 +8929,8 @@
     "violent-crime": 247.2
    },
    "n": 18,
-   "per_month": 991
+   "per_month": 991,
+   "score": 8.2
   },
   "canary-wharf": {
    "cats": {
@@ -1952,7 +8950,8 @@
     "violent-crime": 274.8
    },
    "n": 240,
-   "per_month": 1026
+   "per_month": 1026,
+   "score": 7.8
   },
   "dalston-hackney": {
    "cats": {
@@ -1972,7 +8971,8 @@
     "violent-crime": 382.1
    },
    "n": 49,
-   "per_month": 1616
+   "per_month": 1616,
+   "score": 3.5
   },
   "hammersmith": {
    "cats": {
@@ -1992,7 +8992,8 @@
     "violent-crime": 288.9
    },
    "n": 84,
-   "per_month": 1241
+   "per_month": 1241,
+   "score": 5.7
   },
   "primrose-hill": {
    "cats": {
@@ -2012,7 +9013,8 @@
     "violent-crime": 243.5
    },
    "n": 30,
-   "per_month": 1191
+   "per_month": 1191,
+   "score": 5.3
   }
  }
 }
