@@ -1,0 +1,1392 @@
+{
+ "cells": {
+  "51.45,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 117.7,
+    "bicycle-theft": 12.7,
+    "burglary": 28.0,
+    "criminal-damage-arson": 1.3,
+    "drugs": 21.3,
+    "other-crime": 10.7,
+    "other-theft": 51.0,
+    "possession-of-weapons": 2.7,
+    "public-order": 32.0,
+    "robbery": 16.3,
+    "shoplifting": 78.0,
+    "theft-from-the-person": 31.3,
+    "vehicle-crime": 110.3,
+    "violent-crime": 146.3
+   },
+   "months_ok": 3,
+   "per_month": 660
+  },
+  "51.45,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 131.7,
+    "bicycle-theft": 16.0,
+    "burglary": 34.7,
+    "criminal-damage-arson": 1.3,
+    "drugs": 22.3,
+    "other-crime": 13.7,
+    "other-theft": 51.3,
+    "possession-of-weapons": 3.7,
+    "public-order": 36.3,
+    "robbery": 16.3,
+    "shoplifting": 101.0,
+    "theft-from-the-person": 26.0,
+    "vehicle-crime": 100.7,
+    "violent-crime": 182.7
+   },
+   "months_ok": 3,
+   "per_month": 738
+  },
+  "51.46,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 215.0,
+    "bicycle-theft": 24.0,
+    "burglary": 43.7,
+    "criminal-damage-arson": 3.3,
+    "drugs": 38.7,
+    "other-crime": 12.7,
+    "other-theft": 83.0,
+    "possession-of-weapons": 5.7,
+    "public-order": 40.7,
+    "robbery": 23.7,
+    "shoplifting": 92.7,
+    "theft-from-the-person": 33.7,
+    "vehicle-crime": 109.0,
+    "violent-crime": 212.0
+   },
+   "months_ok": 3,
+   "per_month": 938
+  },
+  "51.46,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 197.7,
+    "bicycle-theft": 25.3,
+    "burglary": 44.0,
+    "criminal-damage-arson": 1.7,
+    "drugs": 39.0,
+    "other-crime": 15.3,
+    "other-theft": 72.0,
+    "possession-of-weapons": 6.3,
+    "public-order": 39.0,
+    "robbery": 19.3,
+    "shoplifting": 83.3,
+    "theft-from-the-person": 23.7,
+    "vehicle-crime": 96.0,
+    "violent-crime": 205.7
+   },
+   "months_ok": 3,
+   "per_month": 868
+  },
+  "51.46,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 189.3,
+    "bicycle-theft": 26.3,
+    "burglary": 51.3,
+    "criminal-damage-arson": 2.3,
+    "drugs": 44.0,
+    "other-crime": 14.7,
+    "other-theft": 77.3,
+    "possession-of-weapons": 7.3,
+    "public-order": 48.7,
+    "robbery": 21.3,
+    "shoplifting": 100.0,
+    "theft-from-the-person": 24.7,
+    "vehicle-crime": 88.3,
+    "violent-crime": 220.7
+   },
+   "months_ok": 3,
+   "per_month": 916
+  },
+  "51.47,-0.13": {
+   "cats": {
+    "anti-social-behaviour": 393.0,
+    "bicycle-theft": 32.3,
+    "burglary": 77.3,
+    "criminal-damage-arson": 6.3,
+    "drugs": 83.3,
+    "other-crime": 17.3,
+    "other-theft": 154.7,
+    "possession-of-weapons": 16.0,
+    "public-order": 84.3,
+    "robbery": 69.3,
+    "shoplifting": 196.7,
+    "theft-from-the-person": 175.7,
+    "vehicle-crime": 91.3,
+    "violent-crime": 380.3
+   },
+   "months_ok": 3,
+   "per_month": 1778
+  },
+  "51.47,-0.14": {
+   "cats": {
+    "anti-social-behaviour": 290.3,
+    "bicycle-theft": 26.7,
+    "burglary": 70.0,
+    "criminal-damage-arson": 5.0,
+    "drugs": 45.7,
+    "other-crime": 12.0,
+    "other-theft": 123.7,
+    "possession-of-weapons": 9.3,
+    "public-order": 49.3,
+    "robbery": 45.0,
+    "shoplifting": 132.7,
+    "theft-from-the-person": 126.7,
+    "vehicle-crime": 91.0,
+    "violent-crime": 276.7
+   },
+   "months_ok": 3,
+   "per_month": 1304
+  },
+  "51.47,-0.15": {
+   "cats": {
+    "anti-social-behaviour": 261.7,
+    "bicycle-theft": 30.0,
+    "burglary": 62.3,
+    "criminal-damage-arson": 4.7,
+    "drugs": 43.3,
+    "other-crime": 12.3,
+    "other-theft": 117.0,
+    "possession-of-weapons": 8.3,
+    "public-order": 48.7,
+    "robbery": 39.0,
+    "shoplifting": 136.7,
+    "theft-from-the-person": 95.7,
+    "vehicle-crime": 86.3,
+    "violent-crime": 258.0
+   },
+   "months_ok": 3,
+   "per_month": 1204
+  },
+  "51.47,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 231.0,
+    "bicycle-theft": 26.0,
+    "burglary": 50.0,
+    "criminal-damage-arson": 3.7,
+    "drugs": 36.0,
+    "other-crime": 10.7,
+    "other-theft": 76.7,
+    "possession-of-weapons": 7.0,
+    "public-order": 41.0,
+    "robbery": 23.7,
+    "shoplifting": 73.3,
+    "theft-from-the-person": 36.3,
+    "vehicle-crime": 76.7,
+    "violent-crime": 217.0
+   },
+   "months_ok": 3,
+   "per_month": 909
+  },
+  "51.47,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 250.0,
+    "bicycle-theft": 29.3,
+    "burglary": 58.0,
+    "criminal-damage-arson": 3.0,
+    "drugs": 40.7,
+    "other-crime": 13.3,
+    "other-theft": 85.0,
+    "possession-of-weapons": 6.3,
+    "public-order": 50.7,
+    "robbery": 19.0,
+    "shoplifting": 80.3,
+    "theft-from-the-person": 29.0,
+    "vehicle-crime": 85.0,
+    "violent-crime": 254.3
+   },
+   "months_ok": 3,
+   "per_month": 1004
+  },
+  "51.47,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 232.3,
+    "bicycle-theft": 30.3,
+    "burglary": 56.7,
+    "criminal-damage-arson": 3.0,
+    "drugs": 43.3,
+    "other-crime": 12.3,
+    "other-theft": 91.0,
+    "possession-of-weapons": 5.3,
+    "public-order": 55.0,
+    "robbery": 22.3,
+    "shoplifting": 96.3,
+    "theft-from-the-person": 30.7,
+    "vehicle-crime": 77.7,
+    "violent-crime": 263.7
+   },
+   "months_ok": 3,
+   "per_month": 1020
+  },
+  "51.48,-0.13": {
+   "cats": {
+    "anti-social-behaviour": 351.0,
+    "bicycle-theft": 33.3,
+    "burglary": 74.3,
+    "criminal-damage-arson": 4.3,
+    "drugs": 51.3,
+    "other-crime": 14.3,
+    "other-theft": 131.0,
+    "possession-of-weapons": 10.3,
+    "public-order": 63.0,
+    "robbery": 58.3,
+    "shoplifting": 106.7,
+    "theft-from-the-person": 206.0,
+    "vehicle-crime": 51.3,
+    "violent-crime": 289.3
+   },
+   "months_ok": 3,
+   "per_month": 1445
+  },
+  "51.48,-0.14": {
+   "cats": {
+    "anti-social-behaviour": 301.3,
+    "bicycle-theft": 28.0,
+    "burglary": 65.7,
+    "criminal-damage-arson": 3.7,
+    "drugs": 44.7,
+    "other-crime": 12.7,
+    "other-theft": 122.3,
+    "possession-of-weapons": 7.0,
+    "public-order": 60.0,
+    "robbery": 50.0,
+    "shoplifting": 112.7,
+    "theft-from-the-person": 163.0,
+    "vehicle-crime": 51.0,
+    "violent-crime": 266.7
+   },
+   "months_ok": 3,
+   "per_month": 1289
+  },
+  "51.48,-0.15": {
+   "cats": {
+    "anti-social-behaviour": 274.0,
+    "bicycle-theft": 23.7,
+    "burglary": 63.3,
+    "criminal-damage-arson": 3.0,
+    "drugs": 30.3,
+    "other-crime": 9.0,
+    "other-theft": 111.7,
+    "possession-of-weapons": 3.7,
+    "public-order": 52.3,
+    "robbery": 27.0,
+    "shoplifting": 112.3,
+    "theft-from-the-person": 86.3,
+    "vehicle-crime": 61.7,
+    "violent-crime": 234.7
+   },
+   "months_ok": 3,
+   "per_month": 1093
+  },
+  "51.48,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 228.7,
+    "bicycle-theft": 23.0,
+    "burglary": 57.3,
+    "criminal-damage-arson": 3.3,
+    "drugs": 28.3,
+    "other-crime": 8.0,
+    "other-theft": 104.3,
+    "possession-of-weapons": 1.7,
+    "public-order": 48.7,
+    "robbery": 18.7,
+    "shoplifting": 103.3,
+    "theft-from-the-person": 53.0,
+    "vehicle-crime": 76.3,
+    "violent-crime": 239.3
+   },
+   "months_ok": 3,
+   "per_month": 994
+  },
+  "51.48,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 212.0,
+    "bicycle-theft": 22.0,
+    "burglary": 57.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 29.0,
+    "other-crime": 9.3,
+    "other-theft": 100.3,
+    "possession-of-weapons": 2.3,
+    "public-order": 47.7,
+    "robbery": 16.7,
+    "shoplifting": 75.0,
+    "theft-from-the-person": 39.3,
+    "vehicle-crime": 78.7,
+    "violent-crime": 229.7
+   },
+   "months_ok": 3,
+   "per_month": 922
+  },
+  "51.48,-0.21": {
+   "cats": {
+    "anti-social-behaviour": 201.3,
+    "bicycle-theft": 32.3,
+    "burglary": 44.0,
+    "criminal-damage-arson": 3.0,
+    "drugs": 28.3,
+    "other-crime": 3.3,
+    "other-theft": 80.3,
+    "possession-of-weapons": 2.0,
+    "public-order": 66.0,
+    "robbery": 17.0,
+    "shoplifting": 114.3,
+    "theft-from-the-person": 24.7,
+    "vehicle-crime": 67.7,
+    "violent-crime": 211.3
+   },
+   "months_ok": 3,
+   "per_month": 896
+  },
+  "51.48,-0.22": {
+   "cats": {
+    "anti-social-behaviour": 195.7,
+    "bicycle-theft": 30.0,
+    "burglary": 36.7,
+    "criminal-damage-arson": 3.3,
+    "drugs": 27.3,
+    "other-crime": 3.0,
+    "other-theft": 72.3,
+    "possession-of-weapons": 2.7,
+    "public-order": 63.0,
+    "robbery": 14.3,
+    "shoplifting": 124.0,
+    "theft-from-the-person": 24.3,
+    "vehicle-crime": 75.7,
+    "violent-crime": 201.0
+   },
+   "months_ok": 3,
+   "per_month": 873
+  },
+  "51.49,-0.00": {
+   "cats": {
+    "anti-social-behaviour": 159.3,
+    "bicycle-theft": 17.0,
+    "burglary": 40.3,
+    "criminal-damage-arson": 1.3,
+    "drugs": 29.7,
+    "other-crime": 4.0,
+    "other-theft": 66.7,
+    "possession-of-weapons": 3.0,
+    "public-order": 40.3,
+    "robbery": 25.0,
+    "shoplifting": 78.7,
+    "theft-from-the-person": 31.3,
+    "vehicle-crime": 53.7,
+    "violent-crime": 221.7
+   },
+   "months_ok": 3,
+   "per_month": 772
+  },
+  "51.49,-0.01": {
+   "cats": {
+    "anti-social-behaviour": 188.7,
+    "bicycle-theft": 18.7,
+    "burglary": 43.0,
+    "criminal-damage-arson": 1.3,
+    "drugs": 33.0,
+    "other-crime": 6.7,
+    "other-theft": 68.3,
+    "possession-of-weapons": 3.3,
+    "public-order": 48.3,
+    "robbery": 25.7,
+    "shoplifting": 106.3,
+    "theft-from-the-person": 37.0,
+    "vehicle-crime": 47.7,
+    "violent-crime": 228.7
+   },
+   "months_ok": 3,
+   "per_month": 857
+  },
+  "51.49,-0.02": {
+   "cats": {
+    "anti-social-behaviour": 205.0,
+    "bicycle-theft": 21.0,
+    "burglary": 52.0,
+    "criminal-damage-arson": 1.7,
+    "drugs": 37.0,
+    "other-crime": 6.7,
+    "other-theft": 74.7,
+    "possession-of-weapons": 5.7,
+    "public-order": 51.0,
+    "robbery": 28.3,
+    "shoplifting": 109.7,
+    "theft-from-the-person": 47.0,
+    "vehicle-crime": 40.0,
+    "violent-crime": 246.7
+   },
+   "months_ok": 3,
+   "per_month": 926
+  },
+  "51.49,-0.03": {
+   "cats": {
+    "anti-social-behaviour": 194.3,
+    "bicycle-theft": 26.7,
+    "burglary": 56.7,
+    "criminal-damage-arson": 1.7,
+    "drugs": 39.3,
+    "other-crime": 9.0,
+    "other-theft": 80.0,
+    "possession-of-weapons": 7.0,
+    "public-order": 50.7,
+    "robbery": 37.0,
+    "shoplifting": 85.3,
+    "theft-from-the-person": 68.3,
+    "vehicle-crime": 42.0,
+    "violent-crime": 264.0
+   },
+   "months_ok": 3,
+   "per_month": 962
+  },
+  "51.49,-0.21": {
+   "cats": {
+    "anti-social-behaviour": 283.7,
+    "bicycle-theft": 41.0,
+    "burglary": 60.7,
+    "criminal-damage-arson": 4.0,
+    "drugs": 45.7,
+    "other-crime": 8.7,
+    "other-theft": 115.3,
+    "possession-of-weapons": 6.0,
+    "public-order": 102.3,
+    "robbery": 21.0,
+    "shoplifting": 192.7,
+    "theft-from-the-person": 35.7,
+    "vehicle-crime": 74.7,
+    "violent-crime": 321.0
+   },
+   "months_ok": 3,
+   "per_month": 1312
+  },
+  "51.49,-0.22": {
+   "cats": {
+    "anti-social-behaviour": 269.7,
+    "bicycle-theft": 34.3,
+    "burglary": 50.3,
+    "criminal-damage-arson": 4.0,
+    "drugs": 43.7,
+    "other-crime": 7.0,
+    "other-theft": 99.0,
+    "possession-of-weapons": 7.0,
+    "public-order": 93.3,
+    "robbery": 24.7,
+    "shoplifting": 204.7,
+    "theft-from-the-person": 28.3,
+    "vehicle-crime": 82.7,
+    "violent-crime": 302.3
+   },
+   "months_ok": 3,
+   "per_month": 1251
+  },
+  "51.49,-0.23": {
+   "cats": {
+    "anti-social-behaviour": 204.7,
+    "bicycle-theft": 24.0,
+    "burglary": 39.0,
+    "criminal-damage-arson": 3.3,
+    "drugs": 32.0,
+    "other-crime": 5.3,
+    "other-theft": 73.3,
+    "possession-of-weapons": 6.0,
+    "public-order": 79.7,
+    "robbery": 17.0,
+    "shoplifting": 176.7,
+    "theft-from-the-person": 22.3,
+    "vehicle-crime": 77.7,
+    "violent-crime": 242.0
+   },
+   "months_ok": 3,
+   "per_month": 1003
+  },
+  "51.49,-0.24": {
+   "cats": {
+    "anti-social-behaviour": 152.7,
+    "bicycle-theft": 24.0,
+    "burglary": 34.0,
+    "criminal-damage-arson": 2.7,
+    "drugs": 29.3,
+    "other-crime": 6.0,
+    "other-theft": 63.0,
+    "possession-of-weapons": 5.0,
+    "public-order": 72.7,
+    "robbery": 16.7,
+    "shoplifting": 129.3,
+    "theft-from-the-person": 19.0,
+    "vehicle-crime": 93.7,
+    "violent-crime": 198.0
+   },
+   "months_ok": 3,
+   "per_month": 846
+  },
+  "51.50,-0.01": {
+   "cats": {
+    "anti-social-behaviour": 212.3,
+    "bicycle-theft": 20.7,
+    "burglary": 36.7,
+    "criminal-damage-arson": 1.7,
+    "drugs": 43.3,
+    "other-crime": 5.7,
+    "other-theft": 97.3,
+    "possession-of-weapons": 5.7,
+    "public-order": 51.7,
+    "robbery": 20.3,
+    "shoplifting": 56.3,
+    "theft-from-the-person": 43.7,
+    "vehicle-crime": 58.3,
+    "violent-crime": 266.0
+   },
+   "months_ok": 3,
+   "per_month": 920
+  },
+  "51.50,-0.02": {
+   "cats": {
+    "anti-social-behaviour": 248.7,
+    "bicycle-theft": 23.0,
+    "burglary": 52.0,
+    "criminal-damage-arson": 1.7,
+    "drugs": 44.3,
+    "other-crime": 6.7,
+    "other-theft": 98.7,
+    "possession-of-weapons": 7.3,
+    "public-order": 54.0,
+    "robbery": 20.0,
+    "shoplifting": 53.3,
+    "theft-from-the-person": 40.0,
+    "vehicle-crime": 54.7,
+    "violent-crime": 267.7
+   },
+   "months_ok": 3,
+   "per_month": 972
+  },
+  "51.50,-0.03": {
+   "cats": {
+    "anti-social-behaviour": 262.3,
+    "bicycle-theft": 32.3,
+    "burglary": 66.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 47.7,
+    "other-crime": 8.3,
+    "other-theft": 110.3,
+    "possession-of-weapons": 9.3,
+    "public-order": 57.3,
+    "robbery": 28.0,
+    "shoplifting": 52.3,
+    "theft-from-the-person": 77.3,
+    "vehicle-crime": 49.3,
+    "violent-crime": 273.3
+   },
+   "months_ok": 3,
+   "per_month": 1077
+  },
+  "51.50,-0.04": {
+   "cats": {
+    "anti-social-behaviour": 230.7,
+    "bicycle-theft": 33.7,
+    "burglary": 63.3,
+    "criminal-damage-arson": 2.7,
+    "drugs": 41.3,
+    "other-crime": 11.3,
+    "other-theft": 99.7,
+    "possession-of-weapons": 7.7,
+    "public-order": 52.7,
+    "robbery": 28.3,
+    "shoplifting": 49.7,
+    "theft-from-the-person": 83.7,
+    "vehicle-crime": 40.7,
+    "violent-crime": 254.0
+   },
+   "months_ok": 3,
+   "per_month": 999
+  },
+  "51.50,-0.05": {
+   "cats": {
+    "anti-social-behaviour": 201.7,
+    "bicycle-theft": 30.7,
+    "burglary": 72.3,
+    "criminal-damage-arson": 4.0,
+    "drugs": 34.7,
+    "other-crime": 10.7,
+    "other-theft": 79.0,
+    "possession-of-weapons": 8.0,
+    "public-order": 48.3,
+    "robbery": 37.7,
+    "shoplifting": 55.7,
+    "theft-from-the-person": 111.3,
+    "vehicle-crime": 45.3,
+    "violent-crime": 223.3
+   },
+   "months_ok": 3,
+   "per_month": 963
+  },
+  "51.50,-0.22": {
+   "cats": {
+    "anti-social-behaviour": 311.0,
+    "bicycle-theft": 34.3,
+    "burglary": 58.7,
+    "criminal-damage-arson": 4.0,
+    "drugs": 60.3,
+    "other-crime": 7.3,
+    "other-theft": 128.7,
+    "possession-of-weapons": 8.7,
+    "public-order": 118.7,
+    "robbery": 36.7,
+    "shoplifting": 372.7,
+    "theft-from-the-person": 49.3,
+    "vehicle-crime": 98.0,
+    "violent-crime": 377.7
+   },
+   "months_ok": 3,
+   "per_month": 1666
+  },
+  "51.50,-0.23": {
+   "cats": {
+    "anti-social-behaviour": 295.0,
+    "bicycle-theft": 31.0,
+    "burglary": 50.0,
+    "criminal-damage-arson": 3.0,
+    "drugs": 55.0,
+    "other-crime": 8.3,
+    "other-theft": 113.0,
+    "possession-of-weapons": 9.0,
+    "public-order": 109.3,
+    "robbery": 34.7,
+    "shoplifting": 386.7,
+    "theft-from-the-person": 43.3,
+    "vehicle-crime": 98.0,
+    "violent-crime": 339.3
+   },
+   "months_ok": 3,
+   "per_month": 1576
+  },
+  "51.50,-0.24": {
+   "cats": {
+    "anti-social-behaviour": 271.3,
+    "bicycle-theft": 28.3,
+    "burglary": 44.7,
+    "criminal-damage-arson": 3.0,
+    "drugs": 49.0,
+    "other-crime": 8.3,
+    "other-theft": 98.7,
+    "possession-of-weapons": 9.3,
+    "public-order": 102.7,
+    "robbery": 30.3,
+    "shoplifting": 247.0,
+    "theft-from-the-person": 39.0,
+    "vehicle-crime": 101.7,
+    "violent-crime": 311.0
+   },
+   "months_ok": 3,
+   "per_month": 1344
+  },
+  "51.51,-0.00": {
+   "cats": {
+    "anti-social-behaviour": 216.0,
+    "bicycle-theft": 17.3,
+    "burglary": 44.7,
+    "criminal-damage-arson": 2.3,
+    "drugs": 60.0,
+    "other-crime": 9.7,
+    "other-theft": 107.7,
+    "possession-of-weapons": 5.7,
+    "public-order": 50.3,
+    "robbery": 27.3,
+    "shoplifting": 100.7,
+    "theft-from-the-person": 72.0,
+    "vehicle-crime": 97.3,
+    "violent-crime": 276.3
+   },
+   "months_ok": 3,
+   "per_month": 1087
+  },
+  "51.51,-0.01": {
+   "cats": {
+    "anti-social-behaviour": 280.0,
+    "bicycle-theft": 28.7,
+    "burglary": 56.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 69.0,
+    "other-crime": 10.0,
+    "other-theft": 127.3,
+    "possession-of-weapons": 7.3,
+    "public-order": 64.3,
+    "robbery": 29.3,
+    "shoplifting": 220.7,
+    "theft-from-the-person": 78.3,
+    "vehicle-crime": 95.3,
+    "violent-crime": 361.0
+   },
+   "months_ok": 3,
+   "per_month": 1431
+  },
+  "51.51,-0.02": {
+   "cats": {
+    "anti-social-behaviour": 304.7,
+    "bicycle-theft": 30.0,
+    "burglary": 64.0,
+    "criminal-damage-arson": 4.0,
+    "drugs": 69.7,
+    "other-crime": 12.7,
+    "other-theft": 118.7,
+    "possession-of-weapons": 9.0,
+    "public-order": 72.0,
+    "robbery": 30.0,
+    "shoplifting": 174.3,
+    "theft-from-the-person": 69.0,
+    "vehicle-crime": 83.7,
+    "violent-crime": 356.7
+   },
+   "months_ok": 3,
+   "per_month": 1398
+  },
+  "51.51,-0.03": {
+   "cats": {
+    "anti-social-behaviour": 322.7,
+    "bicycle-theft": 35.7,
+    "burglary": 73.3,
+    "criminal-damage-arson": 3.0,
+    "drugs": 67.7,
+    "other-crime": 14.3,
+    "other-theft": 115.0,
+    "possession-of-weapons": 10.3,
+    "public-order": 66.0,
+    "robbery": 31.3,
+    "shoplifting": 159.7,
+    "theft-from-the-person": 59.3,
+    "vehicle-crime": 73.0,
+    "violent-crime": 350.3
+   },
+   "months_ok": 3,
+   "per_month": 1382
+  },
+  "51.51,-0.04": {
+   "cats": {
+    "anti-social-behaviour": 321.7,
+    "bicycle-theft": 42.0,
+    "burglary": 68.7,
+    "criminal-damage-arson": 3.0,
+    "drugs": 66.3,
+    "other-crime": 17.3,
+    "other-theft": 127.7,
+    "possession-of-weapons": 12.0,
+    "public-order": 67.0,
+    "robbery": 45.3,
+    "shoplifting": 208.0,
+    "theft-from-the-person": 84.0,
+    "vehicle-crime": 66.3,
+    "violent-crime": 343.7
+   },
+   "months_ok": 3,
+   "per_month": 1473
+  },
+  "51.51,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 392.7,
+    "bicycle-theft": 45.3,
+    "burglary": 87.0,
+    "criminal-damage-arson": 4.3,
+    "drugs": 78.3,
+    "other-crime": 20.3,
+    "other-theft": 342.7,
+    "possession-of-weapons": 13.3,
+    "public-order": 91.3,
+    "robbery": 55.3,
+    "shoplifting": 334.0,
+    "theft-from-the-person": 248.0,
+    "vehicle-crime": 116.3,
+    "violent-crime": 306.7
+   },
+   "months_ok": 3,
+   "per_month": 2136
+  },
+  "51.51,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 369.3,
+    "bicycle-theft": 44.3,
+    "burglary": 88.0,
+    "criminal-damage-arson": 2.0,
+    "drugs": 157.3,
+    "other-crime": 21.3,
+    "other-theft": 246.3,
+    "possession-of-weapons": 13.7,
+    "public-order": 83.3,
+    "robbery": 47.3,
+    "shoplifting": 175.7,
+    "theft-from-the-person": 153.0,
+    "vehicle-crime": 100.0,
+    "violent-crime": 288.0
+   },
+   "months_ok": 3,
+   "per_month": 1790
+  },
+  "51.51,-0.19": {
+   "cats": {
+    "anti-social-behaviour": 331.0,
+    "bicycle-theft": 37.0,
+    "burglary": 92.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 221.0,
+    "other-crime": 14.7,
+    "other-theft": 228.3,
+    "possession-of-weapons": 14.0,
+    "public-order": 83.3,
+    "robbery": 31.7,
+    "shoplifting": 132.3,
+    "theft-from-the-person": 130.0,
+    "vehicle-crime": 105.3,
+    "violent-crime": 304.7
+   },
+   "months_ok": 3,
+   "per_month": 1729
+  },
+  "51.51,-0.20": {
+   "cats": {
+    "anti-social-behaviour": 343.0,
+    "bicycle-theft": 37.7,
+    "burglary": 88.3,
+    "criminal-damage-arson": 2.0,
+    "drugs": 260.3,
+    "other-crime": 14.3,
+    "other-theft": 211.3,
+    "possession-of-weapons": 18.0,
+    "public-order": 99.0,
+    "robbery": 38.0,
+    "shoplifting": 301.3,
+    "theft-from-the-person": 125.7,
+    "vehicle-crime": 115.7,
+    "violent-crime": 377.3
+   },
+   "months_ok": 3,
+   "per_month": 2032
+  },
+  "51.52,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 425.0,
+    "bicycle-theft": 40.7,
+    "burglary": 89.0,
+    "criminal-damage-arson": 4.3,
+    "drugs": 94.0,
+    "other-crime": 20.7,
+    "other-theft": 438.3,
+    "possession-of-weapons": 13.0,
+    "public-order": 100.3,
+    "robbery": 68.3,
+    "shoplifting": 453.0,
+    "theft-from-the-person": 364.7,
+    "vehicle-crime": 107.3,
+    "violent-crime": 344.3
+   },
+   "months_ok": 3,
+   "per_month": 2563
+  },
+  "51.52,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 440.7,
+    "bicycle-theft": 43.3,
+    "burglary": 90.7,
+    "criminal-damage-arson": 4.3,
+    "drugs": 103.3,
+    "other-crime": 19.3,
+    "other-theft": 323.0,
+    "possession-of-weapons": 15.0,
+    "public-order": 93.0,
+    "robbery": 56.0,
+    "shoplifting": 333.0,
+    "theft-from-the-person": 220.7,
+    "vehicle-crime": 105.3,
+    "violent-crime": 325.0
+   },
+   "months_ok": 3,
+   "per_month": 2173
+  },
+  "51.52,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 447.3,
+    "bicycle-theft": 44.7,
+    "burglary": 97.7,
+    "criminal-damage-arson": 3.3,
+    "drugs": 190.7,
+    "other-crime": 20.3,
+    "other-theft": 247.3,
+    "possession-of-weapons": 18.0,
+    "public-order": 96.0,
+    "robbery": 45.7,
+    "shoplifting": 166.3,
+    "theft-from-the-person": 151.3,
+    "vehicle-crime": 104.0,
+    "violent-crime": 345.7
+   },
+   "months_ok": 3,
+   "per_month": 1978
+  },
+  "51.52,-0.19": {
+   "cats": {
+    "anti-social-behaviour": 471.3,
+    "bicycle-theft": 42.3,
+    "burglary": 110.0,
+    "criminal-damage-arson": 3.3,
+    "drugs": 308.0,
+    "other-crime": 18.3,
+    "other-theft": 241.3,
+    "possession-of-weapons": 21.0,
+    "public-order": 107.0,
+    "robbery": 43.3,
+    "shoplifting": 144.3,
+    "theft-from-the-person": 159.3,
+    "vehicle-crime": 114.0,
+    "violent-crime": 436.7
+   },
+   "months_ok": 3,
+   "per_month": 2220
+  },
+  "51.52,-0.20": {
+   "cats": {
+    "anti-social-behaviour": 424.0,
+    "bicycle-theft": 34.0,
+    "burglary": 98.7,
+    "criminal-damage-arson": 3.3,
+    "drugs": 340.7,
+    "other-crime": 13.7,
+    "other-theft": 196.0,
+    "possession-of-weapons": 23.3,
+    "public-order": 102.0,
+    "robbery": 37.3,
+    "shoplifting": 253.3,
+    "theft-from-the-person": 122.0,
+    "vehicle-crime": 117.3,
+    "violent-crime": 442.0
+   },
+   "months_ok": 3,
+   "per_month": 2208
+  },
+  "51.53,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 307.3,
+    "bicycle-theft": 24.7,
+    "burglary": 59.3,
+    "criminal-damage-arson": 5.0,
+    "drugs": 72.3,
+    "other-crime": 13.0,
+    "other-theft": 205.3,
+    "possession-of-weapons": 9.0,
+    "public-order": 82.0,
+    "robbery": 42.7,
+    "shoplifting": 177.0,
+    "theft-from-the-person": 166.3,
+    "vehicle-crime": 74.0,
+    "violent-crime": 266.3
+   },
+   "months_ok": 3,
+   "per_month": 1504
+  },
+  "51.53,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 296.0,
+    "bicycle-theft": 24.7,
+    "burglary": 61.3,
+    "criminal-damage-arson": 2.7,
+    "drugs": 52.7,
+    "other-crime": 11.0,
+    "other-theft": 177.3,
+    "possession-of-weapons": 8.7,
+    "public-order": 65.7,
+    "robbery": 26.3,
+    "shoplifting": 135.3,
+    "theft-from-the-person": 91.0,
+    "vehicle-crime": 66.3,
+    "violent-crime": 222.3
+   },
+   "months_ok": 3,
+   "per_month": 1241
+  },
+  "51.53,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 381.7,
+    "bicycle-theft": 30.0,
+    "burglary": 74.7,
+    "criminal-damage-arson": 3.7,
+    "drugs": 61.7,
+    "other-crime": 15.0,
+    "other-theft": 157.7,
+    "possession-of-weapons": 8.7,
+    "public-order": 74.7,
+    "robbery": 35.3,
+    "shoplifting": 131.7,
+    "theft-from-the-person": 82.3,
+    "vehicle-crime": 73.0,
+    "violent-crime": 296.3
+   },
+   "months_ok": 3,
+   "per_month": 1426
+  },
+  "51.54,-0.06": {
+   "cats": {
+    "anti-social-behaviour": 401.3,
+    "bicycle-theft": 69.3,
+    "burglary": 100.0,
+    "criminal-damage-arson": 4.7,
+    "drugs": 94.0,
+    "other-crime": 18.0,
+    "other-theft": 139.7,
+    "possession-of-weapons": 12.0,
+    "public-order": 114.7,
+    "robbery": 62.0,
+    "shoplifting": 282.7,
+    "theft-from-the-person": 106.3,
+    "vehicle-crime": 75.3,
+    "violent-crime": 422.7
+   },
+   "months_ok": 3,
+   "per_month": 1903
+  },
+  "51.54,-0.07": {
+   "cats": {
+    "anti-social-behaviour": 393.3,
+    "bicycle-theft": 82.3,
+    "burglary": 121.3,
+    "criminal-damage-arson": 6.0,
+    "drugs": 104.3,
+    "other-crime": 18.7,
+    "other-theft": 154.3,
+    "possession-of-weapons": 13.7,
+    "public-order": 101.3,
+    "robbery": 67.0,
+    "shoplifting": 304.3,
+    "theft-from-the-person": 135.0,
+    "vehicle-crime": 83.0,
+    "violent-crime": 407.7
+   },
+   "months_ok": 3,
+   "per_month": 1992
+  },
+  "51.54,-0.08": {
+   "cats": {
+    "anti-social-behaviour": 361.3,
+    "bicycle-theft": 82.0,
+    "burglary": 122.7,
+    "criminal-damage-arson": 4.7,
+    "drugs": 98.0,
+    "other-crime": 16.7,
+    "other-theft": 164.0,
+    "possession-of-weapons": 11.0,
+    "public-order": 80.7,
+    "robbery": 61.0,
+    "shoplifting": 214.3,
+    "theft-from-the-person": 182.0,
+    "vehicle-crime": 87.7,
+    "violent-crime": 377.7
+   },
+   "months_ok": 3,
+   "per_month": 1864
+  },
+  "51.54,-0.15": {
+   "cats": {
+    "anti-social-behaviour": 259.7,
+    "bicycle-theft": 17.7,
+    "burglary": 50.3,
+    "criminal-damage-arson": 2.3,
+    "drugs": 59.7,
+    "other-crime": 12.0,
+    "other-theft": 111.0,
+    "possession-of-weapons": 5.0,
+    "public-order": 85.3,
+    "robbery": 35.7,
+    "shoplifting": 145.7,
+    "theft-from-the-person": 105.7,
+    "vehicle-crime": 53.0,
+    "violent-crime": 282.0
+   },
+   "months_ok": 3,
+   "per_month": 1225
+  },
+  "51.54,-0.16": {
+   "cats": {
+    "anti-social-behaviour": 219.7,
+    "bicycle-theft": 18.3,
+    "burglary": 52.7,
+    "criminal-damage-arson": 3.0,
+    "drugs": 46.7,
+    "other-crime": 9.3,
+    "other-theft": 105.3,
+    "possession-of-weapons": 4.7,
+    "public-order": 81.0,
+    "robbery": 29.3,
+    "shoplifting": 109.7,
+    "theft-from-the-person": 101.0,
+    "vehicle-crime": 54.7,
+    "violent-crime": 259.0
+   },
+   "months_ok": 3,
+   "per_month": 1094
+  },
+  "51.54,-0.17": {
+   "cats": {
+    "anti-social-behaviour": 209.3,
+    "bicycle-theft": 14.3,
+    "burglary": 54.0,
+    "criminal-damage-arson": 1.7,
+    "drugs": 26.0,
+    "other-crime": 7.3,
+    "other-theft": 76.0,
+    "possession-of-weapons": 4.7,
+    "public-order": 48.3,
+    "robbery": 14.7,
+    "shoplifting": 83.0,
+    "theft-from-the-person": 45.3,
+    "vehicle-crime": 61.7,
+    "violent-crime": 185.7
+   },
+   "months_ok": 3,
+   "per_month": 832
+  },
+  "51.54,-0.18": {
+   "cats": {
+    "anti-social-behaviour": 276.0,
+    "bicycle-theft": 15.0,
+    "burglary": 58.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 35.0,
+    "other-crime": 9.3,
+    "other-theft": 96.7,
+    "possession-of-weapons": 7.7,
+    "public-order": 57.0,
+    "robbery": 23.7,
+    "shoplifting": 121.0,
+    "theft-from-the-person": 52.7,
+    "vehicle-crime": 69.7,
+    "violent-crime": 202.7
+   },
+   "months_ok": 3,
+   "per_month": 1028
+  },
+  "51.55,-0.05": {
+   "cats": {
+    "anti-social-behaviour": 263.0,
+    "bicycle-theft": 35.7,
+    "burglary": 61.7,
+    "criminal-damage-arson": 4.0,
+    "drugs": 61.0,
+    "other-crime": 12.0,
+    "other-theft": 93.0,
+    "possession-of-weapons": 12.3,
+    "public-order": 73.3,
+    "robbery": 40.7,
+    "shoplifting": 114.3,
+    "theft-from-the-person": 68.3,
+    "vehicle-crime": 62.3,
+    "violent-crime": 332.7
+   },
+   "months_ok": 3,
+   "per_month": 1234
+  },
+  "51.55,-0.06": {
+   "cats": {
+    "anti-social-behaviour": 333.3,
+    "bicycle-theft": 49.7,
+    "burglary": 84.0,
+    "criminal-damage-arson": 4.7,
+    "drugs": 81.0,
+    "other-crime": 16.0,
+    "other-theft": 130.3,
+    "possession-of-weapons": 13.7,
+    "public-order": 102.0,
+    "robbery": 59.3,
+    "shoplifting": 162.3,
+    "theft-from-the-person": 99.7,
+    "vehicle-crime": 74.0,
+    "violent-crime": 421.3
+   },
+   "months_ok": 3,
+   "per_month": 1631
+  },
+  "51.55,-0.07": {
+   "cats": {
+    "anti-social-behaviour": 326.7,
+    "bicycle-theft": 56.0,
+    "burglary": 100.7,
+    "criminal-damage-arson": 4.7,
+    "drugs": 75.7,
+    "other-crime": 15.3,
+    "other-theft": 130.0,
+    "possession-of-weapons": 10.3,
+    "public-order": 87.7,
+    "robbery": 55.7,
+    "shoplifting": 152.0,
+    "theft-from-the-person": 104.7,
+    "vehicle-crime": 77.3,
+    "violent-crime": 372.7
+   },
+   "months_ok": 3,
+   "per_month": 1569
+  },
+  "51.55,-0.08": {
+   "cats": {
+    "anti-social-behaviour": 261.7,
+    "bicycle-theft": 53.0,
+    "burglary": 92.7,
+    "criminal-damage-arson": 4.0,
+    "drugs": 68.3,
+    "other-crime": 13.0,
+    "other-theft": 114.0,
+    "possession-of-weapons": 7.3,
+    "public-order": 70.0,
+    "robbery": 42.0,
+    "shoplifting": 77.0,
+    "theft-from-the-person": 99.0,
+    "vehicle-crime": 75.7,
+    "violent-crime": 322.7
+   },
+   "months_ok": 3,
+   "per_month": 1300
+  }
+ },
+ "months": [
+  "2026-10",
+  "2026-09",
+  "2026-08"
+ ],
+ "updated": "2026-12-14",
+ "zones": {
+  "battersea": {
+   "cats": {
+    "anti-social-behaviour": 229.0,
+    "bicycle-theft": 26.7,
+    "burglary": 54.6,
+    "criminal-damage-arson": 3.0,
+    "drugs": 40.2,
+    "other-crime": 12.8,
+    "other-theft": 90.0,
+    "possession-of-weapons": 6.3,
+    "public-order": 48.4,
+    "robbery": 25.0,
+    "shoplifting": 99.3,
+    "theft-from-the-person": 48.1,
+    "vehicle-crime": 85.1,
+    "violent-crime": 237.0
+   },
+   "n": 109,
+   "per_month": 1005
+  },
+  "bayswater": {
+   "cats": {
+    "anti-social-behaviour": 402.1,
+    "bicycle-theft": 42.0,
+    "burglary": 94.4,
+    "criminal-damage-arson": 3.1,
+    "drugs": 188.0,
+    "other-crime": 18.8,
+    "other-theft": 269.9,
+    "possession-of-weapons": 15.7,
+    "public-order": 92.1,
+    "robbery": 46.1,
+    "shoplifting": 211.9,
+    "theft-from-the-person": 177.8,
+    "vehicle-crime": 106.6,
+    "violent-crime": 336.6
+   },
+   "n": 94,
+   "per_month": 2005
+  },
+  "canada-water": {
+   "cats": {
+    "anti-social-behaviour": 224.3,
+    "bicycle-theft": 33.0,
+    "burglary": 65.3,
+    "criminal-damage-arson": 3.0,
+    "drugs": 39.8,
+    "other-crime": 11.2,
+    "other-theft": 95.1,
+    "possession-of-weapons": 7.8,
+    "public-order": 51.7,
+    "robbery": 30.4,
+    "shoplifting": 51.0,
+    "theft-from-the-person": 89.8,
+    "vehicle-crime": 41.7,
+    "violent-crime": 247.2
+   },
+   "n": 18,
+   "per_month": 991
+  },
+  "canary-wharf": {
+   "cats": {
+    "anti-social-behaviour": 235.8,
+    "bicycle-theft": 23.4,
+    "burglary": 51.0,
+    "criminal-damage-arson": 1.9,
+    "drugs": 46.4,
+    "other-crime": 7.6,
+    "other-theft": 96.0,
+    "possession-of-weapons": 6.5,
+    "public-order": 54.2,
+    "robbery": 24.5,
+    "shoplifting": 95.0,
+    "theft-from-the-person": 49.9,
+    "vehicle-crime": 59.3,
+    "violent-crime": 274.8
+   },
+   "n": 240,
+   "per_month": 1026
+  },
+  "dalston-hackney": {
+   "cats": {
+    "anti-social-behaviour": 330.8,
+    "bicycle-theft": 58.8,
+    "burglary": 98.1,
+    "criminal-damage-arson": 4.6,
+    "drugs": 80.7,
+    "other-crime": 15.6,
+    "other-theft": 132.7,
+    "possession-of-weapons": 11.0,
+    "public-order": 90.3,
+    "robbery": 55.8,
+    "shoplifting": 166.9,
+    "theft-from-the-person": 112.3,
+    "vehicle-crime": 77.2,
+    "violent-crime": 382.1
+   },
+   "n": 49,
+   "per_month": 1616
+  },
+  "hammersmith": {
+   "cats": {
+    "anti-social-behaviour": 250.1,
+    "bicycle-theft": 31.3,
+    "burglary": 47.4,
+    "criminal-damage-arson": 3.5,
+    "drugs": 43.1,
+    "other-crime": 6.8,
+    "other-theft": 95.8,
+    "possession-of-weapons": 6.8,
+    "public-order": 92.8,
+    "robbery": 24.9,
+    "shoplifting": 231.2,
+    "theft-from-the-person": 31.3,
+    "vehicle-crime": 87.2,
+    "violent-crime": 288.9
+   },
+   "n": 84,
+   "per_month": 1241
+  },
+  "primrose-hill": {
+   "cats": {
+    "anti-social-behaviour": 288.2,
+    "bicycle-theft": 21.5,
+    "burglary": 60.2,
+    "criminal-damage-arson": 2.8,
+    "drugs": 50.0,
+    "other-crime": 11.2,
+    "other-theft": 134.2,
+    "possession-of-weapons": 7.2,
+    "public-order": 68.8,
+    "robbery": 28.5,
+    "shoplifting": 127.1,
+    "theft-from-the-person": 83.7,
+    "vehicle-crime": 64.7,
+    "violent-crime": 243.5
+   },
+   "n": 30,
+   "per_month": 1191
+  }
+ }
+}

@@ -1,20 +1,18 @@
 {
  "gone": [
-  "96418308",
-  "95028810"
+  "95926146",
+  "94579929"
  ],
- "new": [
-  "96423696"
- ],
+ "new": [],
  "reduced": [],
- "updated": "2026-12-13T19:16+00:00",
+ "updated": "2026-12-14T07:43+00:00",
  "zones": {
   "battersea": {
-   "kept": 110,
+   "kept": 109,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 119
+   "total_rightmove": 118
   },
   "bayswater": {
    "kept": 94,
@@ -32,11 +30,11 @@
    "warning": "solo 12/18 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 241,
+   "kept": 240,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 11,
-   "total_rightmove": 264
+   "total_rightmove": 263
   },
   "dalston-hackney": {
    "kept": 49,
