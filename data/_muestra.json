@@ -1,27 +1,27 @@
 [
  {
-  "addedOrReduced": "Reduced on 09/12/2026",
+  "addedOrReduced": "Added on 11/12/2026",
   "auction": false,
   "bathrooms": 1,
   "bedrooms": 0,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96132600",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=95524446",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "Foxtons, Notting Hill",
-   "branchId": 15945,
-   "branchLandingPageUrl": "/estate-agents/agent/Foxtons/Notting-Hill-15945.html",
-   "branchName": "Notting Hill",
-   "brandPlusLogoURI": "/partner-logo/4935-PRODUCTS_LOGO-1766067926.jpeg",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/4935-PRODUCTS_LOGO-1766067926.jpeg",
-   "brandTradingName": "Foxtons",
+   "branchDisplayName": "City Relay, London",
+   "branchId": 209042,
+   "branchLandingPageUrl": "/estate-agents/agent/City-Relay/London-209042.html",
+   "branchName": "London",
+   "brandPlusLogoURI": "/partner-logo/22536368-PRODUCTS_LOGO-1766066948.png",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/22536368-PRODUCTS_LOGO-1766066948.png",
+   "brandTradingName": "City Relay",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3905 2317",
+   "contactTelephone": "020 3834 8305",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -33,14 +33,14 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": "#017163",
+   "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-03-18T09:06:30Z"
+   "updateDate": "2026-12-04T11:39:02Z"
   },
   "development": false,
-  "displayAddress": "Kensington Gardens Square, Bayswater, London, W2",
-  "displaySize": "237 sq. ft.",
+  "displayAddress": "Pembridge Square, Notting Hill, W2",
+  "displaySize": "345 sq. ft.",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -49,110 +49,115 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": true,
   "feesApply": true,
-  "feesApplyText": "<p><b>Deposit:</b> £1,616</p><h2>Other fees</h2><p><b>Contract variation, novation, amendment or change of occupant at the tenant's request within an existing tenancy:</b> £50.</p><p><b>Default fee of interest on late rent:</b> 3% above Bank of England base rate applicable if rent is more than 14 days overdue.</p><p><b>Default fee for lost keys or other respective security devices:</b> actual cost of replacement.</p><h2>Fees for non-Assured Shorthold Tenancies / non-Licences</h2><p><b>Tenant fee:</b> £250.00 per person.</p><p>This is fixed-cost fee that can cover a variety of works depending on the individual circumstances of each tenancy, including but not limited to conducting viewings, negotiating the tenancy, verifying references, undertaking Right to Rent checks (if applicable) and drawing up contracts. It is charged on a per individual basis - not per tenancy. The charge will not exceed £250.00 inc VAT per individual and will only be applied to the first four individuals entering into the tenancy where there are more than four individuals taking occupation of the property. The charge will not exceed this sum unless you request or cause one of the specific additional services or fees set out elsewhere in this document.</p><h2>Tenant protection</h2><p>Foxtons' Client Money Protection Scheme is provided by Propertymark. Foxtons is a member of The Property Ombudsman Redress Scheme and subject to its codes of practice and redress scheme.</p>",
-  "firstVisibleDate": "2026-12-03T18:30:05Z",
-  "formattedBranchName": " by Foxtons, Notting Hill",
+  "feesApplyText": null,
+  "firstVisibleDate": "2026-11-16T15:27:08Z",
+  "formattedBranchName": " by City Relay, London",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "Featured Property",
   "hidden": false,
-  "id": 96132600,
+  "id": 95524446,
   "images": [
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0_max_476x317.jpeg",
-    "url": "property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0.jpeg"
+    "caption": "PSQ-1.jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994_max_476x317.jpeg",
+    "url": "property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97d36645c/96132600/97d36645c4a3a2a0e18940b076f3041a_max_476x317.jpeg",
-    "url": "property-photo/97d36645c/96132600/97d36645c4a3a2a0e18940b076f3041a.jpeg"
+    "caption": "PSQ-1-Bedroom.jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a049d44c/95524446/2a049d44c71009b6636cb0f16e9c9880_max_476x317.jpeg",
+    "url": "property-photo/2a049d44c/95524446/2a049d44c71009b6636cb0f16e9c9880.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a69f581d0/96132600/a69f581d02944fb0b671d2c0e6ef521c_max_476x317.jpeg",
-    "url": "property-photo/a69f581d0/96132600/a69f581d02944fb0b671d2c0e6ef521c.jpeg"
+    "caption": "PSQ-1-Kitchen.jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dec57a619/95524446/dec57a6191bd9a8ff45c32dd12ca6b42_max_476x317.jpeg",
+    "url": "property-photo/dec57a619/95524446/dec57a6191bd9a8ff45c32dd12ca6b42.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c6233d39b/96132600/c6233d39b96a6b3af37834f72d313f01_max_476x317.jpeg",
-    "url": "property-photo/c6233d39b/96132600/c6233d39b96a6b3af37834f72d313f01.jpeg"
+    "caption": "PSQ-1-Bathroom.jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f3196f871/95524446/f3196f871ab219fbdf3b3fec542701e3_max_476x317.jpeg",
+    "url": "property-photo/f3196f871/95524446/f3196f871ab219fbdf3b3fec542701e3.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1fa5fd0a8/96132600/1fa5fd0a8e0e87cd9d7d9402388eb65f_max_476x317.jpeg",
-    "url": "property-photo/1fa5fd0a8/96132600/1fa5fd0a8e0e87cd9d7d9402388eb65f.jpeg"
+    "caption": "PSQ-1-Bathroom.jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a40ef6fba/95524446/a40ef6fbadee3a51e5afa578523b8f02_max_476x317.jpeg",
+    "url": "property-photo/a40ef6fba/95524446/a40ef6fbadee3a51e5afa578523b8f02.jpeg"
    },
    {
-    "caption": null,
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d08af72cf/96132600/d08af72cf562ccc7cf6299caa1f341ba_max_476x317.jpeg",
-    "url": "property-photo/d08af72cf/96132600/d08af72cf562ccc7cf6299caa1f341ba.jpeg"
+    "caption": "24 Pembridge Sq (1).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecda68f53/95524446/ecda68f53bddd387d5f577087c0e328a_max_476x317.jpeg",
+    "url": "property-photo/ecda68f53/95524446/ecda68f53bddd387d5f577087c0e328a.jpeg"
+   },
+   {
+    "caption": "24 Pembridge Sq (4).jpg",
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/47b3ecc32/95524446/47b3ecc324c0ade496830398f2a24af7_max_476x317.jpeg",
+    "url": "property-photo/47b3ecc32/95524446/47b3ecc324c0ade496830398f2a24af7.jpeg"
    }
   ],
   "isRecent": false,
   "keyFeatures": [
    {
-    "description": "Studio flat",
-    "htmlDescription": "Studio flat",
+    "description": "Lower ground floor studio",
+    "htmlDescription": "Lower ground floor studio",
     "order": 1
    },
    {
-    "description": "Integrated kitchen",
-    "htmlDescription": "Integrated kitchen",
+    "description": "Paddington Station within walking distance (Elizabeth line, Heathrow Express and mainline)",
+    "htmlDescription": "Paddington Station within walking distance (Elizabeth line, Heathrow Express and mainline)",
     "order": 2
    },
    {
-    "description": "Neutral décor",
-    "htmlDescription": "Neutral décor",
+    "description": "Curved bay window providing natural light",
+    "htmlDescription": "Curved bay window providing natural light",
     "order": 3
    },
    {
-    "description": "Communal gardens",
-    "htmlDescription": "Communal gardens",
+    "description": "960m from Bayswater and Royal Oak Stations (Circle, Hammersmith & City and District lines)",
+    "htmlDescription": "960m from Bayswater and Royal Oak Stations (Circle, Hammersmith & City and District lines)",
     "order": 4
    },
    {
-    "description": "Stunning building",
-    "htmlDescription": "Stunning building",
+    "description": "Kitchenette with washing machine and plenty of worktop space",
+    "htmlDescription": "Kitchenette with washing machine and plenty of worktop space",
     "order": 5
    },
    {
-    "description": "Excellent location",
-    "htmlDescription": "Excellent location",
+    "description": "Viewing recommended",
+    "htmlDescription": "Viewing recommended",
     "order": 6
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": null,
+  "letAvailableDate": "2026-11-15T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-09T09:13:25Z",
-   "listingUpdateReason": "price_reduced"
+   "listingUpdateDate": "2026-12-11T09:24:20Z",
+   "listingUpdateReason": "new"
   },
   "location": {
-   "latitude": 51.51396,
-   "longitude": -0.19078
+   "latitude": 51.512174,
+   "longitude": -0.194679
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
-  "numberOfFloorplans": 1,
-  "numberOfImages": 6,
+  "numberOfFloorplans": 0,
+  "numberOfImages": 7,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
   "price": {
-   "amount": 1400,
+   "amount": 1500,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£1.4k",
-     "displayPrice": "£1,400 pcm",
+     "abbreviatedPrice": "£1.5k",
+     "displayPrice": "£1,500 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£1.4k",
-     "displayPrice": "£323 pw",
+     "abbreviatedPrice": "£1.5k",
+     "displayPrice": "£346 pw",
      "displayPriceQualifier": ""
     }
    ],
@@ -165,42 +170,47 @@
   "propertyImages": {
    "images": [
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0_max_476x317.jpeg",
-     "url": "property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0.jpeg"
+     "caption": "PSQ-1.jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994_max_476x317.jpeg",
+     "url": "property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97d36645c/96132600/97d36645c4a3a2a0e18940b076f3041a_max_476x317.jpeg",
-     "url": "property-photo/97d36645c/96132600/97d36645c4a3a2a0e18940b076f3041a.jpeg"
+     "caption": "PSQ-1-Bedroom.jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2a049d44c/95524446/2a049d44c71009b6636cb0f16e9c9880_max_476x317.jpeg",
+     "url": "property-photo/2a049d44c/95524446/2a049d44c71009b6636cb0f16e9c9880.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a69f581d0/96132600/a69f581d02944fb0b671d2c0e6ef521c_max_476x317.jpeg",
-     "url": "property-photo/a69f581d0/96132600/a69f581d02944fb0b671d2c0e6ef521c.jpeg"
+     "caption": "PSQ-1-Kitchen.jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/dec57a619/95524446/dec57a6191bd9a8ff45c32dd12ca6b42_max_476x317.jpeg",
+     "url": "property-photo/dec57a619/95524446/dec57a6191bd9a8ff45c32dd12ca6b42.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c6233d39b/96132600/c6233d39b96a6b3af37834f72d313f01_max_476x317.jpeg",
-     "url": "property-photo/c6233d39b/96132600/c6233d39b96a6b3af37834f72d313f01.jpeg"
+     "caption": "PSQ-1-Bathroom.jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f3196f871/95524446/f3196f871ab219fbdf3b3fec542701e3_max_476x317.jpeg",
+     "url": "property-photo/f3196f871/95524446/f3196f871ab219fbdf3b3fec542701e3.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1fa5fd0a8/96132600/1fa5fd0a8e0e87cd9d7d9402388eb65f_max_476x317.jpeg",
-     "url": "property-photo/1fa5fd0a8/96132600/1fa5fd0a8e0e87cd9d7d9402388eb65f.jpeg"
+     "caption": "PSQ-1-Bathroom.jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a40ef6fba/95524446/a40ef6fbadee3a51e5afa578523b8f02_max_476x317.jpeg",
+     "url": "property-photo/a40ef6fba/95524446/a40ef6fbadee3a51e5afa578523b8f02.jpeg"
     },
     {
-     "caption": null,
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d08af72cf/96132600/d08af72cf562ccc7cf6299caa1f341ba_max_476x317.jpeg",
-     "url": "property-photo/d08af72cf/96132600/d08af72cf562ccc7cf6299caa1f341ba.jpeg"
+     "caption": "24 Pembridge Sq (1).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ecda68f53/95524446/ecda68f53bddd387d5f577087c0e328a_max_476x317.jpeg",
+     "url": "property-photo/ecda68f53/95524446/ecda68f53bddd387d5f577087c0e328a.jpeg"
+    },
+    {
+     "caption": "24 Pembridge Sq (4).jpg",
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/47b3ecc32/95524446/47b3ecc324c0ade496830398f2a24af7_max_476x317.jpeg",
+     "url": "property-photo/47b3ecc32/95524446/47b3ecc324c0ade496830398f2a24af7.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bb0450057/96132600/bb045005760b1338588ea8ab58d8dcc0_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1df4b3075/95524446/1df4b3075320d5c595da08dbc7b86994_max_296x197.jpeg"
   },
   "propertySubType": "Studio",
   "propertyTypeFullDescription": "Studio flat",
-  "propertyUrl": "/properties/96132600#/?channel=RES_LET",
+  "propertyUrl": "/properties/95524446#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -210,14 +220,14 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "LONG LET. This fantastically bright and airy studio flat located in a fantastic period conversion, boasts access to stunning communal Gardens and is situated within a peaceful location.",
+  "summary": "A spacious lower ground floor studio in Bayswater, W2, with a large bay-windowed main room, painted wooden floors and built-in shelving. It has a separate kitchen with a washing machine, and a separate bathroom with a bath and shower over. Bayswater Station is a short walk away.",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-13T16:30:06Z"
+  "updateDate": "2026-12-11T09:24:22Z"
  },
  {
   "addedOrReduced": "Added on 12/12/2026",
