@@ -98,6 +98,7 @@ def main():
             for k, v in c["cats"].items():
                 z["cats"][k] += v
     cr["zones"] = {k: {"n": v["n"], "per_month": round(v["tot"] / v["n"]), "cats": {c: round(x / v["n"], 1) for c, x in v["cats"].most_common()}} for k, v in zones.items() if v["n"]}
+    cr["map"] = {d["id"]: cell_key(d) for d in act}
     cr["updated"] = dt.date.today().isoformat()
     save("data/crime.json", cr)
     print("celdas=%d nuevas=%d meses=%s" % (len(cr["cells"]), done, ",".join(months)))

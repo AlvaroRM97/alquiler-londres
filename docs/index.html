@@ -100,6 +100,7 @@ textarea{resize:vertical;min-height:64px}
     <div class="field"><label for="f-size">Tamaño mín. (sq ft)</label><input id="f-size" type="number" inputmode="numeric" min="0" step="25" placeholder="p. ej. 350"></div>
     <div class="field"><label for="f-avail">Disponible antes de</label><input id="f-avail" type="date"></div>
     <div class="field"><label for="f-tmax">Transporte a la oficina (máx. min)</label><input id="f-tmax" type="number" inputmode="numeric" min="0" step="5" placeholder="p. ej. 35"></div>
+    <div class="field"><label for="f-safe">Delitos cerca (nivel máx.)</label><select id="f-safe"><option value="">Todos</option><option value="2">Muy bajo y bajo</option><option value="3">Hasta medio</option><option value="4">Hasta alto</option></select></div>
     <div class="field"><label for="f-dist">A menos de (km) del punto</label><input id="f-dist" type="number" inputmode="decimal" min="0" step="0.5" placeholder="p. ej. 2"></div>
     <div class="field"><label for="f-sort">Orden</label><select id="f-sort"><option value="recent">Más recientes</option><option value="asc">Precio, menor a mayor</option><option value="desc">Precio, mayor a menor</option><option value="tot">Menor coste total (alquiler + council tax)</option><option value="tt">Más rápido a la oficina (transporte)</option><option value="near">Más cerca del punto (oficina)</option><option value="size">Más grandes primero</option><option value="ppsf">Menor precio por sq ft</option></select></div>
   </section>
@@ -125,6 +126,11 @@ textarea{resize:vertical;min-height:64px}
   <p class="count" id="count"></p>
   <div id="map" hidden></div>
   <main class="list" id="list"></main>
+  <details class="add" id="safebox" hidden>
+    <summary>Seguridad por zona (delitos registrados por la policía)</summary>
+    <div style="padding:0 18px 16px;overflow:auto"><table id="safetab" style="border-collapse:collapse;width:100%;font-size:14px"></table>
+    <p class="hint" id="safenote" style="margin-top:10px"></p></div>
+  </details>
   <footer class="foot">
     <p>Los datos se leen de Rightmove dos veces al día (hacia las 8:46 y las 18:46, hora de Madrid) y cuando pulsas «Actualizar ahora». Los pisos nuevos y las rebajas te llegan por email.</p>
     <p>Tus estados y notas se guardan en este navegador, no en el servidor. Para llevarlos a otro dispositivo usa «Exportar» e «Importar».</p>
@@ -138,8 +144,8 @@ textarea{resize:vertical;min-height:64px}
 (function(){
   var STATUS={"new":"Sin revisar","short":"Preseleccionado","contacted":"Contactado","viewing":"Visita","discarded":"Descartado"};
   var DEAD={discarded:1}, KEY="alq-estado-v1";
-  var data={}, com={}, cn={}, rates=null, zones=[], st=null, user={}, view="list", map=null, layer=null, pickMode=false, pt=null;
-  var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
+  var data={}, com={}, cn={}, cr=null, rates=null, zones=[], st=null, user={}, view="list", map=null, layer=null, pickMode=false, pt=null;
+  var f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",safe:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
   var PTKEY="alq-punto-v1", OFFICE={lat:51.5082,lng:-0.1235,office:true};
   var repo=(function(){var m=location.hostname.match(/^([^.]+)\.github\.io$/),p=location.pathname.split("/")[1];return m&&p?{owner:m[1],name:p}:null;})();
   function $(i){return document.getElementById(i);}
@@ -191,6 +197,14 @@ textarea{resize:vertical;min-height:64px}
     else t=h("span",null,"🏛 Council tax estimado "+gbp(i.m("A"))+"–"+gbp(i.m("D"))+"/mes ("+c.borough+", bandas A–D; banda no indicada) · total ≈ "+gbp(i.tot)+"/mes con banda C");
     var parts=[t];if(!i.inc&&!i.band)parts.push(h("a",{href:"https://www.gov.uk/council-tax-bands",target:"_blank",rel:"noopener noreferrer"},"Comprobar banda en GOV.UK"+(c.postcode?" (CP "+c.postcode+")":"")+" ↗"));
     return h("p",{class:"meta ctax"},parts);}
+  var CATS={"anti-social-behaviour":"antisocial","violent-crime":"violencia","burglary":"allanamiento","robbery":"atraco","theft-from-the-person":"robo a personas","vehicle-crime":"vehículos","bicycle-theft":"bicicletas","shoplifting":"tiendas","drugs":"drogas","criminal-damage-arson":"daños","other-theft":"otros robos","public-order":"orden público","possession-of-weapons":"armas","other-crime":"otros"};
+  var LV=["","muy bajo","bajo","medio","alto","muy alto"];
+  function crInfo(d){if(!cr||!cr.map||!cr.cells)return null;var k=cr.map[d.id],c=k&&cr.cells[k];if(!c)return null;
+    if(!cr._q){var v=Object.keys(cr.cells).map(function(x){return cr.cells[x].per_month;}).sort(function(a,b){return a-b;});cr._q=[.2,.4,.6,.8].map(function(p){return v[Math.floor(p*(v.length-1))];});}
+    var lv=1+cr._q.filter(function(q){return c.per_month>q;}).length;return {c:c,lv:lv};}
+  function topCats(c,n){var t=0,k;for(k in c.cats)t+=c.cats[k];return Object.keys(c.cats).slice(0,n).map(function(x){return (CATS[x]||x)+" "+Math.round(c.cats[x]/t*100)+"%";}).join(", ");}
+  function crimeLine(d){var i=crInfo(d);if(!i)return null;
+    return h("p",{class:"meta crime"},h("span",null,"🛡 Delitos en 1 milla: ~"+i.c.per_month.toLocaleString("es-ES")+"/mes · nivel "+LV[i.lv]+" · sobre todo "+topCats(i.c,3)));}
   function tm(d){var c=com[d.id];return c&&c.transit?c.transit.min:1e9;}
   function commute(d){var c=com[d.id]||{},t=c.transit,parts=[],wm=walkMin(d);if(!t&&!c.bike&&wm==null)return null;
     if(t)parts.push(h("span",null,"🚇 "+t.min+" min"+(t.lines&&t.lines.length?" ("+t.lines.join(" › ")+(t.changes?", "+t.changes+(t.changes===1?" cambio":" cambios"):", directo")+")":"")));
@@ -211,6 +225,7 @@ textarea{resize:vertical;min-height:64px}
       if(f.unseen&&us.seen)return false;if(f.red&&!(d.prev_price&&d.prev_price>d.price))return false;if(f.fav&&!us.fav)return false;
       if(f.furn&&!d.furnished)return false;if(f.bills&&!d.bills)return false;
       if(dist){var k=km(d);if(k==null||k>dist)return false;}
+      var sf=Number(f.safe)||0;if(sf){var ci=crInfo(d);if(!ci||ci.lv>sf)return false;}
       var tmax=Number(f.tmax)||0;if(tmax){var cm=com[d.id];if(!(cm&&cm.transit&&cm.transit.min<=tmax))return false;}
       if(q&&((d.address||"")+" "+(d.agent||"")+" "+(us.note||"")+" "+d.id+" "+(d.summary||"")+" "+(d.features||[]).join(" ")).toLowerCase().indexOf(q)<0)return false;return true;});
     var c={recent:function(a,b){return (b.listed||"").localeCompare(a.listed||"")||a.price-b.price;},asc:function(a,b){return a.price-b.price;},desc:function(a,b){return b.price-a.price;},
@@ -245,7 +260,7 @@ textarea{resize:vertical;min-height:64px}
         d.prev_price?h("div",{class:"was"},"antes ",h("s",null,gbp(d.prev_price)),d.reduced_on?" · "+dmy(d.reduced_on):""):null),
       h("div",{class:"main"},h("h3",{class:"addr"},d.address),h("div",{class:"badges"},badges),
         h("p",{class:"meta"},kd!=null?h("span",{class:"dist"},kd.toFixed(1).replace(".",",")+(pt.office?" km de la oficina":" km de tu punto")):null,d.size?h("span",null,d.size+" sq ft ("+Math.round(d.size/10.764)+" m²)"):null,d.available?h("span",null,"Disponible "+dmy(d.available)):null,d.agent?h("span",null,d.agent):null,d.listed?h("span",null,"Publicado "+dmy(d.listed)):null,h("span",null,"Detectado "+dmy(d.first_seen)),h("span",null,"#"+d.id)),
-        commute(d),ctax(d),d.features&&d.features.length?h("p",{class:"sum"},d.features.join(" · ")):null,d.summary&&!(d.features&&d.features.length)?h("p",{class:"sum"},d.summary):null,h("div",{class:"note"},nt)),
+        commute(d),ctax(d),crimeLine(d),d.features&&d.features.length?h("p",{class:"sum"},d.features.join(" · ")):null,d.summary&&!(d.features&&d.features.length)?h("p",{class:"sum"},d.summary):null,h("div",{class:"note"},nt)),
       h("div",{class:"ctl"},h("div",null,h("button",{class:"star"+(us.fav?" on":""),type:"button","aria-pressed":us.fav?"true":"false","aria-label":"Favorito",onclick:function(){us.fav=!us.fav;save();render();}},us.fav?"★":"☆"),h("button",{class:"btn small",type:"button",onclick:function(){us.seen=!us.seen;save();render();}},us.seen?"Marcar sin ver":"Marcar visto")),sel,h("a",{class:"btn small",href:d.url,target:"_blank",rel:"noopener noreferrer"},"Ver en Rightmove ↗")));}
   var COL={"new":"#1b5f8c",short:"#1d7549",contacted:"#9a5a06",viewing:"#1d7549",discarded:"#888"};
   function drawMap(r){
@@ -273,7 +288,7 @@ textarea{resize:vertical;min-height:64px}
   function fill(){var z=$("f-zone");zones.forEach(function(x){z.appendChild(h("option",{value:x.id},x.name));});
     var fs=$("f-status");[["active","Activos"],["all","Todos"],["gone","Retirados"]].concat(Object.keys(STATUS).map(function(k){return [k,STATUS[k]];}))
       .forEach(function(x){fs.appendChild(h("option",{value:x[0]},x[1]));});fs.value="active";}
-  function bind(){var m={"f-q":"q","f-zone":"zone","f-type":"type","f-status":"status","f-min":"min","f-max":"max","f-size":"size","f-avail":"avail","f-dist":"dist","f-tmax":"tmax","f-sort":"sort"};
+  function bind(){var m={"f-q":"q","f-zone":"zone","f-type":"type","f-status":"status","f-min":"min","f-max":"max","f-size":"size","f-avail":"avail","f-dist":"dist","f-tmax":"tmax","f-safe":"safe","f-sort":"sort"};
     Object.keys(m).forEach(function(id){var t=$(id).tagName==="INPUT"&&$(id).type!=="date"?"input":"change";$(id).addEventListener(t,function(e){f[m[id]]=e.target.value;render();});});
     var c={"c-unseen":"unseen","c-red":"red","c-fav":"fav","c-furn":"furn","c-bills":"bills","c-size":"hassize"};
     Object.keys(c).forEach(function(id){$(id).addEventListener("change",function(e){f[c[id]]=e.target.checked;render();});});
@@ -282,13 +297,21 @@ textarea{resize:vertical;min-height:64px}
     $("b-seen").addEventListener("click",function(){visible().forEach(function(d){u(d.id).seen=true;});save();render();});
     $("b-point").addEventListener("click",function(){view="map";pickMode=true;$("b-point").textContent="Haz clic en el mapa…";render();});
     $("b-office").addEventListener("click",function(){pt=OFFICE;try{localStorage.removeItem(PTKEY);}catch(e){}render();});
-    $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
-      ["f-q","f-min","f-max","f-size","f-avail","f-dist","f-tmax"].forEach(function(i){$(i).value="";});["f-zone","f-type"].forEach(function(i){$(i).value="";});
+    $("b-clear").addEventListener("click",function(){f={q:"",zone:"",type:"",status:"active",min:"",max:"",size:"",avail:"",dist:"",tmax:"",safe:"",sort:"recent",unseen:false,red:false,fav:false,furn:false,bills:false,hassize:false};
+      ["f-q","f-min","f-max","f-size","f-avail","f-dist","f-tmax"].forEach(function(i){$(i).value="";});["f-zone","f-type","f-safe"].forEach(function(i){$(i).value="";});
       $("f-status").value="active";$("f-sort").value="recent";["c-unseen","c-red","c-fav","c-furn","c-bills","c-size"].forEach(function(i){$(i).checked=false;});render();});}
+  function safeTable(){if(!cr||!cr.zones)return;var t=$("safetab");t.textContent="";
+    var rows=Object.keys(cr.zones).map(function(z){return {z:z,v:cr.zones[z]};}).sort(function(a,b){return a.v.per_month-b.v.per_month;});
+    function cat(v,ks){return ks.reduce(function(s,k){return s+(v.cats[k]||0);},0);}
+    var th=function(x){return h("th",{style:"text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);font-size:12px;color:var(--fg-2)"},x);},td=function(x,b){return h("td",{style:"padding:6px 8px;border-bottom:1px solid var(--line)"+(b?";font-weight:600":"")},x);};
+    t.appendChild(h("tr",null,th("Zona"),th("Delitos/mes (1 milla)"),th("Violencia"),th("Robo a personas + atracos"),th("Allanamientos"),th("Antisocial"),th("Principales tipos")));
+    rows.forEach(function(r){var v=r.v;t.appendChild(h("tr",null,td(zname(r.z),true),td(v.per_month.toLocaleString("es-ES"),true),td(String(Math.round(cat(v,["violent-crime"])))),td(String(Math.round(cat(v,["theft-from-the-person","robbery"])))),td(String(Math.round(cat(v,["burglary"])))),td(String(Math.round(cat(v,["anti-social-behaviour"])))),td(topCats(v,3))));});
+    $("safenote").textContent="Media mensual de los últimos "+(cr.months?cr.months.length:3)+" meses con datos ("+(cr.months?cr.months.slice().reverse().join(", "):"")+"), en un radio de 1 milla (1,6 km) alrededor de los pisos de cada zona. Son delitos registrados, no tasas por habitante: las zonas céntricas y turísticas suman más delitos porque tienen mucha más gente de paso. Los niveles de cada piso comparan su entorno con el resto de entornos de esta lista. Fuente: data.police.uk.";
+    $("safebox").hidden=false;}
   function get(p){return fetch(p,{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(p);return r.json();});}
   load();
-  Promise.all([get("data/listings.json"),get("data/status.json"),get("data/zones.json"),get("data/commute.json").catch(function(){return {};}),get("data/council.json").catch(function(){return {};}),get("data/council_rates.json").catch(function(){return null;})]).then(function(r){
-    data=r[0];st=r[1];zones=r[2];com=r[3]||{};cn=r[4]||{};rates=r[5];fill();bind();head();render();
+  Promise.all([get("data/listings.json"),get("data/status.json"),get("data/zones.json"),get("data/commute.json").catch(function(){return {};}),get("data/council.json").catch(function(){return {};}),get("data/council_rates.json").catch(function(){return null;}),get("data/crime.json").catch(function(){return null;})]).then(function(r){
+    data=r[0];st=r[1];zones=r[2];com=r[3]||{};cn=r[4]||{};rates=r[5];cr=r[6];fill();bind();head();safeTable();render();
   }).catch(function(){$("upd").textContent="No se pudieron cargar los datos. Si es la primera vez, espera a que termine la primera actualización.";});
 })();
 </script>
