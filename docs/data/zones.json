@@ -40,5 +40,29 @@
   "name": "Bayswater",
   "note": "Junto a Hyde Park",
   "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85356&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "vauxhall",
+  "name": "Vauxhall / Nine Elms",
+  "note": "Incluye Nine Elms",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E70424&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "kennington",
+  "name": "Kennington",
+  "note": "",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E70435&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "bermondsey",
+  "name": "Bermondsey",
+  "note": "",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85212&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "borough",
+  "name": "Borough",
+  "note": "Junto a London Bridge",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87387&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
  }
 ]

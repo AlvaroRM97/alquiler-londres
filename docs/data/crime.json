@@ -257,7 +257,7 @@
    },
    "rate": 4.4,
    "residents": 83500.0,
-   "score": 9.7,
+   "score": 9.8,
    "streets": {
     "Clapham South": 12.0,
     "College Gardens": 13.7,
@@ -393,7 +393,7 @@
    },
    "rate": 4.92,
    "residents": 97300.0,
-   "score": 8.8,
+   "score": 9.1,
    "streets": {
     "Clapham Common": 16.3,
     "Clapham Common South Side": 23.3,
@@ -525,7 +525,7 @@
    },
    "rate": 4.74,
    "residents": 94300.0,
-   "score": 9.1,
+   "score": 9.3,
    "streets": {
     "Belleville Road": 11.7,
     "Prested Road": 12.3,
@@ -661,7 +661,7 @@
    },
    "rate": 4.92,
    "residents": 97100.0,
-   "score": 8.7,
+   "score": 9.0,
    "streets": {
     "Prested Road": 12.3,
     "Simpson Street": 12.3,
@@ -669,6 +669,146 @@
    },
    "v": 2,
    "weighted": 478
+  },
+  "51.47,-0.12": {
+   "_lsoas": [
+    [
+     "Lambeth 017B",
+     1
+    ],
+    [
+     "Lambeth 015E",
+     1
+    ],
+    [
+     "Lambeth 016D",
+     1
+    ],
+    [
+     "Lambeth 016B",
+     1
+    ],
+    [
+     "Lambeth 018B",
+     1
+    ],
+    [
+     "Lambeth 012B",
+     1
+    ],
+    [
+     "Lambeth 010A",
+     1
+    ],
+    [
+     "Lambeth 015B",
+     1
+    ],
+    [
+     "Lambeth 011B",
+     1
+    ],
+    [
+     "Lambeth 009B",
+     1
+    ],
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010E",
+     1
+    ],
+    [
+     "Lambeth 011A",
+     1
+    ],
+    [
+     "Lambeth 009A",
+     1
+    ],
+    [
+     "Wandsworth 039C",
+     1
+    ],
+    [
+     "Lambeth 006C",
+     1
+    ],
+    [
+     "Lambeth 006E",
+     1
+    ],
+    [
+     "Lambeth 007C",
+     1
+    ],
+    [
+     "Lambeth 005D",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 006A",
+     1
+    ],
+    [
+     "Lambeth 004C",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 410.0,
+    "bicycle-theft": 29.0,
+    "burglary": 79.7,
+    "criminal-damage-arson": 6.0,
+    "drugs": 84.3,
+    "other-crime": 17.3,
+    "other-theft": 156.0,
+    "possession-of-weapons": 17.3,
+    "public-order": 87.3,
+    "robbery": 74.0,
+    "shoplifting": 171.0,
+    "theft-from-the-person": 177.7,
+    "vehicle-crime": 89.3,
+    "violent-crime": 404.3
+   },
+   "months_ok": 3,
+   "per_month": 1803,
+   "places": {
+    "aparcamiento": 19.0,
+    "comercio": 171.0,
+    "ocio nocturno": 82.3,
+    "ocio y cultura": 41.7,
+    "parque": 3.7,
+    "transporte": 36.7
+   },
+   "rate": 8.46,
+   "residents": 128000.0,
+   "score": 3.4,
+   "streets": {
+    "Brixton": 79.3,
+    "Further/higher Educational Building": 36.0,
+    "Vining Street": 26.7
+   },
+   "v": 2,
+   "weighted": 1083
   },
   "51.47,-0.13": {
    "_lsoas": [
@@ -801,7 +941,7 @@
    },
    "rate": 8.05,
    "residents": 128700.0,
-   "score": 2.8,
+   "score": 3.8,
    "streets": {
     "Brixton": 79.3,
     "Circus Road West": 29.3,
@@ -933,7 +1073,7 @@
    },
    "rate": 7.23,
    "residents": 103000.0,
-   "score": 4.0,
+   "score": 4.9,
    "streets": {
     "Circus Road West": 29.3,
     "Clapham Common South Side": 23.3,
@@ -1069,7 +1209,7 @@
    },
    "rate": 6.46,
    "residents": 102400.0,
-   "score": 5.3,
+   "score": 6.4,
    "streets": {
     "Circus Road West": 29.3,
     "Clapham Common South Side": 23.3,
@@ -1205,7 +1345,7 @@
    },
    "rate": 5.32,
    "residents": 94200.0,
-   "score": 7.9,
+   "score": 8.4,
    "streets": {
     "Belleville Road": 11.7,
     "Prested Road": 12.3,
@@ -1333,7 +1473,7 @@
    },
    "rate": 5.68,
    "residents": 96400.0,
-   "score": 6.8,
+   "score": 7.5,
    "streets": {
     "Belleville Road": 11.7,
     "Prested Road": 12.3,
@@ -1474,7 +1614,7 @@
    },
    "rate": 5.52,
    "residents": 100700.0,
-   "score": 6.9,
+   "score": 7.6,
    "streets": {
     "Barclay Road": 17.0,
     "Prested Road": 12.3,
@@ -1482,6 +1622,421 @@
    },
    "v": 2,
    "weighted": 556
+  },
+  "51.48,-0.10": {
+   "_lsoas": [
+    [
+     "Lambeth 011D",
+     1
+    ],
+    [
+     "Lambeth 011A",
+     1
+    ],
+    [
+     "Lambeth 009C",
+     1
+    ],
+    [
+     "Southwark 024A",
+     1
+    ],
+    [
+     "Southwark 024C",
+     1
+    ],
+    [
+     "Lambeth 007C",
+     1
+    ],
+    [
+     "Lambeth 007E",
+     1
+    ],
+    [
+     "Southwark 021A",
+     1
+    ],
+    [
+     "Southwark 021C",
+     1
+    ],
+    [
+     "Southwark 020A",
+     1
+    ],
+    [
+     "Lambeth 005A",
+     1
+    ],
+    [
+     "Lambeth 005B",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Southwark 020E",
+     1
+    ],
+    [
+     "Southwark 020B",
+     1
+    ],
+    [
+     "Lambeth 003A",
+     1
+    ],
+    [
+     "Southwark 014D",
+     1
+    ],
+    [
+     "Southwark 017E",
+     1
+    ],
+    [
+     "Southwark 016F",
+     1
+    ],
+    [
+     "Southwark 015G",
+     1
+    ],
+    [
+     "Lambeth 003B",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Southwark 016A",
+     1
+    ],
+    [
+     "Southwark 015B",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 376.7,
+    "bicycle-theft": 32.7,
+    "burglary": 72.7,
+    "criminal-damage-arson": 3.3,
+    "drugs": 70.7,
+    "other-crime": 16.3,
+    "other-theft": 138.0,
+    "possession-of-weapons": 13.3,
+    "public-order": 86.0,
+    "robbery": 51.0,
+    "shoplifting": 114.0,
+    "theft-from-the-person": 190.3,
+    "vehicle-crime": 67.0,
+    "violent-crime": 410.0
+   },
+   "months_ok": 3,
+   "per_month": 1642,
+   "places": {
+    "aparcamiento": 27.0,
+    "comercio": 120.0,
+    "hospital": 32.3,
+    "ocio nocturno": 17.7,
+    "ocio y cultura": 17.0,
+    "parque": 1.7,
+    "transporte": 30.0
+   },
+   "rate": 7.24,
+   "residents": 142300.0,
+   "score": 4.8,
+   "streets": {
+    "Denmark Hill": 17.3,
+    "Further/higher Educational Building": 43.7,
+    "Walworth Place": 40.0
+   },
+   "v": 2,
+   "weighted": 1030
+  },
+  "51.48,-0.11": {
+   "_lsoas": [
+    [
+     "Southwark 017B",
+     2
+    ],
+    [
+     "Lambeth 008E",
+     1
+    ],
+    [
+     "Lambeth 010E",
+     1
+    ],
+    [
+     "Lambeth 011A",
+     1
+    ],
+    [
+     "Lambeth 009A",
+     1
+    ],
+    [
+     "Lambeth 014C",
+     1
+    ],
+    [
+     "Lambeth 006C",
+     1
+    ],
+    [
+     "Lambeth 007D",
+     1
+    ],
+    [
+     "Lambeth 007E",
+     1
+    ],
+    [
+     "Lambeth 005D",
+     1
+    ],
+    [
+     "Southwark 021A",
+     1
+    ],
+    [
+     "Lambeth 006A",
+     1
+    ],
+    [
+     "Lambeth 005A",
+     1
+    ],
+    [
+     "Lambeth 005E",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Lambeth 004G",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 003D",
+     1
+    ],
+    [
+     "Southwark 014E",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003G",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Southwark 012I",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 367.7,
+    "bicycle-theft": 35.7,
+    "burglary": 73.3,
+    "criminal-damage-arson": 4.0,
+    "drugs": 69.7,
+    "other-crime": 16.7,
+    "other-theft": 152.0,
+    "possession-of-weapons": 12.3,
+    "public-order": 83.0,
+    "robbery": 66.3,
+    "shoplifting": 157.7,
+    "theft-from-the-person": 251.0,
+    "vehicle-crime": 60.7,
+    "violent-crime": 365.7
+   },
+   "months_ok": 3,
+   "per_month": 1716,
+   "places": {
+    "aparcamiento": 2.0,
+    "comercio": 179.3,
+    "ocio nocturno": 38.3,
+    "ocio y cultura": 24.0,
+    "transporte": 62.3
+   },
+   "rate": 8.78,
+   "residents": 121100.0,
+   "score": 3.1,
+   "streets": {
+    "Further/higher Educational Building": 19.7,
+    "Vauxhall": 24.3,
+    "Walworth Place": 40.0
+   },
+   "v": 2,
+   "weighted": 1063
+  },
+  "51.48,-0.12": {
+   "_lsoas": [
+    [
+     "Lambeth 008B",
+     1
+    ],
+    [
+     "Lambeth 008C",
+     1
+    ],
+    [
+     "Lambeth 010E",
+     1
+    ],
+    [
+     "Lambeth 011A",
+     1
+    ],
+    [
+     "Lambeth 009A",
+     1
+    ],
+    [
+     "Wandsworth 039C",
+     1
+    ],
+    [
+     "Lambeth 006C",
+     1
+    ],
+    [
+     "Lambeth 006E",
+     1
+    ],
+    [
+     "Lambeth 007C",
+     1
+    ],
+    [
+     "Lambeth 005D",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 006A",
+     1
+    ],
+    [
+     "Lambeth 004C",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Westminster 024G",
+     1
+    ],
+    [
+     "Lambeth 004G",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 003A",
+     1
+    ],
+    [
+     "Southwark 014E",
+     1
+    ],
+    [
+     "Westminster 022A",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003F",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 318.0,
+    "bicycle-theft": 29.7,
+    "burglary": 66.7,
+    "criminal-damage-arson": 5.0,
+    "drugs": 58.7,
+    "other-crime": 15.7,
+    "other-theft": 133.7,
+    "possession-of-weapons": 10.0,
+    "public-order": 61.3,
+    "robbery": 57.7,
+    "shoplifting": 88.7,
+    "theft-from-the-person": 228.7,
+    "vehicle-crime": 47.0,
+    "violent-crime": 305.7
+   },
+   "months_ok": 3,
+   "per_month": 1426,
+   "places": {
+    "aparcamiento": 12.7,
+    "comercio": 130.3,
+    "ocio nocturno": 38.0,
+    "ocio y cultura": 21.7,
+    "transporte": 32.3
+   },
+   "rate": 6.76,
+   "residents": 135900.0,
+   "score": 5.8,
+   "streets": {
+    "Parry Street": 18.0,
+    "Trenchold Street": 17.0,
+    "Vauxhall": 24.3
+   },
+   "v": 2,
+   "weighted": 918
   },
   "51.48,-0.13": {
    "_lsoas": [
@@ -1614,7 +2169,7 @@
    },
    "rate": 6.94,
    "residents": 129900.0,
-   "score": 4.5,
+   "score": 5.4,
    "streets": {
     "Circus Road West": 29.3,
     "Parry Street": 18.0,
@@ -1755,7 +2310,7 @@
    },
    "rate": 6.43,
    "residents": 121500.0,
-   "score": 5.6,
+   "score": 6.6,
    "streets": {
     "Circus Road West": 29.3,
     "Parry Street": 18.0,
@@ -1891,7 +2446,7 @@
    },
    "rate": 5.4,
    "residents": 112600.0,
-   "score": 7.5,
+   "score": 8.1,
    "streets": {
     "Circus Road West": 29.3,
     "Eccleston Place": 13.7,
@@ -2024,7 +2579,7 @@
    },
    "rate": 5.34,
    "residents": 99900.0,
-   "score": 7.8,
+   "score": 8.3,
    "streets": {
     "Circus Road West": 29.3,
     "Glasgow Terrace": 16.3,
@@ -2153,7 +2708,7 @@
    },
    "rate": 5.76,
    "residents": 86600.0,
-   "score": 6.6,
+   "score": 7.4,
    "streets": {
     "Bramlands Close": 11.0,
     "Further/higher Educational Building": 13.0,
@@ -2412,7 +2967,7 @@
    },
    "rate": 4.54,
    "residents": 94800.0,
-   "score": 9.4,
+   "score": 9.6,
    "streets": {
     "Barclay Road": 17.3,
     "Claybrook Road": 21.7,
@@ -2539,7 +3094,7 @@
    },
    "rate": 4.94,
    "residents": 90800.0,
-   "score": 8.5,
+   "score": 8.9,
    "streets": {
     "Cutty Sark For Maritime Greenwich": 16.7,
     "Further/higher Educational Building": 15.3,
@@ -2657,7 +3212,7 @@
    },
    "rate": 5.42,
    "residents": 89600.0,
-   "score": 7.3,
+   "score": 8.0,
    "streets": {
     "Bruford Court": 40.3,
     "Cutty Sark For Maritime Greenwich": 16.7,
@@ -2787,7 +3342,7 @@
    },
    "rate": 4.62,
    "residents": 117000.0,
-   "score": 9.3,
+   "score": 9.4,
    "streets": {
     "Bruford Court": 40.3,
     "Cutty Sark For Maritime Greenwich": 16.7,
@@ -2926,7 +3481,7 @@
    },
    "rate": 5.01,
    "residents": 118600.0,
-   "score": 8.2,
+   "score": 8.7,
    "streets": {
     "Bruford Court": 40.3,
     "Deptford High Street": 26.7,
@@ -2934,6 +3489,1221 @@
    },
    "v": 2,
    "weighted": 594
+  },
+  "51.49,-0.05": {
+   "_lsoas": [
+    [
+     "Southwark 018C",
+     2
+    ],
+    [
+     "Lewisham 003A",
+     2
+    ],
+    [
+     "Southwark 007D",
+     2
+    ],
+    [
+     "Southwark 018B",
+     1
+    ],
+    [
+     "Lewisham 003C",
+     1
+    ],
+    [
+     "Lewisham 002A",
+     1
+    ],
+    [
+     "Southwark 011B",
+     1
+    ],
+    [
+     "Lewisham 001C",
+     1
+    ],
+    [
+     "Lewisham 002B",
+     1
+    ],
+    [
+     "Southwark 010E",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Lewisham 001H",
+     1
+    ],
+    [
+     "Lewisham 001A",
+     1
+    ],
+    [
+     "Southwark 004H",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Southwark 008C",
+     1
+    ],
+    [
+     "Southwark 004F",
+     1
+    ],
+    [
+     "Southwark 007C",
+     1
+    ],
+    [
+     "Southwark 008B",
+     1
+    ],
+    [
+     "Southwark 008A",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 182.7,
+    "bicycle-theft": 26.7,
+    "burglary": 66.7,
+    "criminal-damage-arson": 2.7,
+    "drugs": 34.7,
+    "other-crime": 6.7,
+    "other-theft": 77.7,
+    "possession-of-weapons": 6.3,
+    "public-order": 45.7,
+    "robbery": 42.7,
+    "shoplifting": 43.3,
+    "theft-from-the-person": 103.0,
+    "vehicle-crime": 52.0,
+    "violent-crime": 249.0
+   },
+   "months_ok": 3,
+   "per_month": 940,
+   "places": {
+    "aparcamiento": 24.3,
+    "comercio": 59.7,
+    "ocio nocturno": 1.7,
+    "ocio y cultura": 12.3,
+    "parque": 2.7,
+    "transporte": 15.7
+   },
+   "rate": 6.8,
+   "residents": 91400.0,
+   "score": 5.7,
+   "streets": {
+    "Maritime Street": 11.3,
+    "St James's Road": 10.3,
+    "West Lane": 12.3
+   },
+   "v": 2,
+   "weighted": 621
+  },
+  "51.49,-0.06": {
+   "_lsoas": [
+    [
+     "Southwark 019E",
+     1
+    ],
+    [
+     "Southwark 018A",
+     1
+    ],
+    [
+     "Southwark 023A",
+     1
+    ],
+    [
+     "Lewisham 003D",
+     1
+    ],
+    [
+     "Lewisham 003C",
+     1
+    ],
+    [
+     "Southwark 015H",
+     1
+    ],
+    [
+     "Southwark 010C",
+     1
+    ],
+    [
+     "Southwark 018C",
+     1
+    ],
+    [
+     "Lewisham 003A",
+     1
+    ],
+    [
+     "Lewisham 001C",
+     1
+    ],
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 010E",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Southwark 007E",
+     1
+    ],
+    [
+     "Southwark 004G",
+     1
+    ],
+    [
+     "Southwark 010A",
+     1
+    ],
+    [
+     "Southwark 011C",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Southwark 036D",
+     1
+    ],
+    [
+     "Southwark 004E",
+     1
+    ],
+    [
+     "Southwark 007D",
+     1
+    ],
+    [
+     "Southwark 007A",
+     1
+    ],
+    [
+     "Southwark 001B",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 246.7,
+    "bicycle-theft": 32.3,
+    "burglary": 84.0,
+    "criminal-damage-arson": 4.0,
+    "drugs": 45.7,
+    "other-crime": 8.3,
+    "other-theft": 92.7,
+    "possession-of-weapons": 7.7,
+    "public-order": 51.7,
+    "robbery": 45.3,
+    "shoplifting": 47.0,
+    "theft-from-the-person": 134.7,
+    "vehicle-crime": 67.7,
+    "violent-crime": 278.3
+   },
+   "months_ok": 3,
+   "per_month": 1146,
+   "places": {
+    "aparcamiento": 22.3,
+    "comercio": 74.3,
+    "ocio nocturno": 3.3,
+    "ocio y cultura": 13.7,
+    "parque": 4.0,
+    "transporte": 15.7
+   },
+   "rate": 6.72,
+   "residents": 111000.0,
+   "score": 6.0,
+   "streets": {
+    "Maritime Street": 11.3,
+    "St James's Road": 10.3,
+    "West Lane": 12.3
+   },
+   "v": 2,
+   "weighted": 746
+  },
+  "51.49,-0.07": {
+   "_lsoas": [
+    [
+     "Southwark 020B",
+     1
+    ],
+    [
+     "Southwark 019C",
+     1
+    ],
+    [
+     "Southwark 018D",
+     1
+    ],
+    [
+     "Southwark 018A",
+     1
+    ],
+    [
+     "Southwark 018B",
+     1
+    ],
+    [
+     "Southwark 016F",
+     1
+    ],
+    [
+     "Southwark 015H",
+     1
+    ],
+    [
+     "Southwark 013D",
+     1
+    ],
+    [
+     "Southwark 018C",
+     1
+    ],
+    [
+     "Southwark 011B",
+     1
+    ],
+    [
+     "Southwark 012B",
+     1
+    ],
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Southwark 006C",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 010A",
+     1
+    ],
+    [
+     "Southwark 011C",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 006F",
+     1
+    ],
+    [
+     "Southwark 036D",
+     1
+    ],
+    [
+     "Southwark 004E",
+     1
+    ],
+    [
+     "Southwark 004D",
+     1
+    ],
+    [
+     "Southwark 007C",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 340.0,
+    "bicycle-theft": 32.7,
+    "burglary": 84.0,
+    "criminal-damage-arson": 5.0,
+    "drugs": 64.3,
+    "other-crime": 12.3,
+    "other-theft": 122.7,
+    "possession-of-weapons": 9.7,
+    "public-order": 55.3,
+    "robbery": 49.7,
+    "shoplifting": 60.3,
+    "theft-from-the-person": 161.3,
+    "vehicle-crime": 74.7,
+    "violent-crime": 312.7
+   },
+   "months_ok": 3,
+   "per_month": 1385,
+   "places": {
+    "aparcamiento": 37.7,
+    "comercio": 59.3,
+    "ocio nocturno": 1.7,
+    "ocio y cultura": 15.0,
+    "parque": 1.7
+   },
+   "rate": 7.81,
+   "residents": 111900.0,
+   "score": 4.1,
+   "streets": {
+    "Bermondsey Square": 17.0,
+    "Boss Street": 16.7,
+    "Horselydown Lane": 26.3
+   },
+   "v": 2,
+   "weighted": 874
+  },
+  "51.49,-0.08": {
+   "_lsoas": [
+    [
+     "Southwark 017B",
+     2
+    ],
+    [
+     "Southwark 018C",
+     2
+    ],
+    [
+     "Southwark 021E",
+     1
+    ],
+    [
+     "Southwark 019C",
+     1
+    ],
+    [
+     "Southwark 018D",
+     1
+    ],
+    [
+     "Southwark 016F",
+     1
+    ],
+    [
+     "Southwark 015D",
+     1
+    ],
+    [
+     "Southwark 015H",
+     1
+    ],
+    [
+     "Southwark 012H",
+     1
+    ],
+    [
+     "Southwark 012B",
+     1
+    ],
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 010D",
+     1
+    ],
+    [
+     "Southwark 009G",
+     1
+    ],
+    [
+     "Southwark 006D",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 004I",
+     1
+    ],
+    [
+     "Southwark 004H",
+     1
+    ],
+    [
+     "Southwark 002F",
+     1
+    ],
+    [
+     "Southwark 006A",
+     1
+    ],
+    [
+     "Southwark 036B",
+     1
+    ],
+    [
+     "Southwark 036A",
+     1
+    ],
+    [
+     "Southwark 004D",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 431.0,
+    "bicycle-theft": 47.7,
+    "burglary": 92.0,
+    "criminal-damage-arson": 5.3,
+    "drugs": 90.0,
+    "other-crime": 19.0,
+    "other-theft": 209.7,
+    "possession-of-weapons": 13.3,
+    "public-order": 82.7,
+    "robbery": 75.3,
+    "shoplifting": 126.3,
+    "theft-from-the-person": 279.0,
+    "vehicle-crime": 86.3,
+    "violent-crime": 389.0
+   },
+   "months_ok": 3,
+   "per_month": 1947,
+   "places": {
+    "aparcamiento": 38.7,
+    "comercio": 112.7,
+    "hospital": 4.3,
+    "ocio nocturno": 5.3,
+    "ocio y cultura": 19.7,
+    "parque": 1.7,
+    "transporte": 27.0
+   },
+   "rate": 10.25,
+   "residents": 116100.0,
+   "score": 2.4,
+   "streets": {
+    "Elephant Road": 34.0,
+    "Newington Causeway": 44.0,
+    "Walworth Place": 40.0
+   },
+   "v": 2,
+   "weighted": 1190
+  },
+  "51.49,-0.09": {
+   "_lsoas": [
+    [
+     "Southwark 017D",
+     1
+    ],
+    [
+     "Southwark 021E",
+     1
+    ],
+    [
+     "Southwark 020E",
+     1
+    ],
+    [
+     "Southwark 019C",
+     1
+    ],
+    [
+     "Southwark 019E",
+     1
+    ],
+    [
+     "Southwark 014E",
+     1
+    ],
+    [
+     "Southwark 017E",
+     1
+    ],
+    [
+     "Southwark 016F",
+     1
+    ],
+    [
+     "Southwark 015G",
+     1
+    ],
+    [
+     "Southwark 015H",
+     1
+    ],
+    [
+     "Lambeth 002B",
+     1
+    ],
+    [
+     "Southwark 014F",
+     1
+    ],
+    [
+     "Southwark 016A",
+     1
+    ],
+    [
+     "Southwark 015B",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Southwark 009G",
+     1
+    ],
+    [
+     "Southwark 006D",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 004I",
+     1
+    ],
+    [
+     "Southwark 034E",
+     1
+    ],
+    [
+     "Southwark 002F",
+     1
+    ],
+    [
+     "Southwark 006A",
+     1
+    ],
+    [
+     "Southwark 036C",
+     1
+    ],
+    [
+     "Southwark 036A",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 442.3,
+    "bicycle-theft": 45.7,
+    "burglary": 99.0,
+    "criminal-damage-arson": 4.7,
+    "drugs": 99.0,
+    "other-crime": 17.3,
+    "other-theft": 218.0,
+    "possession-of-weapons": 15.0,
+    "public-order": 87.3,
+    "robbery": 88.3,
+    "shoplifting": 151.7,
+    "theft-from-the-person": 331.3,
+    "vehicle-crime": 70.7,
+    "violent-crime": 403.0
+   },
+   "months_ok": 3,
+   "per_month": 2073,
+   "places": {
+    "aparcamiento": 42.3,
+    "comercio": 129.0,
+    "hospital": 4.3,
+    "ocio nocturno": 8.0,
+    "ocio y cultura": 22.3,
+    "parque": 1.7,
+    "transporte": 27.0
+   },
+   "rate": 8.84,
+   "residents": 146600.0,
+   "score": 3.0,
+   "streets": {
+    "Borough High Street": 45.0,
+    "Further/higher Educational Building": 51.0,
+    "Newington Causeway": 44.0
+   },
+   "v": 2,
+   "weighted": 1296
+  },
+  "51.49,-0.10": {
+   "_lsoas": [
+    [
+     "Lambeth 005A",
+     1
+    ],
+    [
+     "Lambeth 005B",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Southwark 017B",
+     1
+    ],
+    [
+     "Southwark 020B",
+     1
+    ],
+    [
+     "Lambeth 003A",
+     1
+    ],
+    [
+     "Southwark 014D",
+     1
+    ],
+    [
+     "Southwark 017E",
+     1
+    ],
+    [
+     "Southwark 016F",
+     1
+    ],
+    [
+     "Southwark 015G",
+     1
+    ],
+    [
+     "Lambeth 003B",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Southwark 016A",
+     1
+    ],
+    [
+     "Southwark 015B",
+     1
+    ],
+    [
+     "Lambeth 002A",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Southwark 009H",
+     1
+    ],
+    [
+     "Southwark 009G",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Lambeth 036A",
+     1
+    ],
+    [
+     "Southwark 034E",
+     1
+    ],
+    [
+     "Southwark 002G",
+     1
+    ],
+    [
+     "Southwark 002E",
+     1
+    ],
+    [
+     "Southwark 036C",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 439.7,
+    "bicycle-theft": 45.3,
+    "burglary": 94.0,
+    "criminal-damage-arson": 4.0,
+    "drugs": 98.3,
+    "other-crime": 21.0,
+    "other-theft": 247.3,
+    "possession-of-weapons": 17.7,
+    "public-order": 87.7,
+    "robbery": 98.0,
+    "shoplifting": 170.0,
+    "theft-from-the-person": 381.3,
+    "vehicle-crime": 62.3,
+    "violent-crime": 414.3
+   },
+   "months_ok": 3,
+   "per_month": 2181,
+   "places": {
+    "aparcamiento": 32.0,
+    "comercio": 138.0,
+    "hospital": 11.3,
+    "ocio nocturno": 16.0,
+    "ocio y cultura": 44.7,
+    "parque": 1.7,
+    "transporte": 30.3
+   },
+   "rate": 10.75,
+   "residents": 127300.0,
+   "score": 2.1,
+   "streets": {
+    "Borough High Street": 45.0,
+    "Further/higher Educational Building": 53.3,
+    "Newington Causeway": 44.0
+   },
+   "v": 2,
+   "weighted": 1368
+  },
+  "51.49,-0.11": {
+   "_lsoas": [
+    [
+     "Southwark 017B",
+     2
+    ],
+    [
+     "Lambeth 036A",
+     2
+    ],
+    [
+     "Lambeth 006A",
+     1
+    ],
+    [
+     "Lambeth 005A",
+     1
+    ],
+    [
+     "Lambeth 005E",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Lambeth 004G",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 003D",
+     1
+    ],
+    [
+     "Southwark 014E",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003G",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Southwark 012I",
+     1
+    ],
+    [
+     "Westminster 021F",
+     1
+    ],
+    [
+     "Lambeth 002C",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Southwark 009G",
+     1
+    ],
+    [
+     "Westminster 020C",
+     1
+    ],
+    [
+     "Lambeth 036E",
+     1
+    ],
+    [
+     "Southwark 034B",
+     1
+    ],
+    [
+     "Southwark 002E",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 405.0,
+    "bicycle-theft": 40.3,
+    "burglary": 80.0,
+    "criminal-damage-arson": 4.7,
+    "drugs": 85.0,
+    "other-crime": 21.3,
+    "other-theft": 274.7,
+    "possession-of-weapons": 19.3,
+    "public-order": 99.3,
+    "robbery": 96.7,
+    "shoplifting": 172.3,
+    "theft-from-the-person": 387.0,
+    "vehicle-crime": 48.0,
+    "violent-crime": 406.7
+   },
+   "months_ok": 3,
+   "per_month": 2140,
+   "places": {
+    "aparcamiento": 5.7,
+    "comercio": 141.0,
+    "hospital": 54.7,
+    "ocio nocturno": 27.0,
+    "ocio y cultura": 44.3,
+    "transporte": 60.3
+   },
+   "rate": 12.17,
+   "residents": 109600.0,
+   "score": 1.7,
+   "streets": {
+    "Further/higher Educational Building": 44.3,
+    "Newington Causeway": 44.0,
+    "Walworth Place": 40.0
+   },
+   "v": 2,
+   "weighted": 1334
+  },
+  "51.49,-0.12": {
+   "_lsoas": [
+    [
+     "Westminster 020C",
+     2
+    ],
+    [
+     "Lambeth 036A",
+     2
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 006A",
+     1
+    ],
+    [
+     "Lambeth 004C",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ],
+    [
+     "Southwark 021F",
+     1
+    ],
+    [
+     "Westminster 024G",
+     1
+    ],
+    [
+     "Lambeth 004G",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 003A",
+     1
+    ],
+    [
+     "Southwark 014E",
+     1
+    ],
+    [
+     "Westminster 021A",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003F",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Westminster 020D",
+     1
+    ],
+    [
+     "Lambeth 002A",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Westminster 020A",
+     1
+    ],
+    [
+     "Lambeth 036E",
+     1
+    ],
+    [
+     "Southwark 034A",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 382.0,
+    "bicycle-theft": 40.7,
+    "burglary": 69.3,
+    "criminal-damage-arson": 5.0,
+    "drugs": 59.0,
+    "other-crime": 17.7,
+    "other-theft": 282.0,
+    "possession-of-weapons": 14.0,
+    "public-order": 112.3,
+    "robbery": 79.3,
+    "shoplifting": 164.7,
+    "theft-from-the-person": 355.7,
+    "vehicle-crime": 42.3,
+    "violent-crime": 399.3
+   },
+   "months_ok": 3,
+   "per_month": 2023,
+   "places": {
+    "aparcamiento": 9.3,
+    "comercio": 137.3,
+    "hospital": 54.7,
+    "ocio nocturno": 27.0,
+    "ocio y cultura": 20.3,
+    "transporte": 56.3
+   },
+   "rate": 11.13,
+   "residents": 111000.0,
+   "score": 2.0,
+   "streets": {
+    "Bridge Street": 80.3,
+    "Chicheley Street": 34.0,
+    "Further/higher Educational Building": 36.3
+   },
+   "v": 2,
+   "weighted": 1235
+  },
+  "51.49,-0.13": {
+   "_lsoas": [
+    [
+     "Westminster 020C",
+     2
+    ],
+    [
+     "Lambeth 036A",
+     2
+    ],
+    [
+     "Westminster 020A",
+     2
+    ],
+    [
+     "Wandsworth 038D",
+     1
+    ],
+    [
+     "Wandsworth 038E",
+     1
+    ],
+    [
+     "Lambeth 004J",
+     1
+    ],
+    [
+     "Lambeth 004C",
+     1
+    ],
+    [
+     "Lambeth 005C",
+     1
+    ],
+    [
+     "Westminster 023F",
+     1
+    ],
+    [
+     "Westminster 024B",
+     1
+    ],
+    [
+     "Wandsworth 038A",
+     1
+    ],
+    [
+     "Lambeth 004A",
+     1
+    ],
+    [
+     "Lambeth 005B",
+     1
+    ],
+    [
+     "Westminster 022C",
+     1
+    ],
+    [
+     "Westminster 022A",
+     1
+    ],
+    [
+     "Westminster 021G",
+     1
+    ],
+    [
+     "Lambeth 003F",
+     1
+    ],
+    [
+     "Lambeth 003B",
+     1
+    ],
+    [
+     "Westminster 023E",
+     1
+    ],
+    [
+     "Westminster 020D",
+     1
+    ],
+    [
+     "Lambeth 002A",
+     1
+    ],
+    [
+     "Westminster 018C",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 351.7,
+    "bicycle-theft": 36.7,
+    "burglary": 66.7,
+    "criminal-damage-arson": 4.3,
+    "drugs": 48.0,
+    "other-crime": 13.7,
+    "other-theft": 265.7,
+    "possession-of-weapons": 12.0,
+    "public-order": 106.0,
+    "robbery": 64.3,
+    "shoplifting": 165.0,
+    "theft-from-the-person": 296.0,
+    "vehicle-crime": 35.3,
+    "violent-crime": 372.7
+   },
+   "months_ok": 3,
+   "per_month": 1838,
+   "places": {
+    "aparcamiento": 21.0,
+    "comercio": 146.3,
+    "hospital": 58.3,
+    "ocio nocturno": 20.7,
+    "ocio y cultura": 45.7,
+    "parque": 18.0,
+    "transporte": 77.0
+   },
+   "rate": 11.45,
+   "residents": 95900.0,
+   "score": 1.9,
+   "streets": {
+    "Ambrosden Avenue": 33.7,
+    "Bridge Street": 80.3,
+    "Terminus Place": 41.3
+   },
+   "v": 2,
+   "weighted": 1098
   },
   "51.49,-0.21": {
    "_lsoas": [
@@ -3063,7 +4833,7 @@
    },
    "rate": 5.99,
    "residents": 112200.0,
-   "score": 6.2,
+   "score": 7.1,
    "streets": {
     "Claybrook Road": 21.7,
     "Earl's Court Road": 24.0,
@@ -3195,7 +4965,7 @@
    },
    "rate": 6.42,
    "residents": 98000.0,
-   "score": 5.7,
+   "score": 6.7,
    "streets": {
     "A402": 24.0,
     "Hammersmith Broadway": 31.3,
@@ -3323,7 +5093,7 @@
    },
    "rate": 5.85,
    "residents": 84400.0,
-   "score": 6.5,
+   "score": 7.3,
    "streets": {
     "Claybrook Road": 21.7,
     "Hammersmith Broadway": 31.3,
@@ -3455,7 +5225,7 @@
    },
    "rate": 5.47,
    "residents": 74800.0,
-   "score": 7.2,
+   "score": 7.9,
    "streets": {
     "Claybrook Road": 21.7,
     "Hammersmith Broadway": 31.3,
@@ -3570,7 +5340,7 @@
    },
    "rate": 6.93,
    "residents": 77400.0,
-   "score": 4.7,
+   "score": 5.5,
    "streets": {
     "Canary Wharf": 34.0,
     "Further/higher Educational Building": 17.3,
@@ -3704,7 +5474,7 @@
    },
    "rate": 4.42,
    "residents": 129300.0,
-   "score": 9.6,
+   "score": 9.7,
    "streets": {
     "Canary Wharf": 34.0,
     "Further/higher Educational Building": 14.7,
@@ -3835,7 +5605,7 @@
    },
    "rate": 5.49,
    "residents": 118900.0,
-   "score": 7.0,
+   "score": 7.8,
    "streets": {
     "Canary Wharf": 34.0,
     "Further/higher Educational Building": 19.7,
@@ -3974,7 +5744,7 @@
    },
    "rate": 4.96,
    "residents": 123900.0,
-   "score": 8.4,
+   "score": 8.8,
    "streets": {
     "Canary Wharf": 34.0,
     "North Colonnade": 16.0,
@@ -4110,7 +5880,7 @@
    },
    "rate": 5.39,
    "residents": 114000.0,
-   "score": 7.6,
+   "score": 8.2,
    "streets": {
     "Cope Street": 10.0,
     "Maritime Street": 11.3,
@@ -4118,6 +5888,671 @@
    },
    "v": 2,
    "weighted": 615
+  },
+  "51.50,-0.06": {
+   "_lsoas": [
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 010E",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Southwark 007E",
+     1
+    ],
+    [
+     "Southwark 004G",
+     1
+    ],
+    [
+     "Southwark 010A",
+     1
+    ],
+    [
+     "Southwark 011C",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 008D",
+     1
+    ],
+    [
+     "Southwark 036A",
+     1
+    ],
+    [
+     "Southwark 004E",
+     1
+    ],
+    [
+     "Southwark 007D",
+     1
+    ],
+    [
+     "Southwark 007A",
+     1
+    ],
+    [
+     "Southwark 001B",
+     1
+    ],
+    [
+     "Southwark 035B",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ],
+    [
+     "Tower Hamlets 027A",
+     1
+    ],
+    [
+     "Tower Hamlets 027C",
+     1
+    ],
+    [
+     "Southwark 001E",
+     1
+    ],
+    [
+     "City of London 001E",
+     1
+    ],
+    [
+     "Tower Hamlets 026E",
+     1
+    ],
+    [
+     "Tower Hamlets 025B",
+     1
+    ],
+    [
+     "Tower Hamlets 025D",
+     1
+    ],
+    [
+     "Tower Hamlets 025F",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 274.3,
+    "bicycle-theft": 37.0,
+    "burglary": 84.3,
+    "criminal-damage-arson": 4.3,
+    "drugs": 41.7,
+    "other-crime": 12.0,
+    "other-theft": 138.0,
+    "possession-of-weapons": 6.3,
+    "public-order": 51.3,
+    "robbery": 46.3,
+    "shoplifting": 77.3,
+    "theft-from-the-person": 161.3,
+    "vehicle-crime": 51.0,
+    "violent-crime": 260.3
+   },
+   "months_ok": 3,
+   "per_month": 1246,
+   "places": {
+    "aparcamiento": 34.0,
+    "comercio": 69.3,
+    "ocio nocturno": 1.7,
+    "ocio y cultura": 12.3,
+    "parque": 2.7,
+    "transporte": 15.7
+   },
+   "rate": 6.84,
+   "residents": 112100.0,
+   "score": 5.6,
+   "streets": {
+    "Bermondsey Square": 17.0,
+    "Boss Street": 16.7,
+    "Horselydown Lane": 26.3
+   },
+   "v": 2,
+   "weighted": 767
+  },
+  "51.50,-0.07": {
+   "_lsoas": [
+    [
+     "Southwark 006F",
+     2
+    ],
+    [
+     "City of London 001F",
+     2
+    ],
+    [
+     "Southwark 012B",
+     1
+    ],
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 010B",
+     1
+    ],
+    [
+     "Southwark 011A",
+     1
+    ],
+    [
+     "Southwark 006C",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 010A",
+     1
+    ],
+    [
+     "Southwark 011C",
+     1
+    ],
+    [
+     "Southwark 007B",
+     1
+    ],
+    [
+     "Southwark 036D",
+     1
+    ],
+    [
+     "Southwark 004E",
+     1
+    ],
+    [
+     "Southwark 004D",
+     1
+    ],
+    [
+     "Southwark 007C",
+     1
+    ],
+    [
+     "Southwark 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ],
+    [
+     "Tower Hamlets 026A",
+     1
+    ],
+    [
+     "Tower Hamlets 027C",
+     1
+    ],
+    [
+     "Tower Hamlets 026F",
+     1
+    ],
+    [
+     "Tower Hamlets 026C",
+     1
+    ],
+    [
+     "Tower Hamlets 025D",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 337.7,
+    "bicycle-theft": 50.7,
+    "burglary": 90.3,
+    "criminal-damage-arson": 5.7,
+    "drugs": 56.7,
+    "other-crime": 10.7,
+    "other-theft": 269.7,
+    "possession-of-weapons": 8.0,
+    "public-order": 69.0,
+    "robbery": 65.0,
+    "shoplifting": 107.3,
+    "theft-from-the-person": 290.3,
+    "vehicle-crime": 66.0,
+    "violent-crime": 309.0
+   },
+   "months_ok": 3,
+   "per_month": 1736,
+   "places": {
+    "aparcamiento": 44.7,
+    "comercio": 96.3,
+    "hospital": 28.3,
+    "ocio nocturno": 3.3,
+    "ocio y cultura": 12.3,
+    "parque": 2.3,
+    "transporte": 34.7
+   },
+   "rate": 9.95,
+   "residents": 103400.0,
+   "score": 2.5,
+   "streets": {
+    "Borough High Street": 74.0,
+    "Further/higher Educational Building": 33.3,
+    "Horselydown Lane": 26.3
+   },
+   "v": 2,
+   "weighted": 1029
+  },
+  "51.50,-0.08": {
+   "_lsoas": [
+    [
+     "City of London 001F",
+     3
+    ],
+    [
+     "Southwark 012H",
+     1
+    ],
+    [
+     "Southwark 012B",
+     1
+    ],
+    [
+     "Southwark 013A",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 010D",
+     1
+    ],
+    [
+     "Southwark 009C",
+     1
+    ],
+    [
+     "Southwark 006D",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 004I",
+     1
+    ],
+    [
+     "Southwark 004H",
+     1
+    ],
+    [
+     "Southwark 002F",
+     1
+    ],
+    [
+     "Southwark 006A",
+     1
+    ],
+    [
+     "Southwark 036B",
+     1
+    ],
+    [
+     "Southwark 035C",
+     1
+    ],
+    [
+     "Southwark 004D",
+     1
+    ],
+    [
+     "Southwark 002B",
+     1
+    ],
+    [
+     "Southwark 006F",
+     1
+    ],
+    [
+     "Southwark 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ],
+    [
+     "Tower Hamlets 026A",
+     1
+    ],
+    [
+     "Tower Hamlets 026F",
+     1
+    ],
+    [
+     "Tower Hamlets 026C",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 373.0,
+    "bicycle-theft": 58.7,
+    "burglary": 111.7,
+    "criminal-damage-arson": 11.0,
+    "drugs": 90.7,
+    "other-crime": 13.3,
+    "other-theft": 379.0,
+    "possession-of-weapons": 9.3,
+    "public-order": 82.7,
+    "robbery": 88.3,
+    "shoplifting": 138.0,
+    "theft-from-the-person": 400.7,
+    "vehicle-crime": 63.7,
+    "violent-crime": 377.7
+   },
+   "months_ok": 3,
+   "per_month": 2198,
+   "places": {
+    "aparcamiento": 39.3,
+    "comercio": 137.0,
+    "hospital": 28.3,
+    "ocio nocturno": 5.3,
+    "ocio y cultura": 34.0,
+    "transporte": 25.3
+   },
+   "rate": 12.17,
+   "residents": 107500.0,
+   "score": 1.6,
+   "streets": {
+    "Borough High Street": 74.0,
+    "Further/higher Educational Building": 53.7,
+    "Newington Causeway": 44.0
+   },
+   "v": 2,
+   "weighted": 1308
+  },
+  "51.50,-0.09": {
+   "_lsoas": [
+    [
+     "City of London 001F",
+     3
+    ],
+    [
+     "Southwark 002F",
+     2
+    ],
+    [
+     "Lambeth 002B",
+     1
+    ],
+    [
+     "Southwark 014F",
+     1
+    ],
+    [
+     "Southwark 016A",
+     1
+    ],
+    [
+     "Southwark 015B",
+     1
+    ],
+    [
+     "Southwark 013B",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Southwark 009G",
+     1
+    ],
+    [
+     "Southwark 006D",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Southwark 004G",
+     1
+    ],
+    [
+     "Southwark 034E",
+     1
+    ],
+    [
+     "Southwark 006A",
+     1
+    ],
+    [
+     "Southwark 036C",
+     1
+    ],
+    [
+     "Southwark 036A",
+     1
+    ],
+    [
+     "Southwark 002C",
+     1
+    ],
+    [
+     "Southwark 002B",
+     1
+    ],
+    [
+     "Southwark 035A",
+     1
+    ],
+    [
+     "Southwark 035B",
+     1
+    ],
+    [
+     "City of London 001G",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 395.0,
+    "bicycle-theft": 66.0,
+    "burglary": 120.0,
+    "criminal-damage-arson": 11.7,
+    "drugs": 95.0,
+    "other-crime": 17.7,
+    "other-theft": 444.0,
+    "possession-of-weapons": 15.7,
+    "public-order": 95.7,
+    "robbery": 104.0,
+    "shoplifting": 212.0,
+    "theft-from-the-person": 500.0,
+    "vehicle-crime": 53.7,
+    "violent-crime": 398.0
+   },
+   "months_ok": 3,
+   "per_month": 2528,
+   "places": {
+    "aparcamiento": 29.7,
+    "comercio": 212.7,
+    "hospital": 27.3,
+    "ocio nocturno": 4.0,
+    "ocio y cultura": 56.7,
+    "transporte": 49.3
+   },
+   "rate": 13.15,
+   "residents": 113000.0,
+   "score": 1.3,
+   "streets": {
+    "Borough High Street": 74.0,
+    "Further/higher Educational Building": 61.3,
+    "Newington Causeway": 44.0
+   },
+   "v": 2,
+   "weighted": 1486
+  },
+  "51.50,-0.10": {
+   "_lsoas": [
+    [
+     "City of London 001F",
+     3
+    ],
+    [
+     "Lambeth 003B",
+     1
+    ],
+    [
+     "Lambeth 003C",
+     1
+    ],
+    [
+     "Southwark 014B",
+     1
+    ],
+    [
+     "Southwark 016A",
+     1
+    ],
+    [
+     "Southwark 015B",
+     1
+    ],
+    [
+     "Lambeth 002A",
+     1
+    ],
+    [
+     "Southwark 034C",
+     1
+    ],
+    [
+     "Southwark 009H",
+     1
+    ],
+    [
+     "Southwark 006D",
+     1
+    ],
+    [
+     "Southwark 006E",
+     1
+    ],
+    [
+     "Lambeth 036A",
+     1
+    ],
+    [
+     "Southwark 034E",
+     1
+    ],
+    [
+     "Southwark 002G",
+     1
+    ],
+    [
+     "Southwark 002E",
+     1
+    ],
+    [
+     "Southwark 036C",
+     1
+    ],
+    [
+     "Lambeth 036E",
+     1
+    ],
+    [
+     "Lambeth 036D",
+     1
+    ],
+    [
+     "Southwark 002F",
+     1
+    ],
+    [
+     "Southwark 002B",
+     1
+    ],
+    [
+     "Southwark 035A",
+     1
+    ],
+    [
+     "Westminster 018B",
+     1
+    ],
+    [
+     "City of London 001G",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 387.7,
+    "bicycle-theft": 70.3,
+    "burglary": 106.3,
+    "criminal-damage-arson": 12.0,
+    "drugs": 86.3,
+    "other-crime": 19.3,
+    "other-theft": 469.3,
+    "possession-of-weapons": 18.7,
+    "public-order": 105.0,
+    "robbery": 111.0,
+    "shoplifting": 218.7,
+    "theft-from-the-person": 543.0,
+    "vehicle-crime": 43.7,
+    "violent-crime": 404.7
+   },
+   "months_ok": 3,
+   "per_month": 2596,
+   "places": {
+    "aparcamiento": 57.3,
+    "comercio": 197.3,
+    "hospital": 82.0,
+    "ocio nocturno": 4.0,
+    "ocio y cultura": 86.3,
+    "transporte": 49.3
+   },
+   "rate": 15.37,
+   "residents": 99700.0,
+   "score": 1.0,
+   "streets": {
+    "Borough High Street": 74.0,
+    "Further/higher Educational Building": 79.0,
+    "Newington Causeway": 44.0
+   },
+   "v": 2,
+   "weighted": 1532
   },
   "51.50,-0.22": {
    "_lsoas": [
@@ -4242,7 +6677,7 @@
    },
    "rate": 8.4,
    "residents": 94700.0,
-   "score": 2.5,
+   "score": 3.6,
    "streets": {
     "A402": 25.7,
     "Hammersmith Broadway": 31.3,
@@ -4378,7 +6813,7 @@
    },
    "rate": 7.2,
    "residents": 100600.0,
-   "score": 4.1,
+   "score": 5.0,
    "streets": {
     "Hammersmith Broadway": 31.3,
     "Richford Street": 24.3,
@@ -4510,7 +6945,7 @@
    },
    "rate": 7.12,
    "residents": 92900.0,
-   "score": 4.2,
+   "score": 5.2,
    "streets": {
     "A402": 24.0,
     "Hammersmith Broadway": 31.3,
@@ -4634,7 +7069,7 @@
    },
    "rate": 7.29,
    "residents": 82800.0,
-   "score": 3.8,
+   "score": 4.7,
    "streets": {
     "Canary Wharf": 34.0,
     "Leven Road": 28.0,
@@ -4757,7 +7192,7 @@
    },
    "rate": 5.99,
    "residents": 126100.0,
-   "score": 6.0,
+   "score": 7.0,
    "streets": {
     "Canary Wharf": 34.0,
     "Harston Walk": 40.7,
@@ -4891,7 +7326,7 @@
    },
    "rate": 6.2,
    "residents": 123800.0,
-   "score": 5.9,
+   "score": 6.8,
    "streets": {
     "Canary Wharf": 34.0,
     "Julia Scurr Street": 82.7,
@@ -5022,7 +7457,7 @@
    },
    "rate": 6.46,
    "residents": 119000.0,
-   "score": 5.1,
+   "score": 6.3,
    "streets": {
     "Canary Wharf": 34.0,
     "Julia Scurr Street": 82.7,
@@ -5162,7 +7597,7 @@
    },
    "rate": 5.89,
    "residents": 136700.0,
-   "score": 6.3,
+   "score": 7.2,
    "streets": {
     "Canary Wharf": 33.0,
     "Julia Scurr Street": 82.7,
@@ -5170,6 +7605,123 @@
    },
    "v": 2,
    "weighted": 805
+  },
+  "51.51,-0.08": {
+   "_lsoas": [
+    [
+     "City of London 001F",
+     7
+    ],
+    [
+     "Southwark 002F",
+     1
+    ],
+    [
+     "Southwark 006A",
+     1
+    ],
+    [
+     "Southwark 036B",
+     1
+    ],
+    [
+     "Southwark 035C",
+     1
+    ],
+    [
+     "Southwark 004D",
+     1
+    ],
+    [
+     "Southwark 002B",
+     1
+    ],
+    [
+     "Southwark 006F",
+     1
+    ],
+    [
+     "Southwark 035A",
+     1
+    ],
+    [
+     "Tower Hamlets 027B",
+     1
+    ],
+    [
+     "Tower Hamlets 026A",
+     1
+    ],
+    [
+     "Tower Hamlets 026F",
+     1
+    ],
+    [
+     "Tower Hamlets 026C",
+     1
+    ],
+    [
+     "Tower Hamlets 021F",
+     1
+    ],
+    [
+     "Tower Hamlets 021G",
+     1
+    ],
+    [
+     "City of London 001A",
+     1
+    ],
+    [
+     "Islington 023D",
+     1
+    ],
+    [
+     "Tower Hamlets 015A",
+     1
+    ],
+    [
+     "Tower Hamlets 015D",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 360.7,
+    "bicycle-theft": 77.0,
+    "burglary": 117.7,
+    "criminal-damage-arson": 17.7,
+    "drugs": 77.0,
+    "other-crime": 11.0,
+    "other-theft": 441.0,
+    "possession-of-weapons": 11.3,
+    "public-order": 111.0,
+    "robbery": 86.3,
+    "shoplifting": 247.3,
+    "theft-from-the-person": 361.3,
+    "vehicle-crime": 57.3,
+    "violent-crime": 366.0
+   },
+   "months_ok": 3,
+   "per_month": 2343,
+   "places": {
+    "aparcamiento": 64.7,
+    "comercio": 176.3,
+    "hospital": 28.3,
+    "ocio nocturno": 5.0,
+    "ocio y cultura": 34.3,
+    "parque": 1.0,
+    "transporte": 21.7
+   },
+   "rate": 14.73,
+   "residents": 85900.0,
+   "score": 1.1,
+   "streets": {
+    "Borough High Street": 74.0,
+    "Further/higher Educational Building": 52.0,
+    "Sclater Street": 37.0
+   },
+   "v": 2,
+   "weighted": 1265
   },
   "51.51,-0.17": {
    "_lsoas": [
@@ -5278,7 +7830,7 @@
    },
    "rate": 14.13,
    "residents": 72200.0,
-   "score": 1.0,
+   "score": 1.2,
    "streets": {
     "Lancelot Place": 54.3,
     "Marble Arch": 46.7,
@@ -5394,7 +7946,7 @@
    },
    "rate": 11.85,
    "residents": 77600.0,
-   "score": 1.3,
+   "score": 1.8,
    "streets": {
     "Brendon Street": 22.3,
     "Harrowby Street": 34.3,
@@ -5522,7 +8074,7 @@
    },
    "rate": 9.55,
    "residents": 95000.0,
-   "score": 1.7,
+   "score": 2.7,
    "streets": {
     "Lancaster Road": 23.7,
     "Tavistock Road": 23.3,
@@ -5657,7 +8209,7 @@
    },
    "rate": 8.97,
    "residents": 113500.0,
-   "score": 1.9,
+   "score": 2.8,
    "streets": {
     "A402": 25.7,
     "Ladbroke Grove": 39.3,
@@ -5786,7 +8338,7 @@
    },
    "rate": 12.73,
    "residents": 96200.0,
-   "score": 1.1,
+   "score": 1.5,
    "streets": {
     "Dering Street": 68.7,
     "Hills Place": 74.3,
@@ -5915,7 +8467,7 @@
    },
    "rate": 10.62,
    "residents": 99400.0,
-   "score": 1.4,
+   "score": 2.2,
    "streets": {
     "Harrowby Street": 34.3,
     "Marble Arch": 46.7,
@@ -6047,7 +8599,7 @@
    },
    "rate": 9.75,
    "residents": 107600.0,
-   "score": 1.6,
+   "score": 2.6,
    "streets": {
     "Brendon Street": 22.3,
     "Harrowby Street": 34.3,
@@ -6183,7 +8735,7 @@
    },
    "rate": 8.87,
    "residents": 139400.0,
-   "score": 2.0,
+   "score": 2.9,
    "streets": {
     "Ladbroke Grove": 39.3,
     "Lancaster Road": 23.7,
@@ -6323,7 +8875,7 @@
    },
    "rate": 8.46,
    "residents": 139000.0,
-   "score": 2.3,
+   "score": 3.5,
    "streets": {
     "B450": 24.7,
     "Ladbroke Grove": 64.0,
@@ -6452,7 +9004,7 @@
    },
    "rate": 8.72,
    "residents": 91400.0,
-   "score": 2.2,
+   "score": 3.2,
    "streets": {
     "Baker Street": 27.7,
     "Camden Town": 41.7,
@@ -6580,7 +9132,7 @@
    },
    "rate": 6.5,
    "residents": 97100.0,
-   "score": 4.8,
+   "score": 6.1,
    "streets": {
     "Baker Street": 27.7,
     "Brendon Street": 22.3,
@@ -6717,7 +9269,7 @@
    },
    "rate": 6.96,
    "residents": 111300.0,
-   "score": 4.4,
+   "score": 5.3,
    "streets": {
     "Bishop's Bridge Road": 17.7,
     "Chantry Close": 22.3,
@@ -6858,7 +9410,7 @@
    },
    "rate": 7.62,
    "residents": 136500.0,
-   "score": 3.4,
+   "score": 4.4,
    "streets": {
     "Gould Terrace": 48.3,
     "Mare Street": 68.0,
@@ -6998,7 +9550,7 @@
    },
    "rate": 8.27,
    "residents": 130500.0,
-   "score": 2.6,
+   "score": 3.7,
    "streets": {
     "Gould Terrace": 48.3,
     "Mare Street": 68.0,
@@ -7139,7 +9691,7 @@
    },
    "rate": 7.88,
    "residents": 134000.0,
-   "score": 3.1,
+   "score": 4.0,
    "streets": {
     "Collins Yard": 25.0,
     "Conference/exhibition Centre": 17.7,
@@ -7264,7 +9816,7 @@
    },
    "rate": 7.29,
    "residents": 95900.0,
-   "score": 3.7,
+   "score": 4.6,
    "streets": {
     "Belsize Park": 28.0,
     "Camden High Street": 27.7,
@@ -7396,7 +9948,7 @@
    },
    "rate": 7.76,
    "residents": 82000.0,
-   "score": 3.2,
+   "score": 4.3,
    "streets": {
     "Belsize Park": 29.3,
     "Camden High Street": 27.7,
@@ -7528,7 +10080,7 @@
    },
    "rate": 4.81,
    "residents": 94400.0,
-   "score": 9.0,
+   "score": 9.2,
    "streets": {
     "B507": 12.3,
     "Belsize Park": 29.3,
@@ -7663,7 +10215,7 @@
    },
    "rate": 5.11,
    "residents": 106100.0,
-   "score": 8.1,
+   "score": 8.5,
    "streets": {
     "B507": 12.3,
     "Belsize Park": 29.3,
@@ -7796,7 +10348,7 @@
    },
    "rate": 6.43,
    "residents": 114400.0,
-   "score": 5.4,
+   "score": 6.5,
    "streets": {
     "Clapton Square": 37.7,
     "Gould Terrace": 48.3,
@@ -7937,7 +10489,7 @@
    },
    "rate": 7.9,
    "residents": 122400.0,
-   "score": 2.9,
+   "score": 3.9,
    "streets": {
     "Clapton Square": 37.7,
     "Gould Terrace": 48.3,
@@ -8077,7 +10629,7 @@
    },
    "rate": 7.49,
    "residents": 122700.0,
-   "score": 3.5,
+   "score": 4.5,
    "streets": {
     "Clapton Square": 37.7,
     "Gould Terrace": 48.3,
@@ -8217,7 +10769,7 @@
    },
    "rate": 6.47,
    "residents": 121400.0,
-   "score": 5.0,
+   "score": 6.2,
    "streets": {
     "Colvestone Crescent": 14.3,
     "Glebe Road": 15.0,
@@ -8229,6 +10781,7 @@
  },
  "map": {
   "133086422": "51.51,-0.01",
+  "137110628": "51.49,-0.10",
   "144480446": "51.55,-0.05",
   "147747080": "51.50,-0.02",
   "150056147": "51.47,-0.18",
@@ -8246,11 +10799,16 @@
   "166952618": "51.50,-0.03",
   "167270549": "51.50,-0.01",
   "167560916": "51.55,-0.06",
+  "171465890": "51.49,-0.07",
+  "172332620": "51.49,-0.11",
+  "173486456": "51.49,-0.06",
   "174752021": "51.47,-0.16",
   "175047080": "51.49,-0.22",
+  "52673903": "51.47,-0.13",
   "61420695": "51.50,-0.02",
   "87110634": "51.51,-0.01",
   "87805383": "51.50,-0.01",
+  "87967863": "51.49,-0.07",
   "89073552": "51.46,-0.18",
   "89262417": "51.51,-0.18",
   "89696343": "51.49,-0.22",
@@ -8271,9 +10829,12 @@
   "92098413": "51.51,-0.19",
   "92124033": "51.51,-0.00",
   "92132175": "51.53,-0.17",
+  "92239716": "51.49,-0.07",
   "92320737": "51.54,-0.06",
   "92340321": "51.55,-0.06",
   "92453751": "51.50,-0.02",
+  "92483670": "51.50,-0.08",
+  "92532807": "51.50,-0.08",
   "92579367": "51.52,-0.19",
   "92579370": "51.52,-0.19",
   "92585202": "51.49,-0.01",
@@ -8285,7 +10846,9 @@
   "92956752": "51.49,-0.02",
   "92982186": "51.54,-0.08",
   "93234690": "51.49,-0.22",
+  "93249444": "51.50,-0.09",
   "93266697": "51.46,-0.17",
+  "93559920": "51.50,-0.08",
   "93563217": "51.48,-0.15",
   "93586641": "51.46,-0.17",
   "93600234": "51.49,-0.03",
@@ -8293,6 +10856,7 @@
   "93657720": "51.51,-0.01",
   "93681033": "51.47,-0.17",
   "93750423": "51.49,-0.24",
+  "93759966": "51.50,-0.10",
   "93886974": "51.48,-0.21",
   "93910194": "51.51,-0.18",
   "93912078": "51.50,-0.04",
@@ -8300,12 +10864,17 @@
   "93935043": "51.52,-0.17",
   "94025895": "51.51,-0.18",
   "94033689": "51.50,-0.24",
+  "94034376": "51.49,-0.10",
+  "94071324": "51.49,-0.07",
   "94104243": "51.47,-0.14",
   "94124505": "51.54,-0.18",
   "94143000": "51.50,-0.02",
+  "94199508": "51.50,-0.07",
   "94203834": "51.55,-0.07",
   "94208148": "51.55,-0.08",
   "94214400": "51.47,-0.14",
+  "94217001": "51.50,-0.07",
+  "94218801": "51.49,-0.10",
   "94230105": "51.55,-0.08",
   "94239582": "51.47,-0.18",
   "94245618": "51.53,-0.18",
@@ -8315,6 +10884,7 @@
   "94295292": "51.50,-0.23",
   "94298103": "51.51,-0.01",
   "94314786": "51.46,-0.18",
+  "94318602": "51.50,-0.09",
   "94319028": "51.50,-0.23",
   "94349214": "51.47,-0.18",
   "94366401": "51.51,-0.00",
@@ -8330,6 +10900,7 @@
   "94453284": "51.51,-0.00",
   "94490190": "51.54,-0.18",
   "94495572": "51.51,-0.18",
+  "94503603": "51.49,-0.07",
   "94505928": "51.52,-0.17",
   "94507626": "51.54,-0.17",
   "94516395": "51.51,-0.19",
@@ -8338,13 +10909,27 @@
   "94558167": "51.51,-0.17",
   "94558170": "51.51,-0.17",
   "94564755": "51.48,-0.17",
+  "94566228": "51.48,-0.12",
+  "94567746": "51.49,-0.07",
+  "94568967": "51.48,-0.12",
   "94577145": "51.50,-0.02",
   "94601625": "51.48,-0.16",
+  "94608354": "51.49,-0.07",
+  "94641201": "51.48,-0.12",
   "94656456": "51.51,-0.18",
   "94669293": "51.51,-0.00",
+  "94671582": "51.49,-0.05",
+  "94672236": "51.49,-0.07",
+  "94674879": "51.50,-0.08",
+  "94675098": "51.50,-0.08",
+  "94718442": "51.50,-0.08",
+  "94718472": "51.50,-0.07",
+  "94718550": "51.50,-0.07",
   "94732518": "51.49,-0.21",
+  "94732572": "51.49,-0.11",
   "94758708": "51.51,-0.01",
   "94767048": "51.48,-0.15",
+  "94768443": "51.50,-0.08",
   "94770507": "51.47,-0.18",
   "94771437": "51.51,-0.00",
   "94829265": "51.50,-0.02",
@@ -8359,11 +10944,16 @@
   "94891209": "51.55,-0.07",
   "94903527": "51.50,-0.02",
   "94905003": "51.46,-0.18",
+  "94936563": "51.50,-0.09",
   "94940481": "51.55,-0.06",
   "94952679": "51.49,-0.22",
   "94956591": "51.46,-0.17",
+  "94958391": "51.50,-0.07",
   "94969224": "51.50,-0.02",
+  "94979421": "51.49,-0.10",
   "94986081": "51.49,-0.24",
+  "94996587": "51.49,-0.12",
+  "94998912": "51.49,-0.12",
   "95004069": "51.51,-0.19",
   "95014842": "51.50,-0.02",
   "95032626": "51.49,-0.01",
@@ -8382,6 +10972,7 @@
   "95106897": "51.51,-0.17",
   "95121702": "51.55,-0.07",
   "95121732": "51.49,-0.24",
+  "95122797": "51.49,-0.12",
   "95143668": "51.50,-0.02",
   "95144103": "51.49,-0.22",
   "95144388": "51.49,-0.22",
@@ -8392,15 +10983,20 @@
   "95157390": "51.50,-0.02",
   "95160477": "51.49,-0.24",
   "95167068": "51.48,-0.15",
+  "95167539": "51.49,-0.10",
   "95171616": "51.51,-0.01",
   "95171862": "51.47,-0.17",
   "95172531": "51.47,-0.18",
+  "95173065": "51.49,-0.13",
+  "95179464": "51.49,-0.12",
   "95182578": "51.48,-0.15",
   "95188002": "51.50,-0.02",
   "95190537": "51.50,-0.02",
   "95195634": "51.50,-0.23",
   "95196528": "51.51,-0.01",
+  "95202087": "51.50,-0.06",
   "95205024": "51.50,-0.02",
+  "95243613": "51.50,-0.09",
   "95244222": "51.50,-0.02",
   "95247906": "51.46,-0.18",
   "95255931": "51.50,-0.02",
@@ -8409,18 +11005,22 @@
   "95289087": "51.50,-0.01",
   "95290716": "51.52,-0.18",
   "95292786": "51.50,-0.01",
+  "95300118": "51.50,-0.08",
   "95311992": "51.51,-0.17",
   "95324589": "51.51,-0.19",
   "95338056": "51.50,-0.02",
+  "95338776": "51.48,-0.12",
   "95340876": "51.47,-0.14",
   "95343735": "51.50,-0.02",
   "95348838": "51.46,-0.17",
   "95358696": "51.50,-0.02",
+  "95359278": "51.49,-0.13",
   "95359542": "51.47,-0.15",
   "95360703": "51.50,-0.03",
   "95368395": "51.51,-0.19",
   "95368590": "51.53,-0.18",
   "95377128": "51.50,-0.02",
+  "95377581": "51.50,-0.07",
   "95378286": "51.53,-0.17",
   "95381169": "51.50,-0.05",
   "95385786": "51.54,-0.08",
@@ -8435,13 +11035,17 @@
   "95404092": "51.51,-0.18",
   "95411058": "51.48,-0.15",
   "95412405": "51.45,-0.16",
+  "95413704": "51.50,-0.10",
   "95419608": "51.50,-0.02",
   "95420313": "51.51,-0.19",
+  "95420382": "51.49,-0.10",
   "95421348": "51.50,-0.02",
   "95422182": "51.49,-0.01",
   "95425281": "51.50,-0.22",
   "95426883": "51.46,-0.16",
   "95442690": "51.49,-0.22",
+  "95448441": "51.50,-0.10",
+  "95452902": "51.49,-0.07",
   "95455686": "51.49,-0.03",
   "95468175": "51.49,-0.24",
   "95479614": "51.50,-0.22",
@@ -8452,13 +11056,20 @@
   "95508873": "51.50,-0.03",
   "95509557": "51.50,-0.02",
   "95510094": "51.50,-0.23",
+  "95513850": "51.49,-0.05",
+  "95516760": "51.48,-0.12",
   "95518707": "51.52,-0.19",
+  "95520180": "51.49,-0.06",
   "95522997": "51.49,-0.23",
   "95524446": "51.51,-0.19",
   "95534424": "51.52,-0.19",
   "95536269": "51.50,-0.23",
+  "95537337": "51.49,-0.10",
   "95538591": "51.47,-0.13",
+  "95543349": "51.49,-0.13",
   "95544813": "51.50,-0.02",
+  "95549346": "51.49,-0.06",
+  "95550882": "51.50,-0.07",
   "95551785": "51.51,-0.01",
   "95552076": "51.51,-0.18",
   "95555028": "51.50,-0.02",
@@ -8467,12 +11078,17 @@
   "95558745": "51.51,-0.01",
   "95560275": "51.46,-0.18",
   "95563389": "51.47,-0.16",
+  "95566950": "51.48,-0.12",
   "95569983": "51.51,-0.19",
   "95570226": "51.50,-0.22",
   "95571012": "51.51,-0.18",
   "95572179": "51.50,-0.01",
+  "95572815": "51.48,-0.11",
   "95584665": "51.50,-0.22",
   "95585373": "51.49,-0.02",
+  "95585481": "51.49,-0.07",
+  "95595864": "51.50,-0.10",
+  "95596776": "51.49,-0.07",
   "95608677": "51.50,-0.02",
   "95610534": "51.50,-0.01",
   "95614302": "51.50,-0.02",
@@ -8483,6 +11099,8 @@
   "95629746": "51.52,-0.17",
   "95629758": "51.46,-0.17",
   "95629800": "51.49,-0.01",
+  "95639424": "51.49,-0.07",
+  "95640213": "51.51,-0.08",
   "95645553": "51.50,-0.02",
   "95647920": "51.47,-0.17",
   "95649840": "51.51,-0.01",
@@ -8501,14 +11119,17 @@
   "95664333": "51.49,-0.01",
   "95667951": "51.47,-0.17",
   "95670135": "51.50,-0.02",
+  "95682096": "51.50,-0.07",
   "95690514": "51.47,-0.18",
   "95690523": "51.49,-0.01",
+  "95694684": "51.49,-0.12",
   "95695872": "51.51,-0.19",
   "95706003": "51.49,-0.01",
   "95706027": "51.49,-0.01",
   "95711346": "51.50,-0.02",
   "95727723": "51.49,-0.00",
   "95731914": "51.46,-0.18",
+  "95735112": "51.50,-0.09",
   "95737398": "51.49,-0.24",
   "95739849": "51.50,-0.04",
   "95740596": "51.50,-0.03",
@@ -8517,13 +11138,17 @@
   "95741643": "51.50,-0.02",
   "95744622": "51.46,-0.18",
   "95745642": "51.51,-0.00",
+  "95746530": "51.50,-0.08",
   "95749908": "51.47,-0.15",
   "95750151": "51.47,-0.15",
   "95757336": "51.55,-0.06",
   "95758671": "51.50,-0.01",
+  "95762097": "51.50,-0.09",
   "95767434": "51.48,-0.15",
   "95768661": "51.50,-0.02",
+  "95769957": "51.50,-0.07",
   "95788707": "51.54,-0.16",
+  "95793804": "51.50,-0.08",
   "95794323": "51.49,-0.24",
   "95801985": "51.51,-0.03",
   "95805975": "51.50,-0.03",
@@ -8536,17 +11161,20 @@
   "95811852": "51.50,-0.24",
   "95811864": "51.50,-0.01",
   "95812755": "51.49,-0.22",
+  "95813127": "51.49,-0.07",
   "95815020": "51.47,-0.17",
   "95815779": "51.50,-0.22",
   "95817303": "51.51,-0.03",
   "95817777": "51.46,-0.17",
   "95817996": "51.51,-0.03",
+  "95819394": "51.49,-0.12",
   "95819616": "51.52,-0.17",
   "95820705": "51.51,-0.18",
   "95827203": "51.50,-0.02",
   "95837358": "51.51,-0.18",
   "95837559": "51.54,-0.15",
   "95838651": "51.54,-0.17",
+  "95838669": "51.48,-0.13",
   "95840406": "51.49,-0.22",
   "95843355": "51.50,-0.23",
   "95844393": "51.48,-0.21",
@@ -8558,7 +11186,11 @@
   "95856993": "51.51,-0.01",
   "95857677": "51.51,-0.01",
   "95865969": "51.50,-0.05",
+  "95867544": "51.48,-0.11",
+  "95874312": "51.49,-0.08",
+  "95875602": "51.50,-0.09",
   "95878458": "51.49,-0.01",
+  "95880720": "51.49,-0.07",
   "95884209": "51.50,-0.03",
   "95884473": "51.49,-0.01",
   "95884809": "51.49,-0.01",
@@ -8568,42 +11200,61 @@
   "95886837": "51.50,-0.23",
   "95888538": "51.52,-0.19",
   "95888748": "51.51,-0.19",
+  "95899251": "51.50,-0.09",
+  "95906862": "51.50,-0.09",
   "95911437": "51.52,-0.16",
   "95920377": "51.53,-0.18",
   "95920692": "51.50,-0.03",
   "95923485": "51.50,-0.02",
+  "95926938": "51.50,-0.10",
   "95929911": "51.54,-0.15",
+  "95930577": "51.49,-0.12",
+  "95931423": "51.50,-0.08",
   "95934060": "51.49,-0.02",
   "95936613": "51.49,-0.21",
+  "95947095": "51.49,-0.07",
+  "95947452": "51.50,-0.08",
   "95953245": "51.51,-0.03",
   "95953350": "51.55,-0.07",
   "95953809": "51.49,-0.02",
   "95953824": "51.49,-0.02",
   "95954379": "51.49,-0.02",
   "95957694": "51.49,-0.01",
+  "95960697": "51.49,-0.07",
   "95960928": "51.50,-0.02",
   "95963367": "51.50,-0.22",
+  "95964192": "51.49,-0.10",
   "95968425": "51.50,-0.22",
   "95968458": "51.46,-0.18",
   "95969547": "51.55,-0.08",
   "95970831": "51.50,-0.02",
   "95971065": "51.55,-0.06",
+  "95972322": "51.50,-0.09",
   "95974215": "51.54,-0.16",
   "95974998": "51.49,-0.03",
+  "95977647": "51.49,-0.06",
   "95985126": "51.45,-0.16",
   "95986914": "51.55,-0.07",
   "95988609": "51.52,-0.17",
+  "95988630": "51.50,-0.10",
+  "95988633": "51.48,-0.10",
+  "95988636": "51.48,-0.10",
   "95990103": "51.50,-0.02",
   "95990544": "51.49,-0.02",
+  "95991288": "51.49,-0.07",
   "95994432": "51.47,-0.18",
   "95994741": "51.50,-0.02",
+  "95996028": "51.48,-0.12",
   "95996232": "51.50,-0.02",
+  "95998134": "51.50,-0.08",
   "95999790": "51.50,-0.02",
   "96000108": "51.48,-0.22",
   "96000495": "51.51,-0.18",
   "96003783": "51.53,-0.17",
+  "96005388": "51.49,-0.07",
   "96005412": "51.49,-0.24",
   "96005562": "51.50,-0.02",
+  "96005976": "51.49,-0.11",
   "96008913": "51.50,-0.02",
   "96009348": "51.51,-0.18",
   "96012432": "51.49,-0.02",
@@ -8620,6 +11271,7 @@
   "96028920": "51.50,-0.02",
   "96028923": "51.50,-0.02",
   "96032757": "51.49,-0.23",
+  "96033219": "51.48,-0.13",
   "96036165": "51.49,-0.01",
   "96043257": "51.48,-0.15",
   "96053916": "51.50,-0.05",
@@ -8627,9 +11279,12 @@
   "96058887": "51.50,-0.02",
   "96059847": "51.49,-0.22",
   "96060315": "51.49,-0.22",
+  "96060321": "51.50,-0.07",
   "96061434": "51.49,-0.22",
   "96061695": "51.49,-0.22",
   "96061818": "51.49,-0.22",
+  "96074151": "51.49,-0.10",
+  "96078609": "51.49,-0.06",
   "96081888": "51.50,-0.23",
   "96082233": "51.50,-0.02",
   "96087804": "51.52,-0.16",
@@ -8637,9 +11292,13 @@
   "96088956": "51.55,-0.07",
   "96089361": "51.51,-0.01",
   "96090204": "51.47,-0.17",
+  "96091938": "51.48,-0.11",
+  "96092007": "51.50,-0.08",
   "96092541": "51.54,-0.17",
+  "96093648": "51.50,-0.09",
   "96093813": "51.47,-0.18",
   "96094935": "51.48,-0.21",
+  "96094983": "51.50,-0.08",
   "96095589": "51.50,-0.23",
   "96095727": "51.55,-0.07",
   "96095787": "51.49,-0.01",
@@ -8649,37 +11308,50 @@
   "96097158": "51.53,-0.18",
   "96098286": "51.50,-0.02",
   "96102360": "51.50,-0.02",
+  "96104772": "51.48,-0.11",
+  "96106083": "51.49,-0.10",
   "96107415": "51.51,-0.17",
+  "96110052": "51.47,-0.12",
   "96111471": "51.51,-0.19",
   "96112680": "51.51,-0.18",
   "96114546": "51.48,-0.13",
   "96115311": "51.52,-0.19",
+  "96115686": "51.49,-0.08",
   "96117540": "51.55,-0.08",
   "96123333": "51.54,-0.15",
   "96127191": "51.55,-0.07",
   "96127809": "51.51,-0.18",
+  "96129540": "51.49,-0.12",
   "96130779": "51.54,-0.06",
   "96132600": "51.51,-0.19",
   "96132891": "51.52,-0.19",
+  "96138510": "51.49,-0.10",
+  "96138696": "51.50,-0.08",
   "96139323": "51.55,-0.07",
   "96142092": "51.49,-0.21",
   "96143517": "51.47,-0.17",
+  "96145785": "51.49,-0.08",
   "96147303": "51.47,-0.17",
   "96149136": "51.53,-0.17",
+  "96152805": "51.48,-0.10",
   "96155709": "51.51,-0.02",
   "96156522": "51.53,-0.17",
   "96157260": "51.53,-0.18",
+  "96159834": "51.50,-0.07",
   "96161025": "51.52,-0.18",
+  "96165360": "51.49,-0.07",
   "96169179": "51.52,-0.18",
   "96171408": "51.49,-0.22",
   "96171411": "51.49,-0.22",
   "96171750": "51.50,-0.02",
+  "96172077": "51.49,-0.09",
   "96177675": "51.49,-0.03",
   "96177831": "51.50,-0.01",
   "96178611": "51.50,-0.02",
   "96179571": "51.52,-0.17",
   "96180282": "51.52,-0.18",
   "96184416": "51.55,-0.07",
+  "96187002": "51.49,-0.05",
   "96187191": "51.47,-0.18",
   "96189813": "51.54,-0.06",
   "96191178": "51.48,-0.22",
@@ -8690,14 +11362,19 @@
   "96193350": "51.49,-0.24",
   "96193479": "51.49,-0.02",
   "96195018": "51.47,-0.15",
+  "96195234": "51.49,-0.11",
   "96195939": "51.55,-0.07",
   "96196299": "51.55,-0.07",
+  "96196380": "51.50,-0.08",
   "96196578": "51.51,-0.01",
   "96200196": "51.49,-0.24",
   "96201024": "51.54,-0.07",
+  "96201786": "51.50,-0.09",
+  "96202230": "51.49,-0.07",
   "96203004": "51.50,-0.04",
   "96203034": "51.50,-0.04",
   "96203103": "51.50,-0.04",
+  "96203139": "51.50,-0.10",
   "96203286": "51.50,-0.04",
   "96203316": "51.50,-0.04",
   "96203355": "51.48,-0.14",
@@ -8708,6 +11385,7 @@
   "96209016": "51.47,-0.17",
   "96213603": "51.50,-0.02",
   "96215769": "51.50,-0.02",
+  "96216543": "51.49,-0.10",
   "96220074": "51.51,-0.00",
   "96221619": "51.52,-0.16",
   "96223743": "51.49,-0.01",
@@ -8717,23 +11395,32 @@
   "96224229": "51.46,-0.18",
   "96225153": "51.52,-0.20",
   "96226671": "51.50,-0.02",
+  "96227535": "51.50,-0.10",
   "96228291": "51.52,-0.19",
   "96228564": "51.52,-0.17",
+  "96231717": "51.49,-0.08",
   "96234129": "51.50,-0.03",
   "96234528": "51.47,-0.18",
+  "96239184": "51.49,-0.07",
+  "96239565": "51.50,-0.08",
   "96240378": "51.55,-0.07",
   "96240822": "51.55,-0.08",
   "96240828": "51.52,-0.19",
   "96241353": "51.50,-0.04",
   "96241548": "51.49,-0.02",
   "96242970": "51.50,-0.02",
+  "96244626": "51.49,-0.11",
+  "96244818": "51.48,-0.12",
   "96245310": "51.49,-0.03",
   "96245316": "51.50,-0.23",
   "96251187": "51.50,-0.02",
   "96252633": "51.50,-0.02",
+  "96252786": "51.50,-0.09",
+  "96254568": "51.50,-0.08",
   "96257016": "51.55,-0.06",
   "96257532": "51.50,-0.02",
   "96257937": "51.51,-0.19",
+  "96259494": "51.49,-0.09",
   "96259725": "51.47,-0.15",
   "96260028": "51.47,-0.17",
   "96260988": "51.50,-0.01",
@@ -8744,6 +11431,7 @@
   "96267384": "51.50,-0.02",
   "96268272": "51.51,-0.19",
   "96269232": "51.49,-0.02",
+  "96269484": "51.48,-0.12",
   "96272946": "51.49,-0.02",
   "96273870": "51.55,-0.06",
   "96274914": "51.46,-0.16",
@@ -8757,19 +11445,25 @@
   "96288684": "51.46,-0.18",
   "96289623": "51.51,-0.03",
   "96290469": "51.49,-0.00",
+  "96294240": "51.49,-0.12",
   "96295530": "51.47,-0.18",
   "96296094": "51.46,-0.18",
+  "96297315": "51.48,-0.11",
   "96298305": "51.47,-0.15",
+  "96298551": "51.48,-0.11",
   "96298836": "51.51,-0.18",
   "96299028": "51.49,-0.23",
   "96303093": "51.49,-0.23",
   "96306333": "51.50,-0.02",
   "96309219": "51.49,-0.24",
   "96310962": "51.52,-0.19",
+  "96311589": "51.50,-0.09",
+  "96312567": "51.50,-0.07",
   "96312717": "51.50,-0.23",
   "96313899": "51.49,-0.22",
   "96314193": "51.52,-0.19",
   "96314280": "51.52,-0.19",
+  "96317352": "51.49,-0.11",
   "96317949": "51.50,-0.02",
   "96318033": "51.49,-0.02",
   "96318789": "51.50,-0.01",
@@ -8779,7 +11473,9 @@
   "96323559": "51.55,-0.07",
   "96323778": "51.50,-0.02",
   "96325224": "51.49,-0.01",
+  "96326628": "51.49,-0.10",
   "96327522": "51.50,-0.22",
+  "96327852": "51.48,-0.11",
   "96328503": "51.46,-0.16",
   "96328551": "51.51,-0.01",
   "96330750": "51.52,-0.17",
@@ -8790,6 +11486,7 @@
   "96335037": "51.50,-0.02",
   "96335343": "51.49,-0.03",
   "96336117": "51.51,-0.03",
+  "96337503": "51.49,-0.11",
   "96337737": "51.46,-0.18",
   "96337941": "51.50,-0.01",
   "96339870": "51.49,-0.24",
@@ -8812,6 +11509,7 @@
   "96354126": "51.47,-0.18",
   "96354210": "51.55,-0.07",
   "96354225": "51.55,-0.07",
+  "96356469": "51.49,-0.10",
   "96356796": "51.50,-0.02",
   "96358083": "51.50,-0.02",
   "96358104": "51.50,-0.02",
@@ -8823,6 +11521,7 @@
   "96362328": "51.50,-0.04",
   "96362394": "51.50,-0.04",
   "96364251": "51.49,-0.22",
+  "96364362": "51.49,-0.13",
   "96364371": "51.49,-0.22",
   "96364689": "51.49,-0.22",
   "96364986": "51.52,-0.17",
@@ -8832,6 +11531,7 @@
   "96368127": "51.49,-0.02",
   "96372027": "51.49,-0.02",
   "96373077": "51.51,-0.01",
+  "96373083": "51.49,-0.10",
   "96376269": "51.49,-0.21",
   "96381852": "51.50,-0.02",
   "96382020": "51.50,-0.02",
@@ -8845,13 +11545,17 @@
   "96399582": "51.47,-0.16",
   "96408303": "51.49,-0.02",
   "96409482": "51.52,-0.16",
+  "96411186": "51.49,-0.10",
   "96414147": "51.49,-0.01",
   "96414468": "51.49,-0.24",
   "96414924": "51.51,-0.18",
   "96416286": "51.50,-0.01",
+  "96416880": "51.49,-0.11",
   "96417786": "51.50,-0.02",
   "96418128": "51.49,-0.23",
-  "96423696": "51.49,-0.22"
+  "96423549": "51.49,-0.10",
+  "96423696": "51.49,-0.22",
+  "96425727": "51.49,-0.10"
  },
  "months": [
   "2026-10",
@@ -8861,11 +11565,15 @@
  "notes": {
   "battersea": "Battersea Power Station (centro comercial y ocio), Clapham Junction y Battersea Park concentran robos y antisocial; el entorno residencial es más tranquilo.",
   "bayswater": "Queensway, Paddington (estación y hospital St Mary's) y mucho turista: hurtos a personas y delitos en tiendas; el interior residencial es bastante más tranquilo.",
+  "bermondsey": "Bermondsey Street y la Beer Mile tienen ambiente de fin de semana; más al este es muy residencial. London Bridge, a 1 milla, aporta mucha gente de paso.",
+  "borough": "Borough Market, bares, el Shard y London Bridge (estación enorme): turismo y ocio nocturno, con hurtos de móviles y carteras que inflan las cifras.",
   "canada-water": "Centro comercial Canada Water, cine y ocio: los delitos de tiendas y de gente de paso inflan las cifras; Rotherhithe residencial es más tranquilo.",
   "canary-wharf": "Distrito de oficinas con muchísima población trabajadora de día y pocos residentes: la tasa por habitante sale peor de lo que se vive en la calle (la zona es muy vigilada).",
   "dalston-hackney": "Dalston tiene mucha vida nocturna (bares y clubes) y estaciones: más robos a personas, antisocial y drogas, sobre todo de noche y fines de semana.",
   "hammersmith": "Centro comercial King's Mall, estación y teatros (Apollo): muchos hurtos en tiendas y gente de paso; varias zonas de pubs.",
-  "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras."
+  "kennington": "Zona residencial tranquila, con Oval y el estadio de cricket cerca; Elephant & Castle y Vauxhall, a 1 milla, aportan centro comercial, tráfico y ocio.",
+  "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras.",
+  "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos."
  },
  "updated": "2026-12-14",
  "zones": {
@@ -8888,7 +11596,7 @@
    },
    "n": 109,
    "per_month": 1005,
-   "score": 7.5
+   "score": 8.0
   },
   "bayswater": {
    "cats": {
@@ -8909,7 +11617,28 @@
    },
    "n": 94,
    "per_month": 2005,
-   "score": 1.5
+   "score": 2.3
+  },
+  "bermondsey": {
+   "cats": {
+    "anti-social-behaviour": 358.5,
+    "bicycle-theft": 50.2,
+    "burglary": 98.6,
+    "criminal-damage-arson": 7.9,
+    "drugs": 76.3,
+    "other-crime": 14.1,
+    "other-theft": 282.2,
+    "possession-of-weapons": 11.4,
+    "public-order": 76.1,
+    "robbery": 76.6,
+    "shoplifting": 128.4,
+    "theft-from-the-person": 325.9,
+    "vehicle-crime": 63.9,
+    "violent-crime": 351.5
+   },
+   "n": 94,
+   "per_month": 1922,
+   "score": 2.7
   },
   "canada-water": {
    "cats": {
@@ -8930,7 +11659,7 @@
    },
    "n": 18,
    "per_month": 991,
-   "score": 8.2
+   "score": 8.7
   },
   "canary-wharf": {
    "cats": {
@@ -8951,7 +11680,7 @@
    },
    "n": 240,
    "per_month": 1026,
-   "score": 7.8
+   "score": 8.2
   },
   "dalston-hackney": {
    "cats": {
@@ -8972,7 +11701,7 @@
    },
    "n": 49,
    "per_month": 1616,
-   "score": 3.5
+   "score": 4.6
   },
   "hammersmith": {
    "cats": {
@@ -8993,7 +11722,28 @@
    },
    "n": 84,
    "per_month": 1241,
-   "score": 5.7
+   "score": 6.6
+  },
+  "kennington": {
+   "cats": {
+    "anti-social-behaviour": 412.4,
+    "bicycle-theft": 41.1,
+    "burglary": 84.8,
+    "criminal-damage-arson": 4.1,
+    "drugs": 87.3,
+    "other-crime": 19.8,
+    "other-theft": 226.2,
+    "possession-of-weapons": 16.7,
+    "public-order": 89.5,
+    "robbery": 87.4,
+    "shoplifting": 162.6,
+    "theft-from-the-person": 340.5,
+    "vehicle-crime": 59.1,
+    "violent-crime": 403.6
+   },
+   "n": 29,
+   "per_month": 2035,
+   "score": 2.5
   },
   "primrose-hill": {
    "cats": {
@@ -9014,7 +11764,28 @@
    },
    "n": 30,
    "per_month": 1191,
-   "score": 5.3
+   "score": 6.2
+  },
+  "vauxhall": {
+   "cats": {
+    "anti-social-behaviour": 357.0,
+    "bicycle-theft": 35.2,
+    "burglary": 69.8,
+    "criminal-damage-arson": 4.9,
+    "drugs": 60.2,
+    "other-crime": 16.3,
+    "other-theft": 205.4,
+    "possession-of-weapons": 12.5,
+    "public-order": 87.9,
+    "robbery": 68.3,
+    "shoplifting": 138.3,
+    "theft-from-the-person": 279.2,
+    "vehicle-crime": 48.2,
+    "violent-crime": 356.5
+   },
+   "n": 29,
+   "per_month": 1739,
+   "score": 3.6
   }
  }
 }
