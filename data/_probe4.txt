@@ -1,1 +1,12 @@
-LSOA (2011) to Electoral Ward (2021) to LAD (2021) Best Fit Lookup in EW (V2) | Microsoft Excel | None
+NM_57_1 | jobs density
+NM_143_1 | QS102EW - Population density
+NM_144_1 | KS101EW - Usual resident population
+NM_150_1 | ST102EWla - Population density
+NM_151_1 | WD102EW - Population density
+NM_155_1 | WP102EW - Population density (Workplace population)
+NM_157_1 | OT102EW - Population density (Out of term-time population)
+NM_158_1 | KS101UK - Usual resident population
+NM_160_1 | QS102UK - Population density
+NM_1240_1 | SH11 - Densities - persons per room [1961 census]
+NM_1697_1 | UV002 - Population density
+NM_2026_1 | TS006 - Population density
