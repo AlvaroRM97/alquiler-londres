@@ -202,7 +202,7 @@ textarea{resize:vertical;min-height:64px}
   function crInfo(d){if(!cr||!cr.map||!cr.cells)return null;var k=cr.map[d.id],c=k&&cr.cells[k];if(!c)return null;
     if(!cr._q){var v=Object.keys(cr.cells).map(function(x){return cr.cells[x].per_month;}).sort(function(a,b){return a-b;});cr._q=[.2,.4,.6,.8].map(function(p){return v[Math.floor(p*(v.length-1))];});}
     var lv=1+cr._q.filter(function(q){return c.per_month>q;}).length;return {c:c,lv:lv};}
-  function topCats(c,n){var t=0,k;for(k in c.cats)t+=c.cats[k];return Object.keys(c.cats).slice(0,n).map(function(x){return (CATS[x]||x)+" "+Math.round(c.cats[x]/t*100)+"%";}).join(", ");}
+  function topCats(c,n){var t=0,k;for(k in c.cats)t+=c.cats[k];return Object.keys(c.cats).sort(function(a,b){return c.cats[b]-c.cats[a];}).slice(0,n).map(function(x){return (CATS[x]||x)+" "+Math.round(c.cats[x]/t*100)+"%";}).join(", ");}
   function crimeLine(d){var i=crInfo(d);if(!i)return null;
     return h("p",{class:"meta crime"},h("span",null,"🛡 Delitos en 1 milla: ~"+i.c.per_month.toLocaleString("es-ES")+"/mes · nivel "+LV[i.lv]+" · sobre todo "+topCats(i.c,3)));}
   function tm(d){var c=com[d.id];return c&&c.transit?c.transit.min:1e9;}
