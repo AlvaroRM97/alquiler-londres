@@ -1,6 +1,10 @@
-import json, urllib.request
-body = json.dumps({"geolocations": [{"longitude": -0.19, "latitude": 51.51, "limit": 1, "radius": 400}, {"longitude": -0.0235, "latitude": 51.5054, "limit": 1, "radius": 400}]}).encode()
-req = urllib.request.Request("https://api.postcodes.io/postcodes", data=body, headers={"Content-Type": "application/json", "User-Agent": "alquiler-londres/1.0"})
-r = json.loads(urllib.request.urlopen(req, timeout=60).read().decode())
-out = [json.dumps(r["result"][0]["result"][0], ensure_ascii=False)[:1500]]
-open("data/_probe4.txt", "w").write("\n".join(out) + "\n"); print(out[0])
+import json, urllib.request, urllib.parse
+UA={"User-Agent":"alquiler-londres/1.0"}
+out=[]
+def get(u): return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read().decode("utf-8","replace")
+try:
+    q=urllib.parse.quote('LSOA 2021 population weighted centroids owner:ONSGeography_data')
+    j=json.loads(get("https://www.arcgis.com/sharing/rest/search?q=%s&f=json&num=15"%q))
+    for r in j.get("results",[]): out.append("%s | %s | %s"%(r["title"],r["type"],r.get("url")))
+except Exception as e: out.append("search ERR %s"%e)
+open("data/_probe4.txt","w").write("\n".join(out)+"\n"); print("\n".join(out))
