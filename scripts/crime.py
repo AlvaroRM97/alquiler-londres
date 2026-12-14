@@ -62,6 +62,10 @@ ZONE_NOTES = {
  "hammersmith": "Centro comercial King's Mall, estación y teatros (Apollo): muchos hurtos en tiendas y gente de paso; varias zonas de pubs.",
  "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras.",
  "dalston-hackney": "Dalston tiene mucha vida nocturna (bares y clubes) y estaciones: más robos a personas, antisocial y drogas, sobre todo de noche y fines de semana.",
+ "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos.",
+ "kennington": "Zona residencial tranquila, con Oval y el estadio de cricket cerca; Elephant & Castle y Vauxhall, a 1 milla, aportan centro comercial, tráfico y ocio.",
+ "bermondsey": "Bermondsey Street y la Beer Mile tienen ambiente de fin de semana; más al este es muy residencial. London Bridge, a 1 milla, aporta mucha gente de paso.",
+ "borough": "Borough Market, bares, el Shard y London Bridge (estación enorme): turismo y ocio nocturno, con hurtos de móviles y carteras que inflan las cifras.",
  "bayswater": "Queensway, Paddington (estación y hospital St Mary's) y mucho turista: hurtos a personas y delitos en tiendas; el interior residencial es bastante más tranquilo.",
 }
 AREA_KM2 = math.pi * 1.609 ** 2
