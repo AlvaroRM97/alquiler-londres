@@ -586,6 +586,22 @@
    "walk": 16
   }
  },
+ "88519350": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 24
+  }
+ },
  "89073552": {
   "at": "2026-12-02",
   "bike": {
@@ -16945,6 +16961,569 @@
     "Southeastern"
    ],
    "min": 24,
+   "walk": 21
+  }
+ },
+ "96479781": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96479820": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96479862": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96479898": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96480147": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96480534": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 26
+  }
+ },
+ "96480792": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 36
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 38,
+   "walk": 21
+  }
+ },
+ "96484317": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 33,
+   "walk": 18
+  }
+ },
+ "96485223": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 43,
+   "walk": 22
+  }
+ },
+ "96485241": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Elizabeth line",
+    "Northern"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96485391": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 38,
+   "walk": 17
+  }
+ },
+ "96485967": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D3",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 46,
+   "walk": 17
+  }
+ },
+ "96486213": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 21
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 24
+  }
+ },
+ "96486927": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 45,
+   "walk": 24
+  }
+ },
+ "96486996": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D3",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 44,
+   "walk": 15
+  }
+ },
+ "96487176": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 18
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Northern"
+   ],
+   "min": 29,
+   "walk": 21
+  }
+ },
+ "96490113": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 45,
+   "walk": 24
+  }
+ },
+ "96490218": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 13",
+    "Jubilee",
+    "District"
+   ],
+   "min": 35,
+   "walk": 11
+  }
+ },
+ "96490866": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 254",
+    "District"
+   ],
+   "min": 45,
+   "walk": 16
+  }
+ },
+ "96491454": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 18
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 47",
+    "Southeastern"
+   ],
+   "min": 30,
+   "walk": 7
+  }
+ },
+ "96492675": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 46,
+   "walk": 13
+  }
+ },
+ "96493269": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 41,
+   "walk": 24
+  }
+ },
+ "96494820": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 452",
+    "Northern"
+   ],
+   "min": 32,
+   "walk": 10
+  }
+ },
+ "96494829": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 28
+  }
+ },
+ "96495534": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 32,
+   "walk": 24
+  }
+ },
+ "96497892": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 39,
+   "walk": 20
+  }
+ },
+ "96498153": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 25
+  }
+ },
+ "96498537": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 46,
+   "walk": 13
+  }
+ },
+ "96499281": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 23
+  }
+ },
+ "96499416": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Windrush",
+    "District"
+   ],
+   "min": 42,
+   "walk": 18
+  }
+ },
+ "96500940": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96501021": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 22
+  }
+ },
+ "96502230": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 36,
+   "walk": 21
+  }
+ },
+ "96503313": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 37,
+   "walk": 24
+  }
+ },
+ "96503475": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 36,
+   "walk": 15
+  }
+ },
+ "96503988": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96505065": {
+  "at": "2026-12-15",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "District"
+   ],
+   "min": 38,
    "walk": 21
   }
  }
