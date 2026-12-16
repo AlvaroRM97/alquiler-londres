@@ -801,7 +801,7 @@
    },
    "rate": 8.46,
    "residents": 128000.0,
-   "score": 3.6,
+   "score": 3.5,
    "streets": {
     "Brixton": 79.3,
     "Further/higher Educational Building": 36.0,
@@ -1073,7 +1073,7 @@
    },
    "rate": 7.23,
    "residents": 103000.0,
-   "score": 5.0,
+   "score": 5.1,
    "streets": {
     "Circus Road West": 29.3,
     "Clapham Common South Side": 23.3,
@@ -1209,7 +1209,7 @@
    },
    "rate": 6.46,
    "residents": 102400.0,
-   "score": 6.4,
+   "score": 6.5,
    "streets": {
     "Circus Road West": 29.3,
     "Clapham Common South Side": 23.3,
@@ -1345,7 +1345,7 @@
    },
    "rate": 5.32,
    "residents": 94200.0,
-   "score": 8.4,
+   "score": 8.5,
    "streets": {
     "Belleville Road": 11.7,
     "Prested Road": 12.3,
@@ -1755,7 +1755,7 @@
    },
    "rate": 7.24,
    "residents": 142300.0,
-   "score": 4.9,
+   "score": 5.0,
    "streets": {
     "Denmark Hill": 17.3,
     "Further/higher Educational Building": 43.7,
@@ -2169,7 +2169,7 @@
    },
    "rate": 6.94,
    "residents": 129900.0,
-   "score": 5.4,
+   "score": 5.5,
    "streets": {
     "Circus Road West": 29.3,
     "Parry Street": 18.0,
@@ -2579,7 +2579,7 @@
    },
    "rate": 5.34,
    "residents": 99900.0,
-   "score": 8.3,
+   "score": 8.4,
    "streets": {
     "Circus Road West": 29.3,
     "Glasgow Terrace": 16.3,
@@ -2708,7 +2708,7 @@
    },
    "rate": 5.76,
    "residents": 86600.0,
-   "score": 7.4,
+   "score": 7.5,
    "streets": {
     "Bramlands Close": 11.0,
     "Further/higher Educational Building": 13.0,
@@ -3342,7 +3342,7 @@
    },
    "rate": 4.62,
    "residents": 117000.0,
-   "score": 9.4,
+   "score": 9.5,
    "streets": {
     "Bruford Court": 40.3,
     "Cutty Sark For Maritime Greenwich": 16.7,
@@ -5093,7 +5093,7 @@
    },
    "rate": 5.85,
    "residents": 84400.0,
-   "score": 7.3,
+   "score": 7.4,
    "streets": {
     "Claybrook Road": 21.7,
     "Hammersmith Broadway": 31.3,
@@ -6153,7 +6153,7 @@
    },
    "rate": 9.95,
    "residents": 103400.0,
-   "score": 2.6,
+   "score": 2.5,
    "streets": {
     "Borough High Street": 74.0,
     "Further/higher Educational Building": 33.3,
@@ -6798,7 +6798,7 @@
    },
    "rate": 8.4,
    "residents": 94700.0,
-   "score": 3.7,
+   "score": 3.6,
    "streets": {
     "A402": 25.7,
     "Hammersmith Broadway": 31.3,
@@ -6934,7 +6934,7 @@
    },
    "rate": 7.2,
    "residents": 100600.0,
-   "score": 5.1,
+   "score": 5.2,
    "streets": {
     "Hammersmith Broadway": 31.3,
     "Richford Street": 24.3,
@@ -7066,7 +7066,7 @@
    },
    "rate": 7.12,
    "residents": 92900.0,
-   "score": 5.2,
+   "score": 5.3,
    "streets": {
     "A402": 24.0,
     "Hammersmith Broadway": 31.3,
@@ -7578,7 +7578,7 @@
    },
    "rate": 6.46,
    "residents": 119000.0,
-   "score": 6.3,
+   "score": 6.4,
    "streets": {
     "Canary Wharf": 34.0,
     "Julia Scurr Street": 82.7,
@@ -7718,7 +7718,7 @@
    },
    "rate": 5.89,
    "residents": 136700.0,
-   "score": 7.2,
+   "score": 7.3,
    "streets": {
     "Canary Wharf": 33.0,
     "Julia Scurr Street": 82.7,
@@ -8339,6 +8339,130 @@
    "v": 2,
    "weighted": 1018
   },
+  "51.51,0.00": {
+   "_lsoas": [
+    [
+     "Greenwich 040A",
+     2
+    ],
+    [
+     "Newham 042F",
+     2
+    ],
+    [
+     "Tower Hamlets 034C",
+     2
+    ],
+    [
+     "Newham 034A",
+     2
+    ],
+    [
+     "Tower Hamlets 033B",
+     1
+    ],
+    [
+     "Tower Hamlets 036A",
+     1
+    ],
+    [
+     "Greenwich 041A",
+     1
+    ],
+    [
+     "Tower Hamlets 033A",
+     1
+    ],
+    [
+     "Tower Hamlets 035D",
+     1
+    ],
+    [
+     "Newham 034M",
+     1
+    ],
+    [
+     "Tower Hamlets 024D",
+     1
+    ],
+    [
+     "Tower Hamlets 035B",
+     1
+    ],
+    [
+     "Newham 034L",
+     1
+    ],
+    [
+     "Tower Hamlets 018F",
+     1
+    ],
+    [
+     "Tower Hamlets 018D",
+     1
+    ],
+    [
+     "Tower Hamlets 018A",
+     1
+    ],
+    [
+     "Newham 034K",
+     1
+    ],
+    [
+     "Newham 034J",
+     1
+    ],
+    [
+     "Tower Hamlets 012F",
+     1
+    ],
+    [
+     "Tower Hamlets 018C",
+     1
+    ],
+    [
+     "Newham 030C",
+     1
+    ]
+   ],
+   "cats": {
+    "anti-social-behaviour": 216.0,
+    "bicycle-theft": 17.3,
+    "burglary": 44.7,
+    "criminal-damage-arson": 2.3,
+    "drugs": 60.0,
+    "other-crime": 9.7,
+    "other-theft": 107.7,
+    "possession-of-weapons": 5.7,
+    "public-order": 50.3,
+    "robbery": 27.3,
+    "shoplifting": 100.7,
+    "theft-from-the-person": 72.0,
+    "vehicle-crime": 97.3,
+    "violent-crime": 276.3
+   },
+   "months_ok": 3,
+   "per_month": 1087,
+   "places": {
+    "aparcamiento": 46.3,
+    "comercio": 61.3,
+    "ocio nocturno": 6.7,
+    "ocio y cultura": 39.3,
+    "parque": 0.3,
+    "transporte": 21.3
+   },
+   "rate": 7.29,
+   "residents": 82800.0,
+   "score": 4.6,
+   "streets": {
+    "Canary Wharf": 34.0,
+    "Leven Road": 28.0,
+    "Western Gateway": 17.7
+   },
+   "v": 2,
+   "weighted": 603
+  },
   "51.52,-0.16": {
    "_lsoas": [
     [
@@ -8459,7 +8583,7 @@
    },
    "rate": 12.73,
    "residents": 96200.0,
-   "score": 1.6,
+   "score": 1.5,
    "streets": {
     "Dering Street": 68.7,
     "Hills Place": 74.3,
@@ -8720,7 +8844,7 @@
    },
    "rate": 9.75,
    "residents": 107600.0,
-   "score": 2.7,
+   "score": 2.6,
    "streets": {
     "Brendon Street": 22.3,
     "Harrowby Street": 34.3,
@@ -9253,7 +9377,7 @@
    },
    "rate": 6.5,
    "residents": 97100.0,
-   "score": 6.1,
+   "score": 6.2,
    "streets": {
     "Baker Street": 27.7,
     "Brendon Street": 22.3,
@@ -9390,7 +9514,7 @@
    },
    "rate": 6.96,
    "residents": 111300.0,
-   "score": 5.3,
+   "score": 5.4,
    "streets": {
     "Bishop's Bridge Road": 17.7,
     "Chantry Close": 22.3,
@@ -9671,7 +9795,7 @@
    },
    "rate": 8.27,
    "residents": 130500.0,
-   "score": 3.8,
+   "score": 3.7,
    "streets": {
     "Gould Terrace": 48.3,
     "Mare Street": 68.0,
@@ -10750,7 +10874,7 @@
    },
    "rate": 7.49,
    "residents": 122700.0,
-   "score": 4.6,
+   "score": 4.5,
    "streets": {
     "Clapton Square": 37.7,
     "Gould Terrace": 48.3,
@@ -10890,7 +11014,7 @@
    },
    "rate": 6.47,
    "residents": 121400.0,
-   "score": 6.2,
+   "score": 6.3,
    "streets": {
     "Colvestone Crescent": 14.3,
     "Glebe Road": 15.0,
@@ -10979,11 +11103,13 @@
   "93886974": "51.48,-0.21",
   "93910194": "51.51,-0.18",
   "93912078": "51.50,-0.04",
+  "93921486": "51.54,-0.17",
   "93935043": "51.52,-0.17",
   "94025895": "51.51,-0.18",
   "94033689": "51.50,-0.24",
   "94071324": "51.49,-0.07",
   "94124505": "51.54,-0.18",
+  "94137660": "51.50,-0.02",
   "94143000": "51.50,-0.02",
   "94199508": "51.50,-0.07",
   "94203834": "51.55,-0.07",
@@ -11010,14 +11136,15 @@
   "94445784": "51.50,-0.02",
   "94451799": "51.46,-0.16",
   "94453284": "51.51,-0.00",
+  "94469193": "51.48,-0.15",
   "94490190": "51.54,-0.18",
   "94495572": "51.51,-0.18",
   "94503603": "51.49,-0.07",
   "94505928": "51.52,-0.17",
+  "94507626": "51.54,-0.17",
   "94516395": "51.51,-0.19",
   "94558167": "51.51,-0.17",
   "94558170": "51.51,-0.17",
-  "94564755": "51.48,-0.17",
   "94566228": "51.48,-0.12",
   "94567746": "51.49,-0.07",
   "94568967": "51.48,-0.12",
@@ -11049,7 +11176,6 @@
   "94870935": "51.50,-0.01",
   "94881150": "51.49,-0.02",
   "94888512": "51.51,-0.18",
-  "94891209": "51.55,-0.07",
   "94903527": "51.50,-0.02",
   "94905003": "51.46,-0.18",
   "94936563": "51.50,-0.09",
@@ -11065,7 +11191,6 @@
   "95004069": "51.51,-0.19",
   "95014842": "51.50,-0.02",
   "95032626": "51.49,-0.01",
-  "95044281": "51.52,-0.19",
   "95053749": "51.52,-0.17",
   "95056980": "51.48,-0.22",
   "95057352": "51.50,-0.02",
@@ -11078,6 +11203,7 @@
   "95103345": "51.51,-0.19",
   "95105616": "51.55,-0.07",
   "95106897": "51.51,-0.17",
+  "95116815": "51.53,-0.18",
   "95121702": "51.55,-0.07",
   "95121732": "51.49,-0.24",
   "95122797": "51.49,-0.12",
@@ -11110,6 +11236,7 @@
   "95290716": "51.52,-0.18",
   "95292786": "51.50,-0.01",
   "95300118": "51.50,-0.08",
+  "95305479": "51.50,-0.07",
   "95311992": "51.51,-0.17",
   "95324589": "51.51,-0.19",
   "95338056": "51.50,-0.02",
@@ -11140,7 +11267,6 @@
   "95412405": "51.45,-0.16",
   "95413704": "51.50,-0.10",
   "95419608": "51.50,-0.02",
-  "95420313": "51.51,-0.19",
   "95420382": "51.49,-0.10",
   "95421348": "51.50,-0.02",
   "95422182": "51.49,-0.01",
@@ -11184,7 +11310,6 @@
   "95570226": "51.50,-0.22",
   "95571012": "51.51,-0.18",
   "95572179": "51.50,-0.01",
-  "95572815": "51.48,-0.11",
   "95584665": "51.50,-0.22",
   "95585373": "51.49,-0.02",
   "95585481": "51.49,-0.07",
@@ -11208,7 +11333,6 @@
   "95657433": "51.49,-0.01",
   "95657601": "51.49,-0.01",
   "95657715": "51.46,-0.17",
-  "95658669": "51.53,-0.17",
   "95658675": "51.50,-0.02",
   "95662461": "51.49,-0.02",
   "95663277": "51.49,-0.02",
@@ -11234,7 +11358,6 @@
   "95741643": "51.50,-0.02",
   "95745642": "51.51,-0.00",
   "95746530": "51.50,-0.08",
-  "95749908": "51.47,-0.15",
   "95750151": "51.47,-0.15",
   "95757336": "51.55,-0.06",
   "95758671": "51.50,-0.01",
@@ -11269,11 +11392,9 @@
   "95837358": "51.51,-0.18",
   "95837559": "51.54,-0.15",
   "95838651": "51.54,-0.17",
-  "95838669": "51.48,-0.13",
   "95840406": "51.49,-0.22",
   "95843355": "51.50,-0.23",
   "95844393": "51.48,-0.21",
-  "95845575": "51.52,-0.18",
   "95845695": "51.55,-0.08",
   "95851485": "51.51,-0.01",
   "95852697": "51.46,-0.16",
@@ -11292,7 +11413,6 @@
   "95885496": "51.52,-0.17",
   "95886147": "51.47,-0.16",
   "95886366": "51.47,-0.16",
-  "95886837": "51.50,-0.23",
   "95888538": "51.52,-0.19",
   "95888748": "51.51,-0.19",
   "95899251": "51.50,-0.09",
@@ -11317,7 +11437,6 @@
   "95960928": "51.50,-0.02",
   "95963367": "51.50,-0.22",
   "95964192": "51.49,-0.10",
-  "95968425": "51.50,-0.22",
   "95968458": "51.46,-0.18",
   "95969547": "51.55,-0.08",
   "95970831": "51.50,-0.02",
@@ -11327,7 +11446,6 @@
   "95974998": "51.49,-0.03",
   "95977647": "51.49,-0.06",
   "95985126": "51.45,-0.16",
-  "95986914": "51.55,-0.07",
   "95988609": "51.52,-0.17",
   "95988630": "51.50,-0.10",
   "95988633": "51.48,-0.10",
@@ -11391,6 +11509,7 @@
   "96102360": "51.50,-0.02",
   "96106083": "51.49,-0.10",
   "96107415": "51.51,-0.17",
+  "96109590": "51.52,-0.19",
   "96110052": "51.47,-0.12",
   "96111471": "51.51,-0.19",
   "96112680": "51.51,-0.18",
@@ -11404,7 +11523,6 @@
   "96132891": "51.52,-0.19",
   "96138510": "51.49,-0.10",
   "96138696": "51.50,-0.08",
-  "96139323": "51.55,-0.07",
   "96142092": "51.49,-0.21",
   "96143517": "51.47,-0.17",
   "96144540": "51.49,-0.09",
@@ -11443,7 +11561,6 @@
   "96196380": "51.50,-0.08",
   "96196578": "51.51,-0.01",
   "96200196": "51.49,-0.24",
-  "96201024": "51.54,-0.07",
   "96201786": "51.50,-0.09",
   "96202230": "51.49,-0.07",
   "96203004": "51.50,-0.04",
@@ -11522,7 +11639,6 @@
   "96309219": "51.49,-0.24",
   "96310962": "51.52,-0.19",
   "96312567": "51.50,-0.07",
-  "96312717": "51.50,-0.23",
   "96314193": "51.52,-0.19",
   "96314280": "51.52,-0.19",
   "96317352": "51.49,-0.11",
@@ -11583,7 +11699,6 @@
   "96386961": "51.46,-0.18",
   "96387516": "51.54,-0.06",
   "96389676": "51.55,-0.06",
-  "96393486": "51.46,-0.18",
   "96395868": "51.47,-0.16",
   "96396690": "51.51,-0.01",
   "96398265": "51.50,-0.01",
@@ -11606,7 +11721,6 @@
   "96433332": "51.50,-0.12",
   "96433893": "51.51,-0.00",
   "96434271": "51.51,-0.20",
-  "96434631": "51.50,-0.02",
   "96435942": "51.50,-0.05",
   "96436308": "51.49,-0.06",
   "96436458": "51.48,-0.13",
@@ -11619,12 +11733,9 @@
   "96441435": "51.51,-0.19",
   "96441666": "51.47,-0.18",
   "96442263": "51.50,-0.02",
-  "96444456": "51.49,-0.10",
-  "96444501": "51.51,-0.01",
   "96448422": "51.49,-0.07",
   "96448527": "51.50,-0.02",
   "96449193": "51.49,-0.07",
-  "96449820": "51.54,-0.07",
   "96450294": "51.51,-0.18",
   "96451158": "51.48,-0.22",
   "96451173": "51.49,-0.06",
@@ -11642,10 +11753,6 @@
   "96475269": "51.47,-0.18",
   "96476529": "51.49,-0.24",
   "96477264": "51.50,-0.10",
-  "96479781": "51.50,-0.02",
-  "96479820": "51.50,-0.02",
-  "96479862": "51.50,-0.02",
-  "96479898": "51.50,-0.02",
   "96480147": "51.50,-0.02",
   "96480534": "51.50,-0.02",
   "96480792": "51.46,-0.18",
@@ -11683,7 +11790,38 @@
   "96505800": "51.52,-0.18",
   "96508155": "51.47,-0.17",
   "96509646": "51.50,-0.02",
-  "96509832": "51.47,-0.18"
+  "96509832": "51.47,-0.18",
+  "96512919": "51.52,-0.18",
+  "96514200": "51.50,-0.02",
+  "96514245": "51.50,-0.02",
+  "96514278": "51.50,-0.08",
+  "96514308": "51.50,-0.02",
+  "96514338": "51.50,-0.02",
+  "96514389": "51.55,-0.07",
+  "96514584": "51.50,-0.02",
+  "96514734": "51.55,-0.07",
+  "96515925": "51.55,-0.07",
+  "96516231": "51.48,-0.12",
+  "96516414": "51.54,-0.15",
+  "96516540": "51.52,-0.18",
+  "96516807": "51.49,-0.08",
+  "96517209": "51.51,-0.19",
+  "96519438": "51.51,-0.01",
+  "96521424": "51.51,0.00",
+  "96521511": "51.50,-0.07",
+  "96525186": "51.50,-0.05",
+  "96525831": "51.49,-0.09",
+  "96525855": "51.49,-0.12",
+  "96525870": "51.50,-0.10",
+  "96525915": "51.46,-0.18",
+  "96529191": "51.49,-0.10",
+  "96529194": "51.51,-0.01",
+  "96530094": "51.52,-0.16",
+  "96535599": "51.50,-0.07",
+  "96537453": "51.49,-0.12",
+  "96538014": "51.50,-0.09",
+  "96538899": "51.50,-0.02",
+  "96538905": "51.50,-0.02"
  },
  "months": [
   "2026-10",
@@ -11707,213 +11845,213 @@
  "zones": {
   "battersea": {
    "cats": {
-    "anti-social-behaviour": 228.8,
+    "anti-social-behaviour": 229.0,
     "bicycle-theft": 26.7,
     "burglary": 54.6,
     "criminal-damage-arson": 3.0,
     "drugs": 40.0,
     "other-crime": 12.7,
-    "other-theft": 89.3,
+    "other-theft": 89.2,
     "possession-of-weapons": 6.3,
     "public-order": 48.4,
-    "robbery": 24.4,
+    "robbery": 24.3,
     "shoplifting": 98.8,
     "theft-from-the-person": 45.7,
-    "vehicle-crime": 85.2,
-    "violent-crime": 237.0
+    "vehicle-crime": 85.1,
+    "violent-crime": 236.8
    },
-   "n": 105,
+   "n": 104,
    "per_month": 1001,
    "score": 8.1
   },
   "bayswater": {
    "cats": {
-    "anti-social-behaviour": 399.8,
+    "anti-social-behaviour": 400.6,
     "bicycle-theft": 42.0,
     "burglary": 93.9,
     "criminal-damage-arson": 3.1,
-    "drugs": 185.9,
+    "drugs": 185.0,
     "other-crime": 18.8,
-    "other-theft": 269.1,
+    "other-theft": 270.7,
     "possession-of-weapons": 15.6,
-    "public-order": 91.8,
-    "robbery": 46.0,
-    "shoplifting": 212.8,
-    "theft-from-the-person": 176.8,
-    "vehicle-crime": 106.5,
-    "violent-crime": 334.2
+    "public-order": 91.9,
+    "robbery": 46.2,
+    "shoplifting": 214.8,
+    "theft-from-the-person": 178.5,
+    "vehicle-crime": 106.4,
+    "violent-crime": 334.4
    },
-   "n": 93,
-   "per_month": 1996,
-   "score": 2.4
+   "n": 95,
+   "per_month": 2002,
+   "score": 2.3
   },
   "bermondsey": {
    "cats": {
-    "anti-social-behaviour": 355.7,
-    "bicycle-theft": 49.6,
-    "burglary": 98.1,
+    "anti-social-behaviour": 357.5,
+    "bicycle-theft": 50.0,
+    "burglary": 98.3,
     "criminal-damage-arson": 7.7,
-    "drugs": 75.3,
-    "other-crime": 13.7,
-    "other-theft": 276.2,
-    "possession-of-weapons": 11.1,
-    "public-order": 75.0,
-    "robbery": 75.2,
-    "shoplifting": 124.8,
-    "theft-from-the-person": 318.4,
+    "drugs": 75.6,
+    "other-crime": 13.8,
+    "other-theft": 279.3,
+    "possession-of-weapons": 11.2,
+    "public-order": 75.6,
+    "robbery": 75.8,
+    "shoplifting": 126.4,
+    "theft-from-the-person": 322.0,
     "vehicle-crime": 64.3,
-    "violent-crime": 348.4
+    "violent-crime": 349.4
    },
-   "n": 98,
-   "per_month": 1894,
+   "n": 106,
+   "per_month": 1907,
    "score": 2.8
   },
   "canada-water": {
    "cats": {
-    "anti-social-behaviour": 224.4,
+    "anti-social-behaviour": 223.4,
     "bicycle-theft": 33.0,
-    "burglary": 65.3,
+    "burglary": 65.5,
     "criminal-damage-arson": 3.0,
-    "drugs": 39.9,
+    "drugs": 39.7,
     "other-crime": 11.2,
-    "other-theft": 95.2,
+    "other-theft": 94.5,
     "possession-of-weapons": 7.8,
-    "public-order": 51.7,
-    "robbery": 30.3,
-    "shoplifting": 51.0,
-    "theft-from-the-person": 89.7,
-    "vehicle-crime": 41.7,
-    "violent-crime": 247.3
+    "public-order": 51.6,
+    "robbery": 30.7,
+    "shoplifting": 51.2,
+    "theft-from-the-person": 90.6,
+    "vehicle-crime": 41.8,
+    "violent-crime": 246.3
    },
-   "n": 23,
-   "per_month": 991,
+   "n": 24,
+   "per_month": 990,
    "score": 8.7
   },
   "canary-wharf": {
    "cats": {
-    "anti-social-behaviour": 236.0,
+    "anti-social-behaviour": 236.3,
     "bicycle-theft": 23.4,
     "burglary": 50.9,
     "criminal-damage-arson": 1.9,
-    "drugs": 46.6,
+    "drugs": 46.7,
     "other-crime": 7.6,
-    "other-theft": 96.2,
+    "other-theft": 96.4,
     "possession-of-weapons": 6.5,
     "public-order": 54.2,
     "robbery": 24.6,
-    "shoplifting": 94.9,
+    "shoplifting": 95.0,
     "theft-from-the-person": 50.0,
-    "vehicle-crime": 59.7,
-    "violent-crime": 274.9
+    "vehicle-crime": 60.0,
+    "violent-crime": 275.2
    },
-   "n": 250,
-   "per_month": 1028,
+   "n": 255,
+   "per_month": 1029,
    "score": 8.2
   },
   "dalston-hackney": {
    "cats": {
-    "anti-social-behaviour": 331.5,
-    "bicycle-theft": 58.8,
-    "burglary": 98.0,
+    "anti-social-behaviour": 328.8,
+    "bicycle-theft": 57.8,
+    "burglary": 97.0,
     "criminal-damage-arson": 4.6,
-    "drugs": 80.8,
-    "other-crime": 15.6,
-    "other-theft": 132.5,
-    "possession-of-weapons": 11.1,
-    "public-order": 90.7,
-    "robbery": 55.9,
-    "shoplifting": 168.7,
-    "theft-from-the-person": 111.3,
-    "vehicle-crime": 77.1,
-    "violent-crime": 382.7
+    "drugs": 79.8,
+    "other-crime": 15.5,
+    "other-theft": 131.5,
+    "possession-of-weapons": 10.9,
+    "public-order": 90.2,
+    "robbery": 55.4,
+    "shoplifting": 163.0,
+    "theft-from-the-person": 110.3,
+    "vehicle-crime": 76.9,
+    "violent-crime": 381.6
    },
-   "n": 49,
-   "per_month": 1619,
+   "n": 47,
+   "per_month": 1603,
    "score": 4.6
   },
   "hammersmith": {
    "cats": {
-    "anti-social-behaviour": 247.9,
+    "anti-social-behaviour": 245.8,
     "bicycle-theft": 31.1,
-    "burglary": 47.0,
+    "burglary": 46.8,
     "criminal-damage-arson": 3.4,
-    "drugs": 42.9,
-    "other-crime": 6.8,
-    "other-theft": 95.4,
-    "possession-of-weapons": 6.7,
-    "public-order": 92.5,
-    "robbery": 24.9,
-    "shoplifting": 233.3,
-    "theft-from-the-person": 31.6,
-    "vehicle-crime": 87.6,
-    "violent-crime": 287.0
+    "drugs": 42.4,
+    "other-crime": 6.7,
+    "other-theft": 94.5,
+    "possession-of-weapons": 6.6,
+    "public-order": 91.7,
+    "robbery": 24.5,
+    "shoplifting": 227.2,
+    "theft-from-the-person": 31.1,
+    "vehicle-crime": 87.2,
+    "violent-crime": 284.3
    },
-   "n": 76,
-   "per_month": 1238,
-   "score": 6.6
+   "n": 73,
+   "per_month": 1223,
+   "score": 6.7
   },
   "kennington": {
    "cats": {
-    "anti-social-behaviour": 413.0,
-    "bicycle-theft": 41.9,
-    "burglary": 84.5,
-    "criminal-damage-arson": 4.2,
-    "drugs": 88.2,
-    "other-crime": 19.8,
-    "other-theft": 240.4,
-    "possession-of-weapons": 16.9,
-    "public-order": 92.5,
-    "robbery": 88.1,
-    "shoplifting": 166.6,
-    "theft-from-the-person": 350.7,
-    "vehicle-crime": 58.1,
-    "violent-crime": 409.7
+    "anti-social-behaviour": 414.7,
+    "bicycle-theft": 42.1,
+    "burglary": 84.9,
+    "criminal-damage-arson": 4.3,
+    "drugs": 88.9,
+    "other-crime": 19.9,
+    "other-theft": 243.7,
+    "possession-of-weapons": 17.1,
+    "public-order": 92.9,
+    "robbery": 88.9,
+    "shoplifting": 166.9,
+    "theft-from-the-person": 354.4,
+    "vehicle-crime": 58.0,
+    "violent-crime": 411.4
    },
-   "n": 28,
-   "per_month": 2075,
+   "n": 27,
+   "per_month": 2088,
    "score": 2.5
   },
   "primrose-hill": {
    "cats": {
-    "anti-social-behaviour": 293.9,
-    "bicycle-theft": 22.2,
-    "burglary": 60.7,
-    "criminal-damage-arson": 2.9,
-    "drugs": 51.8,
-    "other-crime": 11.4,
-    "other-theft": 141.0,
-    "possession-of-weapons": 7.4,
-    "public-order": 70.0,
-    "robbery": 29.3,
-    "shoplifting": 130.6,
-    "theft-from-the-person": 86.7,
-    "vehicle-crime": 65.1,
-    "violent-crime": 245.9
+    "anti-social-behaviour": 290.4,
+    "bicycle-theft": 21.7,
+    "burglary": 60.4,
+    "criminal-damage-arson": 2.8,
+    "drugs": 50.7,
+    "other-crime": 11.3,
+    "other-theft": 135.5,
+    "possession-of-weapons": 7.2,
+    "public-order": 69.4,
+    "robbery": 28.9,
+    "shoplifting": 128.1,
+    "theft-from-the-person": 84.5,
+    "vehicle-crime": 64.7,
+    "violent-crime": 245.6
    },
-   "n": 30,
-   "per_month": 1219,
-   "score": 6.0
+   "n": 33,
+   "per_month": 1201,
+   "score": 6.2
   },
   "vauxhall": {
    "cats": {
-    "anti-social-behaviour": 353.5,
-    "bicycle-theft": 34.6,
-    "burglary": 69.7,
-    "criminal-damage-arson": 4.8,
-    "drugs": 59.9,
-    "other-crime": 16.2,
-    "other-theft": 195.9,
-    "possession-of-weapons": 12.2,
-    "public-order": 84.6,
-    "robbery": 66.9,
-    "shoplifting": 133.2,
-    "theft-from-the-person": 271.2,
-    "vehicle-crime": 48.4,
-    "violent-crime": 349.6
+    "anti-social-behaviour": 354.2,
+    "bicycle-theft": 34.8,
+    "burglary": 69.5,
+    "criminal-damage-arson": 4.9,
+    "drugs": 60.0,
+    "other-crime": 16.3,
+    "other-theft": 201.2,
+    "possession-of-weapons": 12.3,
+    "public-order": 86.2,
+    "robbery": 67.6,
+    "shoplifting": 134.6,
+    "theft-from-the-person": 277.0,
+    "vehicle-crime": 47.9,
+    "violent-crime": 353.1
    },
-   "n": 31,
-   "per_month": 1700,
-   "score": 3.9
+   "n": 33,
+   "per_month": 1719,
+   "score": 3.8
   }
  }
 }
