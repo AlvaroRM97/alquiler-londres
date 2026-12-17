@@ -197,6 +197,15 @@
   "postcode": "SE11 4NR",
   "v": 2
  },
+ "172348829": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9HA",
+  "v": 2
+ },
  "173486456": {
   "band": "B",
   "band_src": "descripción",
@@ -627,6 +636,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 6DR",
+  "v": 2
+ },
+ "93293676": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW11 3RA",
   "v": 2
  },
  "93559920": {
@@ -4463,6 +4481,15 @@
   "postcode": "SW11 5QN",
   "v": 2
  },
+ "96024945": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SE1 8EH",
+  "v": 2
+ },
  "96027666": {
   "band": "B",
   "band_src": "descripción",
@@ -4551,6 +4578,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SE16 7EE",
+  "v": 2
+ },
+ "96056148": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Southwark",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SE1 1PF",
   "v": 2
  },
  "96057792": {
@@ -8315,6 +8351,249 @@
   "checked": "2026-12-17",
   "included": false,
   "postcode": "SW11 3ST",
+  "v": 2
+ },
+ "96545544": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": true,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96548148": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW11 1YD",
+  "v": 2
+ },
+ "96548157": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW11 1YD",
+  "v": 2
+ },
+ "96548166": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW11 1YD",
+  "v": 2
+ },
+ "96549231": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9AB",
+  "v": 2
+ },
+ "96550278": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9DG",
+  "v": 2
+ },
+ "96551079": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 3TS",
+  "v": 2
+ },
+ "96553626": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96553977": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96554004": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96554253": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW18 1TX",
+  "v": 2
+ },
+ "96555804": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW11 3EW",
+  "v": 2
+ },
+ "96555939": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9AY",
+  "v": 2
+ },
+ "96556440": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "W6 8PB",
+  "v": 2
+ },
+ "96560331": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SE1 4YX",
+  "v": 2
+ },
+ "96562416": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9PF",
+  "v": 2
+ },
+ "96562611": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 3RP",
+  "v": 2
+ },
+ "96563007": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 3RP",
+  "v": 2
+ },
+ "96564558": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW9 0QD",
+  "v": 2
+ },
+ "96564942": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SE1 3LJ",
+  "v": 2
+ },
+ "96566295": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "W6 0UG",
+  "v": 2
+ },
+ "96568296": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SW8 2JF",
+  "v": 2
+ },
+ "96569007": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9GT",
+  "v": 2
+ },
+ "96569106": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9NU",
+  "v": 2
+ },
+ "96569310": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": true,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96569382": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96570291": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-17",
+  "included": false,
+  "postcode": "SE11 4NJ",
   "v": 2
  }
 }
