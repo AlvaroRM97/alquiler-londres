@@ -8454,7 +8454,7 @@
    },
    "rate": 7.29,
    "residents": 82800.0,
-   "score": 4.6,
+   "score": 4.7,
    "streets": {
     "Canary Wharf": 34.0,
     "Leven Road": 28.0,
@@ -10061,7 +10061,7 @@
    },
    "rate": 7.29,
    "residents": 95900.0,
-   "score": 4.7,
+   "score": 4.6,
    "streets": {
     "Belsize Park": 28.0,
     "Camden High Street": 27.7,
@@ -11184,7 +11184,6 @@
   "94956591": "51.46,-0.17",
   "94958391": "51.50,-0.07",
   "94969224": "51.50,-0.02",
-  "94979421": "51.49,-0.10",
   "94986081": "51.49,-0.24",
   "94996587": "51.49,-0.12",
   "94998912": "51.49,-0.12",
@@ -11597,7 +11596,6 @@
   "96244818": "51.48,-0.12",
   "96245310": "51.49,-0.03",
   "96251187": "51.50,-0.02",
-  "96252633": "51.50,-0.02",
   "96252786": "51.50,-0.09",
   "96254568": "51.50,-0.08",
   "96257016": "51.55,-0.06",
@@ -11645,7 +11643,6 @@
   "96317949": "51.50,-0.02",
   "96318033": "51.49,-0.02",
   "96318789": "51.50,-0.01",
-  "96320625": "51.47,-0.18",
   "96321201": "51.48,-0.15",
   "96322878": "51.49,-0.01",
   "96323559": "51.55,-0.07",
@@ -11744,11 +11741,9 @@
   "96453738": "51.48,-0.11",
   "96454548": "51.49,-0.02",
   "96454866": "51.50,-0.01",
-  "96456747": "51.49,-0.10",
   "96457257": "51.49,-0.01",
   "96458088": "51.49,-0.12",
   "96461121": "51.52,-0.18",
-  "96474894": "51.49,-0.10",
   "96475233": "51.48,-0.12",
   "96475269": "51.47,-0.18",
   "96476529": "51.49,-0.24",
@@ -11786,7 +11781,6 @@
   "96503475": "51.49,-0.22",
   "96503988": "51.47,-0.17",
   "96505065": "51.53,-0.17",
-  "96505683": "51.49,-0.22",
   "96505800": "51.52,-0.18",
   "96508155": "51.47,-0.17",
   "96509646": "51.50,-0.02",
@@ -11821,7 +11815,13 @@
   "96537453": "51.49,-0.12",
   "96538014": "51.50,-0.09",
   "96538899": "51.50,-0.02",
-  "96538905": "51.50,-0.02"
+  "96538905": "51.50,-0.02",
+  "96539211": "51.49,-0.07",
+  "96539247": "51.49,-0.10",
+  "96539379": "51.49,-0.22",
+  "96542379": "51.49,-0.10",
+  "96542538": "51.51,-0.01",
+  "96543219": "51.47,-0.18"
  },
  "months": [
   "2026-10",
@@ -11841,7 +11841,7 @@
   "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras.",
   "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos."
  },
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "zones": {
   "battersea": {
    "cats": {
@@ -11887,23 +11887,23 @@
   },
   "bermondsey": {
    "cats": {
-    "anti-social-behaviour": 357.5,
-    "bicycle-theft": 50.0,
-    "burglary": 98.3,
+    "anti-social-behaviour": 357.3,
+    "bicycle-theft": 49.8,
+    "burglary": 98.1,
     "criminal-damage-arson": 7.7,
-    "drugs": 75.6,
+    "drugs": 75.5,
     "other-crime": 13.8,
-    "other-theft": 279.3,
+    "other-theft": 277.8,
     "possession-of-weapons": 11.2,
-    "public-order": 75.6,
-    "robbery": 75.8,
-    "shoplifting": 126.4,
-    "theft-from-the-person": 322.0,
-    "vehicle-crime": 64.3,
-    "violent-crime": 349.4
+    "public-order": 75.4,
+    "robbery": 75.5,
+    "shoplifting": 125.8,
+    "theft-from-the-person": 320.5,
+    "vehicle-crime": 64.4,
+    "violent-crime": 349.1
    },
-   "n": 106,
-   "per_month": 1907,
+   "n": 107,
+   "per_month": 1902,
    "score": 2.8
   },
   "canada-water": {
@@ -11929,23 +11929,23 @@
   },
   "canary-wharf": {
    "cats": {
-    "anti-social-behaviour": 236.3,
+    "anti-social-behaviour": 236.4,
     "bicycle-theft": 23.4,
-    "burglary": 50.9,
+    "burglary": 51.0,
     "criminal-damage-arson": 1.9,
-    "drugs": 46.7,
-    "other-crime": 7.6,
-    "other-theft": 96.4,
+    "drugs": 46.8,
+    "other-crime": 7.7,
+    "other-theft": 96.5,
     "possession-of-weapons": 6.5,
-    "public-order": 54.2,
+    "public-order": 54.3,
     "robbery": 24.6,
-    "shoplifting": 95.0,
-    "theft-from-the-person": 50.0,
-    "vehicle-crime": 60.0,
-    "violent-crime": 275.2
+    "shoplifting": 95.6,
+    "theft-from-the-person": 50.2,
+    "vehicle-crime": 60.1,
+    "violent-crime": 275.6
    },
    "n": 255,
-   "per_month": 1029,
+   "per_month": 1031,
    "score": 8.2
   },
   "dalston-hackney": {
@@ -11992,23 +11992,23 @@
   },
   "kennington": {
    "cats": {
-    "anti-social-behaviour": 414.7,
-    "bicycle-theft": 42.1,
-    "burglary": 84.9,
+    "anti-social-behaviour": 413.8,
+    "bicycle-theft": 42.0,
+    "burglary": 84.6,
     "criminal-damage-arson": 4.3,
-    "drugs": 88.9,
+    "drugs": 88.5,
     "other-crime": 19.9,
-    "other-theft": 243.7,
-    "possession-of-weapons": 17.1,
-    "public-order": 92.9,
-    "robbery": 88.9,
-    "shoplifting": 166.9,
-    "theft-from-the-person": 354.4,
-    "vehicle-crime": 58.0,
-    "violent-crime": 411.4
+    "other-theft": 243.5,
+    "possession-of-weapons": 17.0,
+    "public-order": 93.1,
+    "robbery": 88.5,
+    "shoplifting": 166.8,
+    "theft-from-the-person": 353.4,
+    "vehicle-crime": 57.8,
+    "violent-crime": 411.2
    },
-   "n": 27,
-   "per_month": 2088,
+   "n": 26,
+   "per_month": 2084,
    "score": 2.5
   },
   "primrose-hill": {
