@@ -1,4 +1,13 @@
 {
+ "105765122": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9DD",
+  "v": 2
+ },
  "133086422": {
   "band": null,
   "band_src": null,
@@ -8639,6 +8648,303 @@
   "checked": "2026-12-18",
   "included": false,
   "postcode": "E14 9SS",
+  "v": 2
+ },
+ "96577044": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9BG",
+  "v": 2
+ },
+ "96577920": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SW11 6PS",
+  "v": 2
+ },
+ "96578154": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E8 4NL",
+  "v": 2
+ },
+ "96578157": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E8 4FE",
+  "v": 2
+ },
+ "96578265": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": true,
+  "postcode": "E14 9TG",
+  "v": 2
+ },
+ "96578508": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "W2 4JS",
+  "v": 2
+ },
+ "96578937": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE1 9BH",
+  "v": 2
+ },
+ "96579531": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SW11 1JR",
+  "v": 2
+ },
+ "96579735": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9GW",
+  "v": 2
+ },
+ "96580434": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "W2 4JS",
+  "v": 2
+ },
+ "96581274": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 8NY",
+  "v": 2
+ },
+ "96583005": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE1 2XS",
+  "v": 2
+ },
+ "96584553": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "W2 1HL",
+  "v": 2
+ },
+ "96585288": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": true,
+  "postcode": "SE16 6BH",
+  "v": 2
+ },
+ "96585327": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": true,
+  "postcode": "SE16 6BH",
+  "v": 2
+ },
+ "96585999": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "W12 8HJ",
+  "v": 2
+ },
+ "96588717": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "W2 1HH",
+  "v": 2
+ },
+ "96592293": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9GL",
+  "v": 2
+ },
+ "96592383": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 0WS",
+  "v": 2
+ },
+ "96592431": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE17 1ET",
+  "v": 2
+ },
+ "96593052": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9WX",
+  "v": 2
+ },
+ "96593064": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9GW",
+  "v": 2
+ },
+ "96595209": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9ZJ",
+  "v": 2
+ },
+ "96595230": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96595266": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9ZJ",
+  "v": 2
+ },
+ "96595299": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9ZJ",
+  "v": 2
+ },
+ "96596766": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE1 2NN",
+  "v": 2
+ },
+ "96597618": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE11 5LX",
+  "v": 2
+ },
+ "96598737": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE16 3EX",
+  "v": 2
+ },
+ "96599541": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": true,
+  "postcode": "E14 9TG",
+  "v": 2
+ },
+ "96599598": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "E14 9TG",
+  "v": 2
+ },
+ "96599946": {
+  "band": "A",
+  "band_src": "descripción",
+  "borough": "Southwark",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "SE17 1TE",
+  "v": 2
+ },
+ "96600756": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-18",
+  "included": false,
+  "postcode": "NW8 9DP",
   "v": 2
  }
 }
