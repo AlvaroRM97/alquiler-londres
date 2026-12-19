@@ -1394,6 +1394,15 @@
   "postcode": "SE11 4NR",
   "v": 2
  },
+ "94753395": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-19",
+  "included": false,
+  "postcode": "W2 4BG",
+  "v": 2
+ },
  "94758708": {
   "band": "C",
   "band_src": "descripción",
@@ -8945,6 +8954,42 @@
   "checked": "2026-12-18",
   "included": false,
   "postcode": "NW8 9DP",
+  "v": 2
+ },
+ "96602082": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-19",
+  "included": false,
+  "postcode": "SE17 1FR",
+  "v": 2
+ },
+ "96602223": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-19",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96602226": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-19",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96606258": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-19",
+  "included": false,
+  "postcode": "SE17 1FR",
   "v": 2
  }
 }
