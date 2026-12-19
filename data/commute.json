@@ -19348,5 +19348,114 @@
    "min": 21,
    "walk": 7
   }
+ },
+ "96607755": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 30,
+   "walk": 23
+  }
+ },
+ "96609168": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 20
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 333",
+    "Northern",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 13
+  }
+ },
+ "96609930": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 42,
+   "walk": 11
+  }
+ },
+ "96610662": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 35,
+   "walk": 23
+  }
+ },
+ "96610680": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 12
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 453"
+   ],
+   "min": 28,
+   "walk": 12
+  }
+ },
+ "96611808": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 37,
+   "walk": 25
+  }
+ },
+ "96611940": {
+  "at": "2026-12-19",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "DLR",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 17
+  }
  }
 }
