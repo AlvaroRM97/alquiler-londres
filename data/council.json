@@ -9054,5 +9054,32 @@
   "included": false,
   "postcode": "E14 9EL",
   "v": 2
+ },
+ "96612840": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-20",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96612843": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-20",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96613299": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-20",
+  "included": false,
+  "postcode": "E14 9JA",
+  "v": 2
  }
 }

@@ -11388,7 +11388,6 @@
   "94671582": "51.49,-0.05",
   "94672236": "51.49,-0.07",
   "94674879": "51.50,-0.08",
-  "94675098": "51.50,-0.08",
   "94718472": "51.50,-0.07",
   "94718550": "51.50,-0.07",
   "94732518": "51.49,-0.21",
@@ -11504,7 +11503,6 @@
   "95499513": "51.47,-0.15",
   "95503314": "51.50,-0.03",
   "95508873": "51.50,-0.03",
-  "95509557": "51.50,-0.02",
   "95510094": "51.50,-0.23",
   "95513850": "51.49,-0.05",
   "95516760": "51.48,-0.12",
@@ -11940,7 +11938,6 @@
   "96486996": "51.51,-0.01",
   "96487176": "51.48,-0.12",
   "96490113": "51.49,-0.22",
-  "96490218": "51.53,-0.17",
   "96491454": "51.50,-0.07",
   "96493269": "51.47,-0.17",
   "96494820": "51.47,-0.14",
@@ -12041,8 +12038,6 @@
   "96599946": "51.49,-0.08",
   "96600756": "51.53,-0.18",
   "96602082": "51.49,-0.10",
-  "96602223": "51.49,-0.22",
-  "96602226": "51.49,-0.22",
   "96606258": "51.49,-0.10",
   "96607755": "51.50,-0.06",
   "96609168": "51.48,-0.12",
@@ -12050,7 +12045,10 @@
   "96610662": "51.50,-0.02",
   "96610680": "51.49,-0.11",
   "96611808": "51.50,-0.02",
-  "96611940": "51.51,-0.01"
+  "96611940": "51.51,-0.01",
+  "96612840": "51.49,-0.22",
+  "96612843": "51.49,-0.22",
+  "96613299": "51.51,-0.00"
  },
  "months": [
   "2026-10",
@@ -12070,7 +12068,7 @@
   "primrose-hill": "Regent's Park y Primrose Hill son tranquilos, pero a 1 milla entra Camden (ocio nocturno y mercados) y Euston, que suben las cifras.",
   "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos."
  },
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "zones": {
   "battersea": {
    "cats": {
@@ -12116,23 +12114,23 @@
   },
   "bermondsey": {
    "cats": {
-    "anti-social-behaviour": 355.3,
-    "bicycle-theft": 49.6,
-    "burglary": 97.3,
+    "anti-social-behaviour": 355.2,
+    "bicycle-theft": 49.5,
+    "burglary": 97.2,
     "criminal-damage-arson": 7.6,
-    "drugs": 74.3,
+    "drugs": 74.1,
     "other-crime": 13.7,
-    "other-theft": 273.9,
+    "other-theft": 272.8,
     "possession-of-weapons": 11.1,
-    "public-order": 74.9,
-    "robbery": 74.6,
-    "shoplifting": 125.1,
-    "theft-from-the-person": 315.3,
+    "public-order": 74.8,
+    "robbery": 74.5,
+    "shoplifting": 125.0,
+    "theft-from-the-person": 314.4,
     "vehicle-crime": 64.5,
-    "violent-crime": 346.5
+    "violent-crime": 346.2
    },
-   "n": 102,
-   "per_month": 1884,
+   "n": 101,
+   "per_month": 1881,
    "score": 2.9
   },
   "borough": {
@@ -12179,19 +12177,19 @@
   },
   "canary-wharf": {
    "cats": {
-    "anti-social-behaviour": 237.3,
+    "anti-social-behaviour": 237.2,
     "bicycle-theft": 23.4,
     "burglary": 50.9,
     "criminal-damage-arson": 1.9,
-    "drugs": 47.0,
+    "drugs": 47.1,
     "other-crime": 7.6,
     "other-theft": 97.4,
     "possession-of-weapons": 6.6,
     "public-order": 54.3,
     "robbery": 24.4,
-    "shoplifting": 94.5,
-    "theft-from-the-person": 50.4,
-    "vehicle-crime": 60.6,
+    "shoplifting": 94.7,
+    "theft-from-the-person": 50.5,
+    "vehicle-crime": 60.8,
     "violent-crime": 276.3
    },
    "n": 252,
@@ -12263,23 +12261,23 @@
   },
   "primrose-hill": {
    "cats": {
-    "anti-social-behaviour": 293.6,
-    "bicycle-theft": 21.9,
-    "burglary": 61.2,
+    "anti-social-behaviour": 293.5,
+    "bicycle-theft": 21.8,
+    "burglary": 61.1,
     "criminal-damage-arson": 2.8,
-    "drugs": 50.0,
+    "drugs": 49.9,
     "other-crime": 11.4,
-    "other-theft": 133.4,
-    "possession-of-weapons": 7.2,
-    "public-order": 68.8,
-    "robbery": 28.5,
-    "shoplifting": 125.8,
-    "theft-from-the-person": 80.9,
-    "vehicle-crime": 65.0,
-    "violent-crime": 246.1
+    "other-theft": 132.0,
+    "possession-of-weapons": 7.1,
+    "public-order": 68.9,
+    "robbery": 28.6,
+    "shoplifting": 125.5,
+    "theft-from-the-person": 80.6,
+    "vehicle-crime": 64.9,
+    "violent-crime": 246.9
    },
-   "n": 31,
-   "per_month": 1196,
+   "n": 30,
+   "per_month": 1195,
    "score": 6.3
   },
   "vauxhall": {

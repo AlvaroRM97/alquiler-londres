@@ -19457,5 +19457,49 @@
    "min": 40,
    "walk": 17
   }
+ },
+ "96612840": {
+  "at": "2026-12-20",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96612843": {
+  "at": "2026-12-20",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96613299": {
+  "at": "2026-12-20",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D3",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 45,
+   "walk": 17
+  }
  }
 }

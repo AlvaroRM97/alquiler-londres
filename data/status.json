@@ -1,27 +1,20 @@
 {
  "gone": [
-  "95657433",
-  "95657601",
-  "95664333",
-  "95957694",
-  "96354126",
-  "96490866",
-  "96339870",
-  "96585999",
-  "94558170",
-  "95300118"
+  "95509557",
+  "96490218",
+  "96602223",
+  "96602226",
+  "94675098"
  ],
  "new": [
-  "96611940",
-  "96610662",
-  "96611808",
-  "96609930",
-  "96609168",
-  "96610680",
-  "96607755"
+  "96613299",
+  "96612843",
+  "96612840"
  ],
- "reduced": [],
- "updated": "2026-12-19T18:10+00:00",
+ "reduced": [
+  "96215769"
+ ],
+ "updated": "2026-12-20T08:26+00:00",
  "zones": {
   "battersea": {
    "kept": 101,
@@ -38,18 +31,18 @@
    "total_rightmove": 96
   },
   "bermondsey": {
-   "kept": 102,
+   "kept": 101,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 110
+   "total_rightmove": 109
   },
   "borough": {
-   "kept": 35,
+   "kept": 34,
    "name": "Borough",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 36
+   "total_rightmove": 35
   },
   "canada-water": {
    "kept": 10,
@@ -88,11 +81,11 @@
    "total_rightmove": 46
   },
   "primrose-hill": {
-   "kept": 31,
+   "kept": 30,
    "name": "Primrose Hill",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 34
+   "total_rightmove": 33
   },
   "vauxhall": {
    "kept": 34,
