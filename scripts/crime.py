@@ -66,6 +66,10 @@ ZONE_NOTES = {
  "kennington": "Zona residencial tranquila, con Oval y el estadio de cricket cerca; Elephant & Castle y Vauxhall, a 1 milla, aportan centro comercial, tráfico y ocio.",
  "bermondsey": "Bermondsey Street y la Beer Mile tienen ambiente de fin de semana; más al este es muy residencial. London Bridge, a 1 milla, aporta mucha gente de paso.",
  "borough": "Borough Market, bares, el Shard y London Bridge (estación enorme): turismo y ocio nocturno, con hurtos de móviles y carteras que inflan las cifras.",
+ "clapham-common": "Clapham High Street y la estación concentran bares, pubs y ocio nocturno, y el parque atrae a mucha gente en verano: suben antisocial y hurtos; las calles residenciales del Old Town son más tranquilas.",
+ "clapham-north": "Zona más urbana, con ocio nocturno junto a la estación, Clapham High Street y Stockwell/Brixton a 1 milla, que aportan delitos de gente de paso.",
+ "maida-vale": "Residencial y de calidad (canales, casas); Edgware Road y Paddington al sur, y Kilburn al norte, aportan delitos de comercio y paso.",
+ "waterloo": "Estación de Waterloo, el Southbank, teatros, London Eye y turismo: muchísima gente de paso, así que los hurtos y el antisocial inflan las cifras más que en el barrio residencial.",
  "bayswater": "Queensway, Paddington (estación y hospital St Mary's) y mucho turista: hurtos a personas y delitos en tiendas; el interior residencial es bastante más tranquilo.",
 }
 AREA_KM2 = math.pi * 1.609 ** 2
