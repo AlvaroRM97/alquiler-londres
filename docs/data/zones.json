@@ -64,5 +64,35 @@
   "name": "Borough",
   "note": "Junto a London Bridge",
   "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E87387&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "clapham-common",
+  "name": "Clapham Common",
+  "note": "Northern line directa a Embankment",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85283&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+ },
+ {
+  "id": "clapham-north",
+  "name": "Clapham North",
+  "note": "Radio 0,5 millas; Northern line directa",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=STATION%5E2159&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0&radius=0.5"
+ },
+ {
+  "id": "maida-vale",
+  "name": "Maida Vale / St John's Wood",
+  "note": "Bakerloo (Maida Vale) y Jubilee (St John's Wood)",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85443&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0",
+  "extra_urls": [
+   "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E70360&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0"
+  ]
+ },
+ {
+  "id": "waterloo",
+  "name": "Waterloo / Southwark",
+  "note": "Jubilee, Bakerloo y Northern",
+  "url": "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=REGION%5E85216&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0",
+  "extra_urls": [
+   "https://www.rightmove.co.uk/property-to-rent/find.html?locationIdentifier=STATION%5E8498&maxBedrooms=1&maxPrice=2500&sortType=6&includeLetAgreed=false&index=0&radius=0.5"
+  ]
  }
 ]

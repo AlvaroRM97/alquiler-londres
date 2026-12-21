@@ -8,6 +8,15 @@
   "postcode": "E14 9DD",
   "v": 2
  },
+ "119104718": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7DE",
+  "v": 2
+ },
  "133086422": {
   "band": null,
   "band_src": null,
@@ -24,6 +33,24 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE11 4BQ",
+  "v": 2
+ },
+ "139312430": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HH",
+  "v": 2
+ },
+ "140727026": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1UB",
   "v": 2
  },
  "144480446": {
@@ -215,6 +242,15 @@
   "postcode": "E14 9HA",
   "v": 2
  },
+ "173455679": {
+  "band": null,
+  "band_src": null,
+  "borough": "Camden",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 0HQ",
+  "v": 2
+ },
  "173486456": {
   "band": "B",
   "band_src": "descripción",
@@ -222,6 +258,51 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE16 3ET",
+  "v": 2
+ },
+ "173579411": {
+  "band": "E",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7UN",
+  "v": 2
+ },
+ "173990963": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2ER",
+  "v": 2
+ },
+ "173991128": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2ER",
+  "v": 2
+ },
+ "174253172": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EW",
+  "v": 2
+ },
+ "174253196": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EW",
   "v": 2
  },
  "174752021": {
@@ -240,6 +321,15 @@
   "checked": "2026-12-13",
   "included": true,
   "postcode": "W6 9HH",
+  "v": 2
+ },
+ "51331570": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": true,
+  "postcode": "W9 2QR",
   "v": 2
  },
  "52673903": {
@@ -303,6 +393,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 2BF",
+  "v": 2
+ },
+ "89209140": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2PP",
   "v": 2
  },
  "89262417": {
@@ -377,6 +476,24 @@
   "postcode": "W2 3BX",
   "v": 2
  },
+ "91212447": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW6 5LD",
+  "v": 2
+ },
+ "91212456": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW6 5LD",
+  "v": 2
+ },
  "91297794": {
   "band": null,
   "band_src": null,
@@ -422,6 +539,24 @@
   "postcode": "W2 3DW",
   "v": 2
  },
+ "91635990": {
+  "band": "A",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3ED",
+  "v": 2
+ },
+ "91708842": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9RP",
+  "v": 2
+ },
  "91847469": {
   "band": null,
   "band_src": null,
@@ -447,6 +582,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW18 1GL",
+  "v": 2
+ },
+ "91976484": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
+  "v": 2
+ },
+ "91983699": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
   "v": 2
  },
  "92098413": {
@@ -485,6 +638,15 @@
   "postcode": "SE1 5RW",
   "v": 2
  },
+ "92245503": {
+  "band": null,
+  "band_src": null,
+  "borough": "Camden",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 0SN",
+  "v": 2
+ },
  "92320737": {
   "band": "C",
   "band_src": "descripción",
@@ -501,6 +663,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E5 8JA",
+  "v": 2
+ },
+ "92341071": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW8 3JX",
+  "v": 2
+ },
+ "92431935": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EU",
   "v": 2
  },
  "92453751": {
@@ -593,6 +773,24 @@
   "postcode": "E14 3SH",
   "v": 2
  },
+ "92768079": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3EY",
+  "v": 2
+ },
+ "92781972": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3EY",
+  "v": 2
+ },
  "92889174": {
   "band": null,
   "band_src": null,
@@ -600,6 +798,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 5SF",
+  "v": 2
+ },
+ "92894205": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3EY",
   "v": 2
  },
  "92956752": {
@@ -627,6 +834,15 @@
   "checked": "2026-12-21",
   "included": false,
   "postcode": "E14 9HL",
+  "v": 2
+ },
+ "93019356": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3EY",
   "v": 2
  },
  "93234690": {
@@ -710,6 +926,15 @@
   "postcode": "E14 3NL",
   "v": 2
  },
+ "93647709": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0PP",
+  "v": 2
+ },
  "93657720": {
   "band": null,
   "band_src": null,
@@ -744,6 +969,33 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 0BQ",
+  "v": 2
+ },
+ "93779295": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3TE",
+  "v": 2
+ },
+ "93845364": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3QF",
+  "v": 2
+ },
+ "93875877": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 0DG",
   "v": 2
  },
  "93886974": {
@@ -818,6 +1070,33 @@
   "postcode": "SE1 6EG",
   "v": 2
  },
+ "94037928": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
+ "94045770": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7PJ",
+  "v": 2
+ },
+ "94049922": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
  "94071324": {
   "band": null,
   "band_src": null,
@@ -863,6 +1142,15 @@
   "postcode": "E14 9LN",
   "v": 2
  },
+ "94196898": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2DD",
+  "v": 2
+ },
  "94199508": {
   "band": null,
   "band_src": null,
@@ -899,6 +1187,15 @@
   "postcode": "SW8 4UU",
   "v": 2
  },
+ "94214451": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 0RG",
+  "v": 2
+ },
  "94217001": {
   "band": null,
   "band_src": null,
@@ -933,6 +1230,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 3HA",
+  "v": 2
+ },
+ "94239729": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW2 5TN",
   "v": 2
  },
  "94245618": {
@@ -1070,6 +1376,51 @@
   "postcode": "W2 4JN",
   "v": 2
  },
+ "94389357": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BY",
+  "v": 2
+ },
+ "94392666": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 0JB",
+  "v": 2
+ },
+ "94393509": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3NW",
+  "v": 2
+ },
+ "94395732": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3RH",
+  "v": 2
+ },
+ "94410450": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1SF",
+  "v": 2
+ },
  "94431003": {
   "band": null,
   "band_src": null,
@@ -1124,6 +1475,15 @@
   "postcode": "E14 9JA",
   "v": 2
  },
+ "94458696": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW6 5HP",
+  "v": 2
+ },
  "94469193": {
   "band": null,
   "band_src": null,
@@ -1131,6 +1491,15 @@
   "checked": "2026-12-16",
   "included": false,
   "postcode": "SW11 8NL",
+  "v": 2
+ },
+ "94482492": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W2 1AD",
   "v": 2
  },
  "94490190": {
@@ -1194,6 +1563,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 3AN",
+  "v": 2
+ },
+ "94524609": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
   "v": 2
  },
  "94555419": {
@@ -1295,6 +1673,15 @@
   "postcode": "SE1 5RW",
   "v": 2
  },
+ "94632069": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
+  "v": 2
+ },
  "94641201": {
   "band": null,
   "band_src": null,
@@ -1358,6 +1745,15 @@
   "postcode": "SE1 3UW",
   "v": 2
  },
+ "94679322": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 8PL",
+  "v": 2
+ },
  "94718442": {
   "band": null,
   "band_src": null,
@@ -1403,6 +1799,24 @@
   "postcode": "SE11 4NR",
   "v": 2
  },
+ "94734024": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3RH",
+  "v": 2
+ },
+ "94734519": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW1 6XZ",
+  "v": 2
+ },
  "94753395": {
   "band": null,
   "band_src": null,
@@ -1410,6 +1824,15 @@
   "checked": "2026-12-19",
   "included": false,
   "postcode": "W2 4BG",
+  "v": 2
+ },
+ "94753464": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW1 6XU",
   "v": 2
  },
  "94758708": {
@@ -1455,6 +1878,33 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 2DW",
+  "v": 2
+ },
+ "94773360": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9DA",
+  "v": 2
+ },
+ "94774995": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 9DX",
+  "v": 2
+ },
+ "94779999": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 9NX",
   "v": 2
  },
  "94829265": {
@@ -1547,6 +1997,24 @@
   "postcode": "E8 2LT",
   "v": 2
  },
+ "94895997": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2QJ",
+  "v": 2
+ },
+ "94896171": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1QQ",
+  "v": 2
+ },
  "94903527": {
   "band": null,
   "band_src": null,
@@ -1581,6 +2049,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E5 8EE",
+  "v": 2
+ },
+ "94943655": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
   "v": 2
  },
  "94952679": {
@@ -1646,6 +2123,15 @@
   "postcode": "SE1 7HP",
   "v": 2
  },
+ "94998576": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HH",
+  "v": 2
+ },
  "94998912": {
   "band": null,
   "band_src": null,
@@ -1671,6 +2157,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9JG",
+  "v": 2
+ },
+ "95026005": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 9LE",
+  "v": 2
+ },
+ "95026464": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1RQ",
   "v": 2
  },
  "95028810": {
@@ -1790,6 +2294,15 @@
   "postcode": "SE1 3LJ",
   "v": 2
  },
+ "95102376": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
  "95103345": {
   "band": "B",
   "band_src": "descripción",
@@ -1851,6 +2364,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE11 5QY",
+  "v": 2
+ },
+ "95124198": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3DG",
   "v": 2
  },
  "95143668": {
@@ -2060,6 +2582,15 @@
   "postcode": "E22 2AB",
   "v": 2
  },
+ "95217297": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 8UE",
+  "v": 2
+ },
  "95243613": {
   "band": null,
   "band_src": null,
@@ -2150,6 +2681,15 @@
   "postcode": "SE1 4TL",
   "v": 2
  },
+ "95304225": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7FL",
+  "v": 2
+ },
  "95305479": {
   "band": null,
   "band_src": null,
@@ -2175,6 +2715,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "W2 4QN",
+  "v": 2
+ },
+ "95331195": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 9RU",
   "v": 2
  },
  "95338056": {
@@ -2276,6 +2825,33 @@
   "postcode": "NW8 9DS",
   "v": 2
  },
+ "95370387": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
+ "95370957": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
+ "95370987": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
+  "v": 2
+ },
  "95377128": {
   "band": null,
   "band_src": null,
@@ -2310,6 +2886,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SE16 7JR",
+  "v": 2
+ },
+ "95385735": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 8PX",
   "v": 2
  },
  "95385786": {
@@ -2373,6 +2958,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9DD",
+  "v": 2
+ },
+ "95396688": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW2 5TD",
   "v": 2
  },
  "95400186": {
@@ -2501,6 +3095,42 @@
   "postcode": "W6 7JE",
   "v": 2
  },
+ "95446446": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 8QB",
+  "v": 2
+ },
+ "95447316": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 8PU",
+  "v": 2
+ },
+ "95447541": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 8QB",
+  "v": 2
+ },
+ "95448300": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 8QB",
+  "v": 2
+ },
  "95448441": {
   "band": null,
   "band_src": null,
@@ -2508,6 +3138,24 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 0LF",
+  "v": 2
+ },
+ "95449128": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3RH",
+  "v": 2
+ },
+ "95449140": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3RH",
   "v": 2
  },
  "95452902": {
@@ -2526,6 +3174,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 3UE",
+  "v": 2
+ },
+ "95458503": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BE",
   "v": 2
  },
  "95468175": {
@@ -2553,6 +3210,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 3GX",
+  "v": 2
+ },
+ "95495208": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0QL",
   "v": 2
  },
  "95496084": {
@@ -2663,6 +3329,15 @@
   "postcode": "W2 4DR",
   "v": 2
  },
+ "95534142": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 0RB",
+  "v": 2
+ },
  "95534424": {
   "band": null,
   "band_src": null,
@@ -2697,6 +3372,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW8 2AY",
+  "v": 2
+ },
+ "95539632": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3RH",
   "v": 2
  },
  "95543349": {
@@ -2870,6 +3554,15 @@
   "postcode": "SW9 0LR",
   "v": 2
  },
+ "95583948": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 8NH",
+  "v": 2
+ },
  "95584665": {
   "band": null,
   "band_src": null,
@@ -2915,6 +3608,24 @@
   "postcode": "SE16 3TX",
   "v": 2
  },
+ "95604045": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0AF",
+  "v": 2
+ },
+ "95608272": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3SP",
+  "v": 2
+ },
  "95608677": {
   "band": null,
   "band_src": null,
@@ -2958,6 +3669,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 0BG",
+  "v": 2
+ },
+ "95626740": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BT",
+  "v": 2
+ },
+ "95627220": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 8BE",
   "v": 2
  },
  "95627364": {
@@ -3021,6 +3750,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 2LY",
+  "v": 2
+ },
+ "95641230": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3HF",
   "v": 2
  },
  "95645553": {
@@ -3185,6 +3923,15 @@
   "postcode": "E14 9DD",
   "v": 2
  },
+ "95673516": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3DY",
+  "v": 2
+ },
  "95682096": {
   "band": null,
   "band_src": null,
@@ -3192,6 +3939,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 2XP",
+  "v": 2
+ },
+ "95686560": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2DB",
   "v": 2
  },
  "95690514": {
@@ -3428,6 +4184,15 @@
   "postcode": "E14 9JL",
   "v": 2
  },
+ "95769699": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9JW",
+  "v": 2
+ },
  "95769957": {
   "band": null,
   "band_src": null,
@@ -3588,6 +4353,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "W6 7PA",
+  "v": 2
+ },
+ "95816181": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EG",
   "v": 2
  },
  "95816316": {
@@ -3923,6 +4697,15 @@
   "postcode": "W2 4RT",
   "v": 2
  },
+ "95891295": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0JT",
+  "v": 2
+ },
  "95899251": {
   "band": null,
   "band_src": null,
@@ -3950,6 +4733,24 @@
   "postcode": "W2 2BL",
   "v": 2
  },
+ "95914155": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HT",
+  "v": 2
+ },
+ "95914746": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 9DW",
+  "v": 2
+ },
  "95920377": {
   "band": null,
   "band_src": null,
@@ -3975,6 +4776,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 8NJ",
+  "v": 2
+ },
+ "95923551": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7BX",
   "v": 2
  },
  "95926146": {
@@ -4112,6 +4922,15 @@
   "postcode": "E14 9GL",
   "v": 2
  },
+ "95958669": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 8AD",
+  "v": 2
+ },
  "95960697": {
   "band": null,
   "band_src": null,
@@ -4202,6 +5021,15 @@
   "postcode": "SE1 4ND",
   "v": 2
  },
+ "95974185": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7TS",
+  "v": 2
+ },
  "95974215": {
   "band": null,
   "band_src": null,
@@ -4227,6 +5055,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE16 3ET",
+  "v": 2
+ },
+ "95983209": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 8BP",
   "v": 2
  },
  "95985126": {
@@ -4373,6 +5210,15 @@
   "postcode": "W6 8QZ",
   "v": 2
  },
+ "96000114": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2DZ",
+  "v": 2
+ },
  "96000495": {
   "band": null,
   "band_src": null,
@@ -4425,6 +5271,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE11 4NJ",
+  "v": 2
+ },
+ "96008259": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2QJ",
   "v": 2
  },
  "96008913": {
@@ -4488,6 +5343,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "W6 8NY",
+  "v": 2
+ },
+ "96017229": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7GD",
   "v": 2
  },
  "96022197": {
@@ -4697,6 +5561,15 @@
   "postcode": "W6 9HH",
   "v": 2
  },
+ "96067731": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7PJ",
+  "v": 2
+ },
  "96074151": {
   "band": "A",
   "band_src": "descripción",
@@ -4731,6 +5604,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9NA",
+  "v": 2
+ },
+ "96086070": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9RT",
   "v": 2
  },
  "96087804": {
@@ -4805,6 +5687,15 @@
   "postcode": "NW8 6LN",
   "v": 2
  },
+ "96093483": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 9DX",
+  "v": 2
+ },
  "96093648": {
   "band": null,
   "band_src": null,
@@ -4812,6 +5703,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 4DH",
+  "v": 2
+ },
+ "96093678": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EH",
   "v": 2
  },
  "96093813": {
@@ -4911,6 +5811,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9DG",
+  "v": 2
+ },
+ "96101085": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1DL",
+  "v": 2
+ },
+ "96101088": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1DL",
   "v": 2
  },
  "96102360": {
@@ -5111,6 +6029,15 @@
   "postcode": "E8 2DP",
   "v": 2
  },
+ "96140373": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7QN",
+  "v": 2
+ },
  "96142092": {
   "band": null,
   "band_src": null,
@@ -5147,6 +6074,24 @@
   "postcode": "SE1 4SQ",
   "v": 2
  },
+ "96146295": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7LQ",
+  "v": 2
+ },
+ "96147000": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BD",
+  "v": 2
+ },
  "96147303": {
   "band": null,
   "band_src": null,
@@ -5156,6 +6101,15 @@
   "postcode": "SW11 3QA",
   "v": 2
  },
+ "96147339": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7PJ",
+  "v": 2
+ },
  "96149136": {
   "band": null,
   "band_src": null,
@@ -5163,6 +6117,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "NW8 7EN",
+  "v": 2
+ },
+ "96149463": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3JP",
   "v": 2
  },
  "96152805": {
@@ -5228,6 +6191,15 @@
   "postcode": "W2 6HP",
   "v": 2
  },
+ "96162894": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7DE",
+  "v": 2
+ },
  "96165360": {
   "band": null,
   "band_src": null,
@@ -5235,6 +6207,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 5TA",
+  "v": 2
+ },
+ "96166632": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7PY",
   "v": 2
  },
  "96169179": {
@@ -5298,6 +6279,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 3JF",
+  "v": 2
+ },
+ "96178422": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HD",
   "v": 2
  },
  "96178611": {
@@ -5507,6 +6497,15 @@
   "postcode": "SE1 3SA",
   "v": 2
  },
+ "96201963": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3AH",
+  "v": 2
+ },
  "96202230": {
   "band": null,
   "band_src": null,
@@ -5644,6 +6643,24 @@
   "postcode": "W2 2QJ",
   "v": 2
  },
+ "96222066": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7LQ",
+  "v": 2
+ },
+ "96223221": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1PG",
+  "v": 2
+ },
  "96223743": {
   "band": null,
   "band_src": null,
@@ -5678,6 +6695,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9GL",
+  "v": 2
+ },
+ "96223947": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1SS",
   "v": 2
  },
  "96224229": {
@@ -5770,6 +6796,15 @@
   "postcode": "SE1 5YB",
   "v": 2
  },
+ "96239364": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0PE",
+  "v": 2
+ },
  "96239565": {
   "band": "D",
   "band_src": "descripción",
@@ -5777,6 +6812,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 3FY",
+  "v": 2
+ },
+ "96239739": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": true,
+  "postcode": "SW4 9AA",
   "v": 2
  },
  "96240378": {
@@ -5804,6 +6848,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "W2 6JA",
+  "v": 2
+ },
+ "96240939": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3NW",
   "v": 2
  },
  "96241353": {
@@ -6067,6 +7120,15 @@
   "postcode": "SW11 6LW",
   "v": 2
  },
+ "96277635": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW1 6XX",
+  "v": 2
+ },
  "96278055": {
   "band": "D",
   "band_src": "descripción",
@@ -6074,6 +7136,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SE16 7BW",
+  "v": 2
+ },
+ "96280977": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2DE",
   "v": 2
  },
  "96281583": {
@@ -6112,6 +7183,15 @@
   "postcode": "SW11 2EH",
   "v": 2
  },
+ "96286983": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
+  "v": 2
+ },
  "96287262": {
   "band": "D",
   "band_src": "descripción",
@@ -6119,6 +7199,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "W11 3EN",
+  "v": 2
+ },
+ "96288552": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BA",
   "v": 2
  },
  "96288651": {
@@ -6173,6 +7262,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE11 5QH",
+  "v": 2
+ },
+ "96295287": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7UT",
   "v": 2
  },
  "96295530": {
@@ -6254,6 +7352,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9TX",
+  "v": 2
+ },
+ "96306984": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7PJ",
   "v": 2
  },
  "96309219": {
@@ -6409,6 +7516,15 @@
   "postcode": "E14 9TG",
   "v": 2
  },
+ "96325092": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 0DD",
+  "v": 2
+ },
  "96325224": {
   "band": null,
   "band_src": null,
@@ -6416,6 +7532,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 3JZ",
+  "v": 2
+ },
+ "96326010": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3NZ",
   "v": 2
  },
  "96326628": {
@@ -6461,6 +7586,24 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9NR",
+  "v": 2
+ },
+ "96329085": {
+  "band": null,
+  "band_src": null,
+  "borough": "Brent",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW6 5AT",
+  "v": 2
+ },
+ "96330693": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3AA",
   "v": 2
  },
  "96330750": {
@@ -6560,6 +7703,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9RH",
+  "v": 2
+ },
+ "96339504": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BA",
   "v": 2
  },
  "96339870": {
@@ -6742,6 +7894,15 @@
   "postcode": "E8 2LZ",
   "v": 2
  },
+ "96354990": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7XA",
+  "v": 2
+ },
  "96356469": {
   "band": "C",
   "band_src": "descripción",
@@ -6776,6 +7937,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9ZJ",
+  "v": 2
+ },
+ "96358941": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6AX",
   "v": 2
  },
  "96359388": {
@@ -6949,6 +8119,15 @@
   "postcode": "SE17 1ET",
   "v": 2
  },
+ "96375549": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EH",
+  "v": 2
+ },
  "96376269": {
   "band": null,
   "band_src": null,
@@ -6974,6 +8153,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96382365": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EH",
   "v": 2
  },
  "96386961": {
@@ -7111,6 +8299,15 @@
   "postcode": "E14 9GD",
   "v": 2
  },
+ "96416835": {
+  "band": "A",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W2 1UZ",
+  "v": 2
+ },
  "96416880": {
   "band": null,
   "band_src": null,
@@ -7181,6 +8378,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "SE1 6EJ",
+  "v": 2
+ },
+ "96427683": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3HY",
   "v": 2
  },
  "96429111": {
@@ -7318,6 +8524,15 @@
   "postcode": "SW8 2EN",
   "v": 2
  },
+ "96437265": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0DW",
+  "v": 2
+ },
  "96437583": {
   "band": "C",
   "band_src": "descripción",
@@ -7325,6 +8540,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "W6 8DB",
+  "v": 2
+ },
+ "96438210": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1PF",
   "v": 2
  },
  "96438942": {
@@ -7570,6 +8794,15 @@
   "postcode": "E14 9UZ",
   "v": 2
  },
+ "96454578": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": true,
+  "postcode": "SW4 9AA",
+  "v": 2
+ },
  "96454866": {
   "band": null,
   "band_src": null,
@@ -7577,6 +8810,15 @@
   "checked": "2026-12-14",
   "included": false,
   "postcode": "E14 9QD",
+  "v": 2
+ },
+ "96456324": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6BE",
   "v": 2
  },
  "96456747": {
@@ -7669,6 +8911,15 @@
   "postcode": "W6 0TT",
   "v": 2
  },
+ "96476676": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 9HJ",
+  "v": 2
+ },
  "96477264": {
   "band": null,
   "band_src": null,
@@ -7739,6 +8990,24 @@
   "checked": "2026-12-15",
   "included": false,
   "postcode": "SW11 2AZ",
+  "v": 2
+ },
+ "96482406": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW1 6XU",
+  "v": 2
+ },
+ "96483801": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9UT",
   "v": 2
  },
  "96484317": {
@@ -7820,6 +9089,15 @@
   "checked": "2026-12-15",
   "included": false,
   "postcode": "SW8 1XX",
+  "v": 2
+ },
+ "96488553": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1RJ",
   "v": 2
  },
  "96490113": {
@@ -7993,6 +9271,15 @@
   "postcode": "W6 7DL",
   "v": 2
  },
+ "96503634": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 9HJ",
+  "v": 2
+ },
  "96503988": {
   "band": null,
   "band_src": null,
@@ -8063,6 +9350,15 @@
   "checked": "2026-12-16",
   "included": false,
   "postcode": "W2 6EG",
+  "v": 2
+ },
+ "96512967": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0AN",
   "v": 2
  },
  "96514200": {
@@ -8281,6 +9577,15 @@
   "postcode": "E14 0WS",
   "v": 2
  },
+ "96529551": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W2 1ED",
+  "v": 2
+ },
  "96530094": {
   "band": null,
   "band_src": null,
@@ -8288,6 +9593,51 @@
   "checked": "2026-12-16",
   "included": false,
   "postcode": "W1H 5AS",
+  "v": 2
+ },
+ "96530661": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1PF",
+  "v": 2
+ },
+ "96530733": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 9HJ",
+  "v": 2
+ },
+ "96531684": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 6DX",
+  "v": 2
+ },
+ "96533343": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7JD",
+  "v": 2
+ },
+ "96534549": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 7RS",
   "v": 2
  },
  "96535599": {
@@ -8362,6 +9712,15 @@
   "postcode": "W6 7DL",
   "v": 2
  },
+ "96541824": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 0LH",
+  "v": 2
+ },
  "96542379": {
   "band": null,
   "band_src": null,
@@ -8387,6 +9746,15 @@
   "checked": "2026-12-17",
   "included": false,
   "postcode": "SW11 3ST",
+  "v": 2
+ },
+ "96543717": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW4 9LA",
   "v": 2
  },
  "96545544": {
@@ -8425,6 +9793,15 @@
   "postcode": "SW11 1YD",
   "v": 2
  },
+ "96548736": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "NW8 8LR",
+  "v": 2
+ },
  "96549231": {
   "band": null,
   "band_src": null,
@@ -8450,6 +9827,15 @@
   "checked": "2026-12-17",
   "included": false,
   "postcode": "E14 3TS",
+  "v": 2
+ },
+ "96552924": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2EG",
   "v": 2
  },
  "96553626": {
@@ -8542,6 +9928,15 @@
   "postcode": "E14 3RP",
   "v": 2
  },
+ "96562923": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W2 1UZ",
+  "v": 2
+ },
  "96563007": {
   "band": null,
   "band_src": null,
@@ -8630,6 +10025,15 @@
   "checked": "2026-12-17",
   "included": false,
   "postcode": "SE11 4NJ",
+  "v": 2
+ },
+ "96571863": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": true,
+  "postcode": "W9 2BE",
   "v": 2
  },
  "96571956": {
@@ -8776,6 +10180,24 @@
   "postcode": "E14 8NY",
   "v": 2
  },
+ "96582726": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BA",
+  "v": 2
+ },
+ "96582747": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2BA",
+  "v": 2
+ },
  "96583005": {
   "band": null,
   "band_src": null,
@@ -8830,6 +10252,15 @@
   "postcode": "W2 1HH",
   "v": 2
  },
+ "96589041": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW9 9BU",
+  "v": 2
+ },
  "96592293": {
   "band": null,
   "band_src": null,
@@ -8875,6 +10306,15 @@
   "postcode": "E14 9GW",
   "v": 2
  },
+ "96594024": {
+  "band": "E",
+  "band_src": "descripción",
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 3EJ",
+  "v": 2
+ },
  "96595209": {
   "band": null,
   "band_src": null,
@@ -8909,6 +10349,15 @@
   "checked": "2026-12-18",
   "included": false,
   "postcode": "E14 9ZJ",
+  "v": 2
+ },
+ "96595578": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE1 7PJ",
   "v": 2
  },
  "96596766": {
@@ -9091,6 +10540,15 @@
   "postcode": "W6 7DL",
   "v": 2
  },
+ "96613224": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 1RJ",
+  "v": 2
+ },
  "96613299": {
   "band": null,
   "band_src": null,
@@ -9271,6 +10729,24 @@
   "postcode": "E14 9AH",
   "v": 2
  },
+ "96631254": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W10 4RE",
+  "v": 2
+ },
+ "96631257": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W10 4RE",
+  "v": 2
+ },
  "96631974": {
   "band": "C",
   "band_src": "descripción",
@@ -9332,6 +10808,15 @@
   "checked": "2026-12-21",
   "included": false,
   "postcode": "E14 3BE",
+  "v": 2
+ },
+ "96635457": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2DQ",
   "v": 2
  },
  "96637125": {
@@ -9415,6 +10900,15 @@
   "postcode": "E8 4AA",
   "v": 2
  },
+ "96638955": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW12 9PB",
+  "v": 2
+ },
  "96639039": {
   "band": null,
   "band_src": null,
@@ -9449,6 +10943,15 @@
   "checked": "2026-12-21",
   "included": false,
   "postcode": "E14 9TG",
+  "v": 2
+ },
+ "96644562": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W9 2HE",
   "v": 2
  },
  "96645567": {
