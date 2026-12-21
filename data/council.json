@@ -9450,5 +9450,77 @@
   "included": false,
   "postcode": "E14 9TG",
   "v": 2
+ },
+ "96645567": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W6 8EL",
+  "v": 2
+ },
+ "96645687": {
+  "band": "E",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SW11 3LF",
+  "v": 2
+ },
+ "96645825": {
+  "band": "C",
+  "band_src": "descripción",
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W6 7HJ",
+  "v": 2
+ },
+ "96645933": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "SE17 1FR",
+  "v": 2
+ },
+ "96646062": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96646065": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96646071": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96646086": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-21",
+  "included": false,
+  "postcode": "E8 1AR",
+  "v": 2
  }
 }

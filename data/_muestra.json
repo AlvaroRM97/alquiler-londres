@@ -1,27 +1,27 @@
 [
  {
-  "addedOrReduced": "Added on 07/12/2026",
+  "addedOrReduced": "Reduced on 04/12/2026",
   "auction": false,
   "bathrooms": 1,
-  "bedrooms": 0,
+  "bedrooms": 1,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96201786",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=92532807",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "Cluttons, Tower Bridge - Lettings",
-   "branchId": 57118,
-   "branchLandingPageUrl": "/estate-agents/agent/Cluttons/Tower-Bridge---Lettings-57118.html",
-   "branchName": "Tower Bridge - Lettings",
-   "brandPlusLogoURI": "/partner-logo/7054522-LOGO-1765976950.png",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/7054522-LOGO-1765976950.png",
-   "brandTradingName": "Cluttons",
+   "branchDisplayName": "Accommodation.co.uk, covering National",
+   "branchId": 78006,
+   "branchLandingPageUrl": "/estate-agents/agent/Accommodationcouk/covering-National-78006.html",
+   "branchName": "covering National",
+   "brandPlusLogoURI": "/partner-logo/22510608-PRODUCTS_LOGO-1766055909.png",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/22510608-PRODUCTS_LOGO-1766055909.png",
+   "brandTradingName": "Accommodation.co.uk",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3834 8632",
+   "contactTelephone": "03300 533848",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -33,13 +33,13 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": "#00afda",
+   "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-03-26T16:51:19Z"
+   "updateDate": "2026-12-17T17:20:03Z"
   },
   "development": false,
-  "displayAddress": "Kipling Street, London SE1",
+  "displayAddress": "One Bedroom Serviced Apartment with Separate Living Room, London Bridge, SE1",
   "displaySize": "",
   "displayStatus": "",
   "distance": null,
@@ -49,158 +49,208 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": true,
   "feesApply": true,
-  "feesApplyText": "Permitted payments and tenant protection information\nPermitted payments \nFor properties in England, the Tenant Fees Act 2019 means that in addition to rent, lettings agents can only charge tenants (or anyone acting on the tenant's behalf) the following permitted payments: \n-\tHolding deposits (a maximum of 1 week's rent);\n-\tDeposits (a maximum deposit of 5 weeks' rent for annual rent below £50,000, or 6 weeks' rent for annual rental of £50,000 and above);\n-\tPayments to change a tenancy agreement eg. change of sharer (capped at £50 or, if higher, any reasonable costs);\n-\tPayments associated with early termination of a tenancy (capped at the landlord's loss or the agent's reasonably incurred costs);\n-\tUtilities, communication services (eg. telephone, broadband), TV licence and council tax;\n-\tInterest payments for the late payment of rent (up to 3% above Bank of England's annual percentage rate);\n-\tReasonable costs for replacement of lost keys or other security devices;\n-\tContractual damages in the event of the tenant's default of a tenancy agreement; and\n-\tAny other permitted payments under the Tenant Fees Act 2019.\n \nFor properties in Wales, the Renting Homes (Fees etc.) (Wales) Bill , once enacted, means that in addition to rent, lettings agents can only charge tenants (or anyone acting on the tenant's behalf) the following permitted payments: \n-\tHolding deposits (a maximum of 1 week's rent);\n-\tDeposits;\n-\tUtilities, communication services (eg. telephone, broadband), TV licence and council tax;\n-\tPayments for the late payment of rent;\n-\tA breach of a term of the contract;\n-\tAny other permitted payments under the Renting Homes (Fees etc.) (Wales) Bill and regulations once enacted.\n\nTenant protection \n-\tCluttons is a member of Ombudsman Services: inclusive of VAT Property redress scheme for dealing with complaints. \n-\tCluttons LLP is a firm regulated by the Royal Institution of Chartered Surveyors (RICS) and our annual regulatory review fee covers the Clients  Money Protection Scheme\n",
-  "firstVisibleDate": "2026-12-07T12:04:28Z",
-  "formattedBranchName": " by Cluttons, Tower Bridge - Lettings",
+  "feesApplyText": null,
+  "firstVisibleDate": "2026-08-28T23:22:36Z",
+  "formattedBranchName": " by Accommodation.co.uk, covering National",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "Featured Property",
   "hidden": false,
-  "id": 96201786,
+  "id": 92532807,
   "images": [
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4_max_476x317.jpeg",
-    "url": "property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070_max_476x317.jpeg",
+    "url": "property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/96b697195/96201786/96b6971950c9f4f82397d2c9d30453b5_max_476x317.jpeg",
-    "url": "property-photo/96b697195/96201786/96b6971950c9f4f82397d2c9d30453b5.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6791702e/92532807/a6791702e50e8cadd2db53c01d99e5b2_max_476x317.jpeg",
+    "url": "property-photo/a6791702e/92532807/a6791702e50e8cadd2db53c01d99e5b2.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2b89d98c7/96201786/2b89d98c735410cad7c97a5c933891a5_max_476x317.jpeg",
-    "url": "property-photo/2b89d98c7/96201786/2b89d98c735410cad7c97a5c933891a5.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cb9f9ad5c/92532807/cb9f9ad5c2b0f7571823cfe6efc1633d_max_476x317.jpeg",
+    "url": "property-photo/cb9f9ad5c/92532807/cb9f9ad5c2b0f7571823cfe6efc1633d.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/49bd9932d/96201786/49bd9932db480f83b64f687efe0eeb28_max_476x317.jpeg",
-    "url": "property-photo/49bd9932d/96201786/49bd9932db480f83b64f687efe0eeb28.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/31019a745/92532807/31019a74538a0b33b9ad604a69481ec7_max_476x317.jpeg",
+    "url": "property-photo/31019a745/92532807/31019a74538a0b33b9ad604a69481ec7.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0763774e2/96201786/0763774e294582e9956237db7e7140f4_max_476x317.jpeg",
-    "url": "property-photo/0763774e2/96201786/0763774e294582e9956237db7e7140f4.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/64eb671b4/92532807/64eb671b49821c67c20a2fe8b475cd68_max_476x317.jpeg",
+    "url": "property-photo/64eb671b4/92532807/64eb671b49821c67c20a2fe8b475cd68.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ab8939829/96201786/ab893982977910bf61d162fcfb9a43cb_max_476x317.jpeg",
-    "url": "property-photo/ab8939829/96201786/ab893982977910bf61d162fcfb9a43cb.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4d71ceb2/92532807/c4d71ceb2b18fe0aae05e912c74a315d_max_476x317.jpeg",
+    "url": "property-photo/c4d71ceb2/92532807/c4d71ceb2b18fe0aae05e912c74a315d.jpeg"
    },
    {
-    "caption": "Sarah Swift House...",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f24bdc2f3/96201786/f24bdc2f330f59ff12429078efd92014_max_476x317.jpeg",
-    "url": "property-photo/f24bdc2f3/96201786/f24bdc2f330f59ff12429078efd92014.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a48e9fa49/92532807/a48e9fa4939e900aae90a79e705a33bf_max_476x317.jpeg",
+    "url": "property-photo/a48e9fa49/92532807/a48e9fa4939e900aae90a79e705a33bf.jpeg"
+   },
+   {
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/585192dc6/92532807/585192dc68d65d31954109115015d6c6_max_476x317.jpeg",
+    "url": "property-photo/585192dc6/92532807/585192dc68d65d31954109115015d6c6.jpeg"
+   },
+   {
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bac7f70e0/92532807/bac7f70e03477b420709d2ad1c869c17_max_476x317.jpeg",
+    "url": "property-photo/bac7f70e0/92532807/bac7f70e03477b420709d2ad1c869c17.jpeg"
    }
   ],
   "isRecent": false,
   "keyFeatures": [
    {
-    "description": "Lovely studio",
-    "htmlDescription": "Lovely studio",
+    "description": "Fully furnished one bedroom apartment with a separate living room",
+    "htmlDescription": "Fully furnished one bedroom apartment with a separate living room",
     "order": 1
    },
    {
-    "description": "First floor",
-    "htmlDescription": "First floor",
+    "description": "26 sqm / 280 sq ft",
+    "htmlDescription": "26 sqm / 280 sq ft",
     "order": 2
    },
    {
-    "description": "Good light",
-    "htmlDescription": "Good light",
+    "description": "Air-conditioned",
+    "htmlDescription": "Air-conditioned",
     "order": 3
    },
    {
-    "description": "Superb location",
-    "htmlDescription": "Superb location",
+    "description": "Double bed plus sofa bed - sleeps up to 3",
+    "htmlDescription": "Double bed plus sofa bed - sleeps up to 3",
     "order": 4
+   },
+   {
+    "description": "Full kitchen - oven, hob, microwave, dishwasher and fridge",
+    "htmlDescription": "Full kitchen - oven, hob, microwave, dishwasher and fridge",
+    "order": 5
+   },
+   {
+    "description": "Soundproof floor-to-ceiling windows that open",
+    "htmlDescription": "Soundproof floor-to-ceiling windows that open",
+    "order": 6
+   },
+   {
+    "description": "Bills included: electricity, water, heating, Wi-Fi and council tax",
+    "htmlDescription": "Bills included: electricity, water, heating, Wi-Fi and council tax",
+    "order": 7
+   },
+   {
+    "description": "24-hour residents' gym and free on-site laundry room",
+    "htmlDescription": "24-hour residents' gym and free on-site laundry room",
+    "order": 8
+   },
+   {
+    "description": "24-hour reception, residents' lounge and lift access",
+    "htmlDescription": "24-hour reception, residents' lounge and lift access",
+    "order": 9
+   },
+   {
+    "description": "Available now - 2 units of this type",
+    "htmlDescription": "Available now - 2 units of this type",
+    "order": 10
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2026-12-21T00:00:00Z",
+  "letAvailableDate": "2026-12-04T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-07T12:10:11Z",
-   "listingUpdateReason": "new"
+   "listingUpdateDate": "2026-12-04T19:16:25Z",
+   "listingUpdateReason": "price_reduced"
   },
   "location": {
-   "latitude": 51.50154,
-   "longitude": -0.08768
+   "latitude": 51.498736,
+   "longitude": -0.084238
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
-  "numberOfFloorplans": 1,
-  "numberOfImages": 7,
+  "numberOfFloorplans": 0,
+  "numberOfImages": 9,
   "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
-  "premiumListing": false,
+  "premiumListing": true,
   "price": {
-   "amount": 1450,
+   "amount": 2000,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£1.5k",
-     "displayPrice": "£1,450 pcm",
+     "abbreviatedPrice": "£2k",
+     "displayPrice": "£2,000 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£1.5k",
-     "displayPrice": "£335 pw",
+     "abbreviatedPrice": "£2k",
+     "displayPrice": "£462 pw",
      "displayPriceQualifier": ""
     }
    ],
    "frequency": "monthly"
   },
   "productLabel": {
-   "productLabelText": null,
+   "productLabelText": "Premium Listing",
    "spotlightLabel": false
   },
   "propertyImages": {
    "images": [
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4_max_476x317.jpeg",
-     "url": "property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070_max_476x317.jpeg",
+     "url": "property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/96b697195/96201786/96b6971950c9f4f82397d2c9d30453b5_max_476x317.jpeg",
-     "url": "property-photo/96b697195/96201786/96b6971950c9f4f82397d2c9d30453b5.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a6791702e/92532807/a6791702e50e8cadd2db53c01d99e5b2_max_476x317.jpeg",
+     "url": "property-photo/a6791702e/92532807/a6791702e50e8cadd2db53c01d99e5b2.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2b89d98c7/96201786/2b89d98c735410cad7c97a5c933891a5_max_476x317.jpeg",
-     "url": "property-photo/2b89d98c7/96201786/2b89d98c735410cad7c97a5c933891a5.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/cb9f9ad5c/92532807/cb9f9ad5c2b0f7571823cfe6efc1633d_max_476x317.jpeg",
+     "url": "property-photo/cb9f9ad5c/92532807/cb9f9ad5c2b0f7571823cfe6efc1633d.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/49bd9932d/96201786/49bd9932db480f83b64f687efe0eeb28_max_476x317.jpeg",
-     "url": "property-photo/49bd9932d/96201786/49bd9932db480f83b64f687efe0eeb28.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/31019a745/92532807/31019a74538a0b33b9ad604a69481ec7_max_476x317.jpeg",
+     "url": "property-photo/31019a745/92532807/31019a74538a0b33b9ad604a69481ec7.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/0763774e2/96201786/0763774e294582e9956237db7e7140f4_max_476x317.jpeg",
-     "url": "property-photo/0763774e2/96201786/0763774e294582e9956237db7e7140f4.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/64eb671b4/92532807/64eb671b49821c67c20a2fe8b475cd68_max_476x317.jpeg",
+     "url": "property-photo/64eb671b4/92532807/64eb671b49821c67c20a2fe8b475cd68.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ab8939829/96201786/ab893982977910bf61d162fcfb9a43cb_max_476x317.jpeg",
-     "url": "property-photo/ab8939829/96201786/ab893982977910bf61d162fcfb9a43cb.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c4d71ceb2/92532807/c4d71ceb2b18fe0aae05e912c74a315d_max_476x317.jpeg",
+     "url": "property-photo/c4d71ceb2/92532807/c4d71ceb2b18fe0aae05e912c74a315d.jpeg"
     },
     {
-     "caption": "Sarah Swift House...",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f24bdc2f3/96201786/f24bdc2f330f59ff12429078efd92014_max_476x317.jpeg",
-     "url": "property-photo/f24bdc2f3/96201786/f24bdc2f330f59ff12429078efd92014.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/a48e9fa49/92532807/a48e9fa4939e900aae90a79e705a33bf_max_476x317.jpeg",
+     "url": "property-photo/a48e9fa49/92532807/a48e9fa4939e900aae90a79e705a33bf.jpeg"
+    },
+    {
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/585192dc6/92532807/585192dc68d65d31954109115015d6c6_max_476x317.jpeg",
+     "url": "property-photo/585192dc6/92532807/585192dc68d65d31954109115015d6c6.jpeg"
+    },
+    {
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/bac7f70e0/92532807/bac7f70e03477b420709d2ad1c869c17_max_476x317.jpeg",
+     "url": "property-photo/bac7f70e0/92532807/bac7f70e03477b420709d2ad1c869c17.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/1011fedb6/96201786/1011fedb6cd241c05e0297da51aa77f4_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/2ded96594/92532807/2ded965949d2856d868d91417c871070_max_296x197.jpeg"
   },
   "propertySubType": "Apartment",
-  "propertyTypeFullDescription": "Studio apartment",
-  "propertyUrl": "/properties/96201786#/?channel=RES_LET",
+  "propertyTypeFullDescription": "1 bedroom apartment",
+  "propertyUrl": "/properties/92532807#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -209,39 +259,39 @@
   "streetView": {
    "showStreetView": true
   },
-  "students": false,
-  "summary": "Bright studio apartment in a superb location close to Bermondsey Street and London Bridge.",
+  "students": true,
+  "summary": "A fully furnished, air-conditioned one bedroom apartment on Long Lane in London Bridge, ready to move into now. 26 sqm - 280 sq ft - with a genuinely separate living room as well as a dining area, and a privacy wall between the living space and the bed. The windows are floor-to-ceiling, soundpro...",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-14T03:34:40Z"
+  "updateDate": "2026-12-21T05:32:23Z"
  },
  {
-  "addedOrReduced": "Reduced on 12/12/2026",
+  "addedOrReduced": "Reduced today",
   "auction": false,
   "bathrooms": 1,
   "bedrooms": 1,
   "channel": "RENT",
   "commercial": false,
   "commercialSearchProminenceSelected": false,
-  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96252786",
+  "contactUrl": "/property-to-rent/contactBranch.html?propertyId=96138696",
   "countryCode": "GB",
   "customer": {
-   "branchDisplayName": "Stirling Ackroyd Lettings, Bermondsey",
-   "branchId": 246848,
-   "branchLandingPageUrl": "/estate-agents/agent/Stirling-Ackroyd-Lettings/Bermondsey-246848.html",
-   "branchName": "Bermondsey",
-   "brandPlusLogoURI": "/partner-logo/27923423-PRODUCTS_LOGO-1766067410.jpeg",
-   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/27923423-PRODUCTS_LOGO-1766067410.jpeg",
-   "brandTradingName": "Stirling Ackroyd Lettings",
+   "branchDisplayName": "Garrett Whitelock, London Bridge",
+   "branchId": 105305,
+   "branchLandingPageUrl": "/estate-agents/agent/Garrett-Whitelock/London-Bridge-105305.html",
+   "branchName": "London Bridge",
+   "brandPlusLogoURI": "/partner-logo/13148129-LOGO-1765964671.jpeg",
+   "brandPlusLogoUrl": "https://media.rightmove.co.uk:443/partner-logo/13148129-LOGO-1765964671.jpeg",
+   "brandTradingName": "Garrett Whitelock",
    "buildToRent": false,
    "buildToRentBenefits": [],
    "buildToRentListing": false,
    "commercial": false,
-   "contactTelephone": "020 3866 9307",
+   "contactTelephone": "020 3835 6341",
    "development": false,
    "developmentContent": null,
    "enhancedListing": false,
@@ -253,14 +303,14 @@
     "LARGER_LISTING",
     "MAP"
    ],
-   "primaryBrandColour": "#1e2245",
+   "primaryBrandColour": null,
    "showOnMap": true,
    "showReducedProperties": true,
-   "updateDate": "2026-08-03T08:03:53Z"
+   "updateDate": "2026-06-19T12:41:37Z"
   },
   "development": false,
-  "displayAddress": "Empire Square South, Empire Square, London, SE1",
-  "displaySize": "558 sq. ft.",
+  "displayAddress": "City Walk, London Bridge",
+  "displaySize": "",
   "displayStatus": "",
   "distance": null,
   "enhancedListing": false,
@@ -269,134 +319,109 @@
   "enquiryCalledTimestamp": null,
   "featuredProperty": false,
   "feesApply": true,
-  "feesApplyText": "We are a member of Propertymark (which includes their Client Money Protection Scheme) and The Property Ombudsman. The information given below is provided to ensure you are fully informed of any fees and costs involved in renting a property. All fees & charges are shown inc VAT.<br /><br /> <b><u>Holding deposit (per tenancy):</u></b> <br /><br />One week s rent. Please Note: This will be withheld if any relevant person (including any guarantor(s)) withdraw from the tenancy, fail a Right-to-Rent check, provide materially significant false or misleading information, or fail to sign their tenancy agreement (and / or Deed of Guarantee) within 15 calendar days (or other Deadline for Agreement as mutually agreed in writing).<br /><br /> Security Deposit (per tenancy, Rent of less than £50,000 per year):Five weeks  rent. This covers damage or defaults on the part of the tenant during the tenancy.<br /><br /> Security Deposit (per tenancy, Rent of £50,000 or over per year):Six weeks  rent. This covers damages or defaults on the part of the tenant during the tenancy.<br /><br /> <b><u>Unpaid Rent:</u></b> <br /><br />\rInterest at 3% above the Bank of England Base Rate from Rent Due Date until paid in order to pursue non-payment of rent. Please note: This will not be levied until the rent is more than 14 days in arrears.<br /><br /> <b><u>Lost Key(s) or other Security Device(s):</u></b> <br /><br /> Tenants are liable for the actual cost of replacing any lost key(s) or other security device(s). If the loss results in locks needing to be changed, the actual costs of a locksmith, new lock and replacement keys for the tenant, landlord and any other persons requiring keys will be charged to the tenant.<br /><br /> <b><u>Variation of Contract (Tenant s Request):</u></b> <br /><br /> £50 (inc VAT) per agreed variation. To cover the costs associated with taking landlord s instructions as well as the preparation and execution of new legal documents.<br /><br /> <b><u>Change of sharer (Tenant s Request):</u></b> <br /><br />\r£50 (inc VAT) per replacement tenant or any reasonable costs incurred if higher. To cover the costs associated with taking landlord s instructions, new tenant referencing and Right-to-Rent checks, deposit registration as well as the preparation and execution.<br /><br /> <b><u>Early Termination (Tenant s Request):</u></b> <br /><br />Should the tenant wish to leave their contract early, they shall be liable to the landlord s costs in re-letting the property as well as all rent due under the tenancy until the start date of the replacement tenancy. These costs will be no more than the maximum amount of rent outstanding on the tenancy <br /><br /> <b><u>No Deposit Option:</u></b> <br /><br />\rOur No Deposit Option (NDO) is part of the Residency membership. With this option the tenant can pay the monthly membership fee and not need to have the traditional deposit amount tied up for the duration of the tenancy. The tenant will still be liable for any damages at the end of the tenancy. <br /><br />",
-  "firstVisibleDate": "2026-12-08T12:51:33Z",
-  "formattedBranchName": " by Stirling Ackroyd Lettings, Bermondsey",
+  "feesApplyText": null,
+  "firstVisibleDate": "2026-12-07T09:53:08Z",
+  "formattedBranchName": " by Garrett Whitelock, London Bridge",
   "formattedDistance": "",
   "hasBrandPlus": true,
   "heading": "",
   "hidden": false,
-  "id": 96252786,
+  "id": 96138696,
   "images": [
    {
-    "caption": "Reception/Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe_max_476x317.jpeg",
-    "url": "property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343_max_476x317.jpeg",
+    "url": "property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343.jpeg"
    },
    {
-    "caption": "Reception/Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4c87507e9/96252786/4c87507e90484fd0aa48ef66238fbf35_max_476x317.jpeg",
-    "url": "property-photo/4c87507e9/96252786/4c87507e90484fd0aa48ef66238fbf35.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3d878ef6c/96138696/3d878ef6cdbb302e948d2373ed28decd_max_476x317.jpeg",
+    "url": "property-photo/3d878ef6c/96138696/3d878ef6cdbb302e948d2373ed28decd.jpeg"
    },
    {
-    "caption": "Bathroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c74dfd947/96252786/c74dfd94716ebc15328a663e04abb5fd_max_476x317.jpeg",
-    "url": "property-photo/c74dfd947/96252786/c74dfd94716ebc15328a663e04abb5fd.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97ed42e94/96138696/97ed42e94003430891b318cfc6a065a1_max_476x317.jpeg",
+    "url": "property-photo/97ed42e94/96138696/97ed42e94003430891b318cfc6a065a1.jpeg"
    },
    {
-    "caption": "Bedroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f31a01156/96252786/f31a01156f9a90b5cb3e12e55122c994_max_476x317.jpeg",
-    "url": "property-photo/f31a01156/96252786/f31a01156f9a90b5cb3e12e55122c994.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abcf03d07/96138696/abcf03d0725f3825c8223a2929cb9ee7_max_476x317.jpeg",
+    "url": "property-photo/abcf03d07/96138696/abcf03d0725f3825c8223a2929cb9ee7.jpeg"
    },
    {
-    "caption": "Bedroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/905647788/96252786/905647788cf0c867b5883f17f407141f_max_476x317.jpeg",
-    "url": "property-photo/905647788/96252786/905647788cf0c867b5883f17f407141f.jpeg"
-   },
-   {
-    "caption": "Bathroom/Bedroom",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e89c71fd2/96252786/e89c71fd25348a782bbf42d0ded56da5_max_476x317.jpeg",
-    "url": "property-photo/e89c71fd2/96252786/e89c71fd25348a782bbf42d0ded56da5.jpeg"
-   },
-   {
-    "caption": "Reception/Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba31467ce/96252786/ba31467ce342a81232cb832fa6f7ec51_max_476x317.jpeg",
-    "url": "property-photo/ba31467ce/96252786/ba31467ce342a81232cb832fa6f7ec51.jpeg"
-   },
-   {
-    "caption": "Reception/Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c5fe290d/96252786/7c5fe290dc304ee83cf5416ab893d84c_max_476x317.jpeg",
-    "url": "property-photo/7c5fe290d/96252786/7c5fe290dc304ee83cf5416ab893d84c.jpeg"
-   },
-   {
-    "caption": "Reception/Kitchen",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f12c804dc/96252786/f12c804dc09162696b477fe74f6cec3e_max_476x317.jpeg",
-    "url": "property-photo/f12c804dc/96252786/f12c804dc09162696b477fe74f6cec3e.jpeg"
-   },
-   {
-    "caption": "Exterior",
-    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f51a0caee/96252786/f51a0caee1e73885066d5bb6cd9c0dc1_max_476x317.jpeg",
-    "url": "property-photo/f51a0caee/96252786/f51a0caee1e73885066d5bb6cd9c0dc1.jpeg"
+    "caption": null,
+    "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ddeef9fc1/96138696/ddeef9fc1d852df9f4cb725bafe5ed21_max_476x317.jpeg",
+    "url": "property-photo/ddeef9fc1/96138696/ddeef9fc1d852df9f4cb725bafe5ed21.jpeg"
    }
   ],
-  "isRecent": false,
+  "isRecent": true,
   "keyFeatures": [
    {
-    "description": "One Bedroom",
-    "htmlDescription": "One Bedroom",
+    "description": "Modern one bedroom",
+    "htmlDescription": "Modern one bedroom",
     "order": 1
    },
    {
-    "description": "Furnished",
-    "htmlDescription": "Furnished",
+    "description": "High Specification",
+    "htmlDescription": "High Specification",
     "order": 2
    },
    {
-    "description": "Lift Access",
-    "htmlDescription": "Lift Access",
+    "description": "Close to Bermondsey Street",
+    "htmlDescription": "Close to Bermondsey Street",
     "order": 3
    },
    {
-    "description": "On Site Porters",
-    "htmlDescription": "On Site Porters",
+    "description": "Quiet yet convenient location",
+    "htmlDescription": "Quiet yet convenient location",
     "order": 4
    },
    {
-    "description": "Close To Transport",
-    "htmlDescription": "Close To Transport",
+    "description": "Available early February",
+    "htmlDescription": "Available early February",
     "order": 5
    },
    {
-    "description": "One Bathroom",
-    "htmlDescription": "One Bathroom",
+    "description": "Car Parking",
+    "htmlDescription": "Car Parking",
     "order": 6
    }
   ],
   "keywordMatchType": "no_keyword",
   "keywords": [],
-  "letAvailableDate": "2026-12-18T00:00:00Z",
+  "letAvailableDate": "2027-02-05T00:00:00Z",
   "listingUpdate": {
-   "listingUpdateDate": "2026-12-12T11:56:33Z",
+   "listingUpdateDate": "2026-12-21T17:40:55Z",
    "listingUpdateReason": "price_reduced"
   },
   "location": {
-   "latitude": 51.500642,
-   "longitude": -0.090162
+   "latitude": 51.49941,
+   "longitude": -0.08402
   },
   "lozengeModel": {
    "matchingLozenges": []
   },
   "numberOfFloorplans": 1,
-  "numberOfImages": 10,
-  "numberOfVirtualTours": 1,
+  "numberOfImages": 5,
+  "numberOfVirtualTours": 0,
   "onlineViewingsAvailable": false,
   "premiumListing": false,
   "price": {
-   "amount": 2500,
+   "amount": 495,
    "currencyCode": "GBP",
    "displayPrices": [
     {
-     "abbreviatedPrice": "£2.5k",
-     "displayPrice": "£2,500 pcm",
+     "abbreviatedPrice": "£2.1k",
+     "displayPrice": "£2,145 pcm",
      "displayPriceQualifier": ""
     },
     {
-     "abbreviatedPrice": "£2.5k",
-     "displayPrice": "£577 pw",
+     "abbreviatedPrice": "£495",
+     "displayPrice": "£495 pw",
      "displayPriceQualifier": ""
     }
    ],
-   "frequency": "monthly"
+   "frequency": "weekly"
   },
   "productLabel": {
    "productLabelText": null,
@@ -405,62 +430,37 @@
   "propertyImages": {
    "images": [
     {
-     "caption": "Reception/Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe_max_476x317.jpeg",
-     "url": "property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343_max_476x317.jpeg",
+     "url": "property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343.jpeg"
     },
     {
-     "caption": "Reception/Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/4c87507e9/96252786/4c87507e90484fd0aa48ef66238fbf35_max_476x317.jpeg",
-     "url": "property-photo/4c87507e9/96252786/4c87507e90484fd0aa48ef66238fbf35.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/3d878ef6c/96138696/3d878ef6cdbb302e948d2373ed28decd_max_476x317.jpeg",
+     "url": "property-photo/3d878ef6c/96138696/3d878ef6cdbb302e948d2373ed28decd.jpeg"
     },
     {
-     "caption": "Bathroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/c74dfd947/96252786/c74dfd94716ebc15328a663e04abb5fd_max_476x317.jpeg",
-     "url": "property-photo/c74dfd947/96252786/c74dfd94716ebc15328a663e04abb5fd.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/97ed42e94/96138696/97ed42e94003430891b318cfc6a065a1_max_476x317.jpeg",
+     "url": "property-photo/97ed42e94/96138696/97ed42e94003430891b318cfc6a065a1.jpeg"
     },
     {
-     "caption": "Bedroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f31a01156/96252786/f31a01156f9a90b5cb3e12e55122c994_max_476x317.jpeg",
-     "url": "property-photo/f31a01156/96252786/f31a01156f9a90b5cb3e12e55122c994.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/abcf03d07/96138696/abcf03d0725f3825c8223a2929cb9ee7_max_476x317.jpeg",
+     "url": "property-photo/abcf03d07/96138696/abcf03d0725f3825c8223a2929cb9ee7.jpeg"
     },
     {
-     "caption": "Bedroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/905647788/96252786/905647788cf0c867b5883f17f407141f_max_476x317.jpeg",
-     "url": "property-photo/905647788/96252786/905647788cf0c867b5883f17f407141f.jpeg"
-    },
-    {
-     "caption": "Bathroom/Bedroom",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/e89c71fd2/96252786/e89c71fd25348a782bbf42d0ded56da5_max_476x317.jpeg",
-     "url": "property-photo/e89c71fd2/96252786/e89c71fd25348a782bbf42d0ded56da5.jpeg"
-    },
-    {
-     "caption": "Reception/Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ba31467ce/96252786/ba31467ce342a81232cb832fa6f7ec51_max_476x317.jpeg",
-     "url": "property-photo/ba31467ce/96252786/ba31467ce342a81232cb832fa6f7ec51.jpeg"
-    },
-    {
-     "caption": "Reception/Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/7c5fe290d/96252786/7c5fe290dc304ee83cf5416ab893d84c_max_476x317.jpeg",
-     "url": "property-photo/7c5fe290d/96252786/7c5fe290dc304ee83cf5416ab893d84c.jpeg"
-    },
-    {
-     "caption": "Reception/Kitchen",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f12c804dc/96252786/f12c804dc09162696b477fe74f6cec3e_max_476x317.jpeg",
-     "url": "property-photo/f12c804dc/96252786/f12c804dc09162696b477fe74f6cec3e.jpeg"
-    },
-    {
-     "caption": "Exterior",
-     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/f51a0caee/96252786/f51a0caee1e73885066d5bb6cd9c0dc1_max_476x317.jpeg",
-     "url": "property-photo/f51a0caee/96252786/f51a0caee1e73885066d5bb6cd9c0dc1.jpeg"
+     "caption": null,
+     "srcUrl": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/ddeef9fc1/96138696/ddeef9fc1d852df9f4cb725bafe5ed21_max_476x317.jpeg",
+     "url": "property-photo/ddeef9fc1/96138696/ddeef9fc1d852df9f4cb725bafe5ed21.jpeg"
     }
    ],
-   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe_max_476x317.jpeg",
-   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/d9312a1b8/96252786/d9312a1b8379966804d4044d43581abe_max_296x197.jpeg"
+   "mainImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343_max_476x317.jpeg",
+   "mainMapImageSrc": "https://media.rightmove.co.uk:443/dir/crop/10:9-16:9/property-photo/20a45f6f4/96138696/20a45f6f420b1d01b2a17c07a38bf343_max_296x197.jpeg"
   },
   "propertySubType": "Apartment",
   "propertyTypeFullDescription": "1 bedroom apartment",
-  "propertyUrl": "/properties/96252786#/?channel=RES_LET",
+  "propertyUrl": "/properties/96138696#/?channel=RES_LET",
   "residential": true,
   "reviews": null,
   "saved": false,
@@ -470,19 +470,13 @@
    "showStreetView": true
   },
   "students": false,
-  "summary": "No Deposit Option Available For Tenants. A well-presented and spacious one double bedroom flat located on the second floor of this sought-after block. This bright property has been recently decorated and comprises wooden flooring throughout, a modern open-plan kitchen with...",
+  "summary": "A high specification apartment in the highly sought after City Walk development. The property is literally a stones throw away from Bermondsey Street and only a short walk to London Bridge station. The property is very well presented and consists of a new contemporary bathroom suite, a good size ...",
   "tags": [],
   "tenure": {
    "tenureType": null
   },
   "transactionType": "rent",
   "ukCountry": "England",
-  "updateDate": "2026-12-14T03:38:37Z",
-  "virtualTours": [
-   {
-    "provider": "WATCHVID",
-    "url": "https://watchvid.io/N6YKd"
-   }
-  ]
+  "updateDate": "2026-12-21T17:41:27Z"
  }
 ]

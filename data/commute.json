@@ -20125,5 +20125,123 @@
    "min": 38,
    "walk": 22
   }
+ },
+ "96645567": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 74",
+    "District"
+   ],
+   "min": 40,
+   "walk": 9
+  }
+ },
+ "96645687": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 170",
+    "South Western Railway",
+    "bus 176"
+   ],
+   "min": 45,
+   "walk": 16
+  }
+ },
+ "96645825": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Circle",
+    "District"
+   ],
+   "min": 40,
+   "walk": 20
+  }
+ },
+ "96645933": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 176"
+   ],
+   "min": 21,
+   "walk": 7
+  }
+ },
+ "96646062": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96646065": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96646071": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96646086": {
+  "at": "2026-12-21",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 56",
+    "Windrush",
+    "District"
+   ],
+   "min": 46,
+   "walk": 9
+  }
  }
 }
