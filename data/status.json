@@ -1,33 +1,39 @@
 {
  "gone": [
-  "96521424",
-  "96441666",
-  "96005412",
-  "96514278"
+  "94870932",
+  "96475269",
+  "96240378",
+  "96612840",
+  "96612843",
+  "94265598",
+  "96602082"
  ],
  "new": [
-  "96615939",
-  "96615933",
-  "96615573"
+  "96618843",
+  "96620757",
+  "96618294",
+  "96617979",
+  "96617985",
+  "96617847"
  ],
  "reduced": [
-  "96480534"
+  "93249444"
  ],
- "updated": "2026-12-20T18:29+00:00",
+ "updated": "2026-12-21T08:43+00:00",
  "zones": {
   "battersea": {
-   "kept": 101,
+   "kept": 102,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 110
   },
   "bayswater": {
-   "kept": 92,
+   "kept": 91,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 96
+   "total_rightmove": 95
   },
   "bermondsey": {
    "kept": 101,
@@ -59,11 +65,11 @@
    "total_rightmove": 275
   },
   "dalston-hackney": {
-   "kept": 40,
+   "kept": 39,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 44
+   "total_rightmove": 43
   },
   "hammersmith": {
    "kept": 75,
