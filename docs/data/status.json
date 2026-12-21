@@ -1,32 +1,87 @@
 {
  "gone": [
-  "94870932",
-  "96475269",
-  "96240378",
-  "96612840",
-  "96612843",
-  "94265598",
-  "96602082"
+  "88519350",
+  "90724371",
+  "94137660",
+  "96178611",
+  "96334092",
+  "96484317",
+  "96538899",
+  "96538905",
+  "96545544",
+  "96569310",
+  "96569382",
+  "96574179",
+  "96592383",
+  "96611808",
+  "96613299",
+  "95538591",
+  "96493269",
+  "96525915",
+  "94124505",
+  "94319028",
+  "94831935",
+  "95510094",
+  "95840406",
+  "96303093",
+  "96429111",
+  "95556732",
+  "96592431",
+  "96607755",
+  "96615573"
  ],
  "new": [
-  "96618843",
-  "96620757",
-  "96618294",
-  "96617979",
-  "96617985",
-  "96617847"
+  "96644547",
+  "96637320",
+  "96637269",
+  "96637263",
+  "96637254",
+  "96637236",
+  "96637125",
+  "96637131",
+  "96635448",
+  "96630663",
+  "96629661",
+  "96627261",
+  "92988708",
+  "96622401",
+  "96622356",
+  "96624483",
+  "96625125",
+  "96639144",
+  "96637491",
+  "96631974",
+  "96635220",
+  "96633564",
+  "96633552",
+  "96625557",
+  "96639039",
+  "95566380",
+  "96640857",
+  "96637155",
+  "96634323",
+  "96623871",
+  "96634377",
+  "96622149"
  ],
  "reduced": [
-  "93249444"
+  "96569106",
+  "95968458",
+  "95953350",
+  "95381169",
+  "96310962",
+  "96337503",
+  "96138696",
+  "95991288"
  ],
- "updated": "2026-12-21T08:43+00:00",
+ "updated": "2026-12-21T18:20+00:00",
  "zones": {
   "battersea": {
-   "kept": 102,
+   "kept": 101,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 110
+   "total_rightmove": 108
   },
   "bayswater": {
    "kept": 91,
@@ -36,26 +91,26 @@
    "total_rightmove": 95
   },
   "bermondsey": {
-   "kept": 101,
+   "kept": 103,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 111
   },
   "borough": {
-   "kept": 33,
+   "kept": 36,
    "name": "Borough",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 34
+   "total_rightmove": 37
   },
   "canada-water": {
-   "kept": 10,
+   "kept": 11,
    "name": "Canada Water",
    "ok": true,
    "pages": 1,
-   "total_rightmove": 10,
-   "warning": "solo 10/26 conocidos: no se marca nada como retirado"
+   "total_rightmove": 11,
+   "warning": "solo 8/26 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
    "kept": 251,
@@ -65,25 +120,25 @@
    "total_rightmove": 275
   },
   "dalston-hackney": {
-   "kept": 39,
+   "kept": 40,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 43
+   "total_rightmove": 44
   },
   "hammersmith": {
-   "kept": 75,
+   "kept": 71,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 82
+   "total_rightmove": 78
   },
   "kennington": {
    "kept": 39,
    "name": "Kennington",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 46
+   "total_rightmove": 44
   },
   "primrose-hill": {
    "kept": 30,
@@ -93,7 +148,7 @@
    "total_rightmove": 33
   },
   "vauxhall": {
-   "kept": 34,
+   "kept": 35,
    "name": "Vauxhall / Nine Elms",
    "ok": true,
    "pages": 2,
