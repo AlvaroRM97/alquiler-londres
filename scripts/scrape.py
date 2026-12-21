@@ -128,9 +128,19 @@ def normalise(p, zone):
 
 
 def scan_zone(zone):
+    seen, tot, pages = {}, 0, 0
+    for u in [zone["url"]] + list(zone.get("extra_urls", [])):
+        s_, t_, p_ = scan_url(zone, u)
+        seen.update(s_)
+        tot += t_
+        pages += p_
+    return seen, tot, pages
+
+
+def scan_url(zone, url):
     seen, excluded, total = {}, 0, None
     for n in range(MAX_PAGES):
-        html = fetch(with_index(zone["url"], n * PAGE))
+        html = fetch(with_index(url, n * PAGE))
         if n == 0 and os.environ.get("SAVE_SAMPLE"):
             props, _ = page_data(html)
             save("data/_muestra.json", props[:2])
