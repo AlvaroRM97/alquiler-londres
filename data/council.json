@@ -11025,5 +11025,41 @@
   "included": false,
   "postcode": "E8 1AR",
   "v": 2
+ },
+ "96646749": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-22",
+  "included": false,
+  "postcode": "W2 1PX",
+  "v": 2
+ },
+ "96649464": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-22",
+  "included": false,
+  "postcode": "SE17 1FR",
+  "v": 2
+ },
+ "96649899": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-22",
+  "included": false,
+  "postcode": "SW11 3SH",
+  "v": 2
+ },
+ "96649953": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-22",
+  "included": false,
+  "postcode": "E8 2EP",
+  "v": 2
  }
 }

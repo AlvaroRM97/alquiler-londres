@@ -22728,5 +22728,64 @@
    "min": 46,
    "walk": 9
   }
+ },
+ "96646749": {
+  "at": "2026-12-22",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Bakerloo"
+   ],
+   "min": 35,
+   "walk": 24
+  }
+ },
+ "96649464": {
+  "at": "2026-12-22",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 176"
+   ],
+   "min": 21,
+   "walk": 7
+  }
+ },
+ "96649899": {
+  "at": "2026-12-22",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 42,
+   "walk": 11
+  }
+ },
+ "96649953": {
+  "at": "2026-12-22",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Windrush",
+    "District"
+   ],
+   "min": 43,
+   "walk": 19
+  }
  }
 }
