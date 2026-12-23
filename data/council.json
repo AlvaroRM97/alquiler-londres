@@ -11349,5 +11349,68 @@
   "included": false,
   "postcode": "W6 0TD",
   "v": 2
+ },
+ "96673863": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96673866": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96673878": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96674622": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "E14 9EJ",
+  "v": 2
+ },
+ "96677754": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "E8 2FA",
+  "v": 2
+ },
+ "96677796": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "E14 9DR",
+  "v": 2
+ },
+ "96678762": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-23",
+  "included": false,
+  "postcode": "SE16 3UL",
+  "v": 2
  }
 }

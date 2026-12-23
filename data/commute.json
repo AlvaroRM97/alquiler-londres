@@ -23274,5 +23274,107 @@
    "min": 39,
    "walk": 16
   }
+ },
+ "96673863": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96673866": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96673878": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96674622": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 34,
+   "walk": 22
+  }
+ },
+ "96677754": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Windrush",
+    "District"
+   ],
+   "min": 37,
+   "walk": 14
+  }
+ },
+ "96677796": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 41,
+   "walk": 29
+  }
+ },
+ "96678762": {
+  "at": "2026-12-23",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 34,
+   "walk": 27
+  }
  }
 }
