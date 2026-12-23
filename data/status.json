@@ -1,59 +1,105 @@
 {
  "gone": [
-  "94453284",
-  "95810655",
-  "96251187",
-  "96289623",
-  "96448527",
-  "96569106",
-  "95737398",
-  "96646062",
-  "96646065",
-  "95888538",
-  "96564942"
+  "95014842",
+  "95057352",
+  "95358696",
+  "95419608",
+  "95670135",
+  "95878458",
+  "95960928",
+  "95996232",
+  "96028917",
+  "96205932",
+  "96417786",
+  "96579735",
+  "96622356",
+  "96622401",
+  "96630663",
+  "96637131",
+  "96644547",
+  "96652500",
+  "96652536",
+  "94956591",
+  "96090204",
+  "96088956",
+  "96615933",
+  "96673878",
+  "94753395",
+  "95147208",
+  "96610680",
+  "95097162",
+  "95413704",
+  "96060321",
+  "96637155",
+  "96286983",
+  "96456324",
+  "96660831",
+  "94753464",
+  "96067731"
  ],
  "new": [
-  "96677796",
-  "96674622",
-  "96677754",
-  "96673878",
-  "96673863",
-  "96673866",
-  "96678762"
+  "96699918",
+  "95790042",
+  "96696294",
+  "96694218",
+  "96688788",
+  "96688704",
+  "96685284",
+  "96680535",
+  "96680475",
+  "96684444",
+  "96700680",
+  "96698718",
+  "96700473",
+  "96702108",
+  "96698100",
+  "96689172",
+  "96682527",
+  "96694284",
+  "96699393",
+  "96690624",
+  "96701964",
+  "96701376",
+  "96688752",
+  "96694035"
  ],
  "reduced": [
-  "96257532",
-  "95455686"
+  "95359542",
+  "95750151",
+  "96664362",
+  "95056980",
+  "95964192",
+  "95874312"
  ],
- "updated": "2026-12-23T08:37+00:00",
+ "updated": "2026-12-23T18:26+00:00",
  "zones": {
   "battersea": {
-   "kept": 99,
+   "kept": 100,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 106
+   "total_rightmove": 107
   },
   "bayswater": {
-   "kept": 88,
+   "kept": 87,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 92
+   "total_rightmove": 91
   },
   "bermondsey": {
-   "kept": 101,
+   "kept": 100,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 108
   },
   "borough": {
-   "kept": 36,
+   "kept": 35,
    "name": "Borough",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 37
+   "total_rightmove": 36
   },
   "canada-water": {
    "kept": 11,
@@ -64,32 +110,32 @@
    "warning": "solo 11/29 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 242,
+   "kept": 233,
    "name": "Canary Wharf",
    "ok": true,
-   "pages": 12,
-   "total_rightmove": 266
+   "pages": 11,
+   "total_rightmove": 256
   },
   "clapham-common": {
-   "kept": 41,
+   "kept": 40,
    "name": "Clapham Common",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 48
+   "total_rightmove": 47
   },
   "clapham-north": {
-   "kept": 32,
+   "kept": 31,
    "name": "Clapham North",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 40
+   "total_rightmove": 39
   },
   "dalston-hackney": {
-   "kept": 46,
+   "kept": 45,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 3,
-   "total_rightmove": 50
+   "total_rightmove": 49
   },
   "hammersmith": {
    "kept": 77,
@@ -120,18 +166,18 @@
    "total_rightmove": 31
   },
   "vauxhall": {
-   "kept": 34,
+   "kept": 35,
    "name": "Vauxhall / Nine Elms",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 37
+   "total_rightmove": 38
   },
   "waterloo": {
-   "kept": 22,
+   "kept": 20,
    "name": "Waterloo / Southwark",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 39
+   "total_rightmove": 37
   }
  }
 }
