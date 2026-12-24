@@ -15825,6 +15825,18 @@
    "walk": 20
   }
  },
+ "96262896": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [],
+   "min": 39,
+   "walk": 39
+  }
+ },
  "96263481": {
   "at": "2026-12-08",
   "bike": {
@@ -23971,6 +23983,597 @@
    ],
    "min": 71,
    "walk": 27
+  }
+ },
+ "96709323": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 25
+  }
+ },
+ "96709353": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 25
+  }
+ },
+ "96709383": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 25
+  }
+ },
+ "96710163": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 50",
+    "bus 333",
+    "bus 133"
+   ],
+   "min": 80,
+   "walk": 31
+  }
+ },
+ "96710952": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 344",
+    "bus 133"
+   ],
+   "min": 81,
+   "walk": 23
+  }
+ },
+ "96711228": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 22
+  }
+ },
+ "96711240": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 22
+  }
+ },
+ "96711543": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 31",
+    "bus 29"
+   ],
+   "min": 64,
+   "walk": 30
+  }
+ },
+ "96711654": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 76,
+   "walk": 22
+  }
+ },
+ "96713109": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 15"
+   ],
+   "min": 43,
+   "walk": 12
+  }
+ },
+ "96713646": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 21
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 18",
+    "bus 29",
+    "bus 29"
+   ],
+   "min": 54,
+   "walk": 20
+  }
+ },
+ "96713988": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 3,
+   "lines": [
+    "bus 74",
+    "bus 18",
+    "bus 29",
+    "bus 29"
+   ],
+   "min": 90,
+   "walk": 19
+  }
+ },
+ "96715392": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 54,
+   "walk": 5
+  }
+ },
+ "96715680": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 55,
+   "walk": 6
+  }
+ },
+ "96715701": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 15"
+   ],
+   "min": 47,
+   "walk": 15
+  }
+ },
+ "96715707": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 56,
+   "walk": 5
+  }
+ },
+ "96715719": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 52,
+   "walk": 12
+  }
+ },
+ "96715800": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 54,
+   "walk": 5
+  }
+ },
+ "96715980": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 72,
+   "walk": 29
+  }
+ },
+ "96716019": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 73,
+   "walk": 30
+  }
+ },
+ "96716034": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 72,
+   "walk": 29
+  }
+ },
+ "96716064": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 135",
+    "bus 25",
+    "bus 59"
+   ],
+   "min": 73,
+   "walk": 30
+  }
+ },
+ "96716094": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 13
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 133"
+   ],
+   "min": 46,
+   "walk": 30
+  }
+ },
+ "96716115": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 170",
+    "bus 344",
+    "bus 133"
+   ],
+   "min": 90,
+   "walk": 26
+  }
+ },
+ "96716439": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 135",
+    "bus 15"
+   ],
+   "min": 54,
+   "walk": 5
+  }
+ },
+ "96716646": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 38
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 155",
+    "bus 176"
+   ],
+   "min": 47,
+   "walk": 5
+  }
+ },
+ "96717429": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 27
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 50",
+    "bus 333",
+    "bus C10"
+   ],
+   "min": 48,
+   "walk": 27
+  }
+ },
+ "96717555": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 355",
+    "bus 159"
+   ],
+   "min": 53,
+   "walk": 10
+  }
+ },
+ "96717561": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 344",
+    "bus 133"
+   ],
+   "min": 91,
+   "walk": 36
+  }
+ },
+ "96717699": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 21
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 188"
+   ],
+   "min": 35,
+   "walk": 14
+  }
+ },
+ "96717702": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 16
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 133"
+   ],
+   "min": 47,
+   "walk": 37
+  }
+ },
+ "96717711": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 9
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [],
+   "min": 25,
+   "walk": 25
+  }
+ },
+ "96717999": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 254",
+    "bus 133"
+   ],
+   "min": 86,
+   "walk": 63
+  }
+ },
+ "96718617": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 31",
+    "bus 29"
+   ],
+   "min": 59,
+   "walk": 14
+  }
+ },
+ "96718620": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 29
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 18",
+    "bus 29",
+    "bus 29"
+   ],
+   "min": 57,
+   "walk": 14
+  }
+ },
+ "96718713": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 15
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 133"
+   ],
+   "min": 51,
+   "walk": 29
+  }
+ },
+ "96718716": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 360",
+    "bus C10"
+   ],
+   "min": 45,
+   "walk": 30
+  }
+ },
+ "96720084": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 133"
+   ],
+   "min": 56,
+   "walk": 46
+  }
+ },
+ "96720102": {
+  "at": "2026-12-24",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 188"
+   ],
+   "min": 36,
+   "walk": 15
   }
  }
 }
