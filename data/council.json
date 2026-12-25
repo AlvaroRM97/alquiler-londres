@@ -12150,5 +12150,41 @@
   "included": false,
   "postcode": "E22 2AE",
   "v": 2
+ },
+ "96740046": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "SE1 2RX",
+  "v": 2
+ },
+ "96740208": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-25",
+  "included": true,
+  "postcode": "W6 9HH",
+  "v": 2
+ },
+ "96740211": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "W2 1TT",
+  "v": 2
+ },
+ "96740553": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hackney",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "E5 8NS",
+  "v": 2
  }
 }

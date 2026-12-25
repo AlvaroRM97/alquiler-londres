@@ -1,19 +1,16 @@
 {
  "gone": [
-  "96156522",
-  "96702699",
-  "96702702",
-  "96635457"
+  "96720084",
+  "92768079"
  ],
  "new": [
-  "96721587",
-  "96720711",
-  "96720708"
+  "96740553",
+  "96740208",
+  "96740211",
+  "96740046"
  ],
- "reduced": [
-  "96525186"
- ],
- "updated": "2026-12-25T08:36+00:00",
+ "reduced": [],
+ "updated": "2026-12-25T18:21+00:00",
  "zones": {
   "battersea": {
    "kept": 102,
@@ -23,11 +20,11 @@
    "total_rightmove": 108
   },
   "bayswater": {
-   "kept": 84,
+   "kept": 85,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 88
+   "total_rightmove": 89
   },
   "bermondsey": {
    "kept": 101,
@@ -73,18 +70,18 @@
    "total_rightmove": 41
   },
   "dalston-hackney": {
-   "kept": 47,
+   "kept": 48,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 3,
    "total_rightmove": 51
   },
   "hammersmith": {
-   "kept": 78,
+   "kept": 79,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 85
+   "total_rightmove": 86
   },
   "kennington": {
    "kept": 39,
@@ -94,11 +91,11 @@
    "total_rightmove": 44
   },
   "maida-vale": {
-   "kept": 123,
+   "kept": 122,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 6,
-   "total_rightmove": 135
+   "total_rightmove": 134
   },
   "primrose-hill": {
    "kept": 29,

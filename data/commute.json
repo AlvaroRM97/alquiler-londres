@@ -24618,5 +24618,64 @@
    "min": 37,
    "walk": 17
   }
+ },
+ "96740046": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 188"
+   ],
+   "min": 28,
+   "walk": 10
+  }
+ },
+ "96740208": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 220",
+    "bus 9"
+   ],
+   "min": 39,
+   "walk": 6
+  }
+ },
+ "96740211": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 32,
+   "walk": 12
+  }
+ },
+ "96740553": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 56",
+    "Windrush",
+    "District"
+   ],
+   "min": 45,
+   "walk": 8
+  }
  }
 }

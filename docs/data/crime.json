@@ -12803,7 +12803,6 @@
   "92585202": "51.49,-0.01",
   "92586297": "51.55,-0.08",
   "92682093": "51.49,-0.02",
-  "92768079": "51.53,-0.20",
   "92781972": "51.53,-0.20",
   "92889174": "51.51,-0.01",
   "92894205": "51.53,-0.20",
@@ -13672,11 +13671,14 @@
   "96718620": "51.53,-0.20",
   "96718713": "51.49,-0.11",
   "96718716": "51.48,-0.12",
-  "96720084": "51.50,-0.07",
   "96720102": "51.50,-0.06",
   "96720708": "51.49,-0.22",
   "96720711": "51.49,-0.22",
-  "96721587": "51.50,-0.02"
+  "96721587": "51.50,-0.02",
+  "96740046": "51.50,-0.07",
+  "96740208": "51.49,-0.22",
+  "96740211": "51.52,-0.17",
+  "96740553": "51.55,-0.06"
  },
  "months": [
   "2026-10",
@@ -13725,23 +13727,23 @@
   },
   "bayswater": {
    "cats": {
-    "anti-social-behaviour": 399.8,
-    "bicycle-theft": 41.7,
+    "anti-social-behaviour": 400.2,
+    "bicycle-theft": 41.8,
     "burglary": 94.2,
     "criminal-damage-arson": 3.1,
-    "drugs": 188.8,
+    "drugs": 187.8,
     "other-crime": 18.6,
-    "other-theft": 267.5,
+    "other-theft": 268.2,
     "possession-of-weapons": 15.7,
     "public-order": 91.7,
-    "robbery": 45.5,
-    "shoplifting": 207.9,
-    "theft-from-the-person": 175.0,
+    "robbery": 45.6,
+    "shoplifting": 209.3,
+    "theft-from-the-person": 175.5,
     "vehicle-crime": 106.1,
-    "violent-crime": 334.3
+    "violent-crime": 334.2
    },
-   "n": 84,
-   "per_month": 1990,
+   "n": 85,
+   "per_month": 1992,
    "score": 2.5
   },
   "bermondsey": {
@@ -13872,28 +13874,28 @@
   },
   "dalston-hackney": {
    "cats": {
-    "anti-social-behaviour": 332.3,
-    "bicycle-theft": 59.8,
-    "burglary": 98.6,
+    "anti-social-behaviour": 332.4,
+    "bicycle-theft": 59.6,
+    "burglary": 98.3,
     "criminal-damage-arson": 4.7,
     "drugs": 82.2,
     "other-crime": 15.7,
     "other-theft": 133.9,
-    "possession-of-weapons": 11.3,
-    "public-order": 90.7,
+    "possession-of-weapons": 11.4,
+    "public-order": 90.9,
     "robbery": 56.4,
-    "shoplifting": 172.1,
-    "theft-from-the-person": 114.2,
-    "vehicle-crime": 77.5,
-    "violent-crime": 384.7
+    "shoplifting": 171.9,
+    "theft-from-the-person": 113.9,
+    "vehicle-crime": 77.4,
+    "violent-crime": 385.4
    },
-   "n": 47,
+   "n": 48,
    "per_month": 1634,
    "score": 4.5
   },
   "hammersmith": {
    "cats": {
-    "anti-social-behaviour": 253.8,
+    "anti-social-behaviour": 254.0,
     "bicycle-theft": 32.5,
     "burglary": 48.5,
     "criminal-damage-arson": 3.6,
@@ -13903,12 +13905,12 @@
     "possession-of-weapons": 6.6,
     "public-order": 92.4,
     "robbery": 24.4,
-    "shoplifting": 218.2,
-    "theft-from-the-person": 30.8,
+    "shoplifting": 218.1,
+    "theft-from-the-person": 30.7,
     "vehicle-crime": 85.2,
-    "violent-crime": 290.6
+    "violent-crime": 290.7
    },
-   "n": 78,
+   "n": 79,
    "per_month": 1233,
    "score": 6.8
   },
@@ -13935,23 +13937,23 @@
   },
   "maida-vale": {
    "cats": {
-    "anti-social-behaviour": 394.9,
+    "anti-social-behaviour": 395.2,
     "bicycle-theft": 31.6,
-    "burglary": 85.6,
+    "burglary": 85.7,
     "criminal-damage-arson": 3.6,
-    "drugs": 207.7,
+    "drugs": 207.3,
     "other-crime": 15.2,
-    "other-theft": 174.8,
-    "possession-of-weapons": 16.5,
+    "other-theft": 175.2,
+    "possession-of-weapons": 16.4,
     "public-order": 87.0,
-    "robbery": 37.9,
-    "shoplifting": 170.3,
-    "theft-from-the-person": 109.9,
-    "vehicle-crime": 97.9,
-    "violent-crime": 365.1
+    "robbery": 37.8,
+    "shoplifting": 170.6,
+    "theft-from-the-person": 110.1,
+    "vehicle-crime": 97.8,
+    "violent-crime": 364.9
    },
-   "n": 100,
-   "per_month": 1798,
+   "n": 99,
+   "per_month": 1799,
    "score": 4.6
   },
   "primrose-hill": {
