@@ -12123,5 +12123,32 @@
   "included": false,
   "postcode": "SE16 4DT",
   "v": 2
+ },
+ "96720708": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96720711": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96721587": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-25",
+  "included": false,
+  "postcode": "E22 2AE",
+  "v": 2
  }
 }

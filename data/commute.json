@@ -24575,5 +24575,48 @@
    "min": 36,
    "walk": 15
   }
+ },
+ "96720708": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 9"
+   ],
+   "min": 32,
+   "walk": 9
+  }
+ },
+ "96720711": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 9"
+   ],
+   "min": 32,
+   "walk": 9
+  }
+ },
+ "96721587": {
+  "at": "2026-12-25",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "District"
+   ],
+   "min": 37,
+   "walk": 17
+  }
  }
 }

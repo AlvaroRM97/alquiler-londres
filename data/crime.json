@@ -13234,7 +13234,6 @@
   "96149136": "51.53,-0.17",
   "96149463": "51.53,-0.20",
   "96152805": "51.48,-0.10",
-  "96156522": "51.53,-0.17",
   "96157260": "51.53,-0.18",
   "96159132": "51.50,-0.02",
   "96159834": "51.50,-0.07",
@@ -13557,7 +13556,6 @@
   "96634377": "51.50,-0.09",
   "96635220": "51.49,-0.22",
   "96635448": "51.49,-0.01",
-  "96635457": "51.52,-0.19",
   "96637125": "51.49,-0.01",
   "96637236": "51.49,-0.01",
   "96637254": "51.49,-0.01",
@@ -13625,8 +13623,6 @@
   "96701964": "51.46,-0.14",
   "96702108": "51.50,-0.22",
   "96702561": "51.49,-0.10",
-  "96702699": "51.49,-0.22",
-  "96702702": "51.49,-0.22",
   "96702750": "51.48,-0.21",
   "96703224": "51.50,-0.02",
   "96703257": "51.49,-0.01",
@@ -13677,7 +13673,10 @@
   "96718713": "51.49,-0.11",
   "96718716": "51.48,-0.12",
   "96720084": "51.50,-0.07",
-  "96720102": "51.50,-0.06"
+  "96720102": "51.50,-0.06",
+  "96720708": "51.49,-0.22",
+  "96720711": "51.49,-0.22",
+  "96721587": "51.50,-0.02"
  },
  "months": [
   "2026-10",
@@ -13701,7 +13700,7 @@
   "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos.",
   "waterloo": "Estación de Waterloo, el Southbank, teatros, London Eye y turismo: muchísima gente de paso, así que los hurtos y el antisocial inflan las cifras más que en el barrio residencial."
  },
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "zones": {
   "battersea": {
    "cats": {
@@ -13820,12 +13819,12 @@
     "possession-of-weapons": 6.4,
     "public-order": 53.9,
     "robbery": 24.7,
-    "shoplifting": 95.6,
+    "shoplifting": 95.4,
     "theft-from-the-person": 49.8,
     "vehicle-crime": 59.0,
     "violent-crime": 272.8
    },
-   "n": 240,
+   "n": 241,
    "per_month": 1019,
    "score": 8.1
   },
@@ -13936,44 +13935,44 @@
   },
   "maida-vale": {
    "cats": {
-    "anti-social-behaviour": 395.7,
-    "bicycle-theft": 31.7,
-    "burglary": 85.9,
+    "anti-social-behaviour": 394.9,
+    "bicycle-theft": 31.6,
+    "burglary": 85.6,
     "criminal-damage-arson": 3.6,
-    "drugs": 208.7,
-    "other-crime": 15.3,
-    "other-theft": 175.5,
+    "drugs": 207.7,
+    "other-crime": 15.2,
+    "other-theft": 174.8,
     "possession-of-weapons": 16.5,
-    "public-order": 87.2,
+    "public-order": 87.0,
     "robbery": 37.9,
-    "shoplifting": 170.0,
-    "theft-from-the-person": 110.3,
-    "vehicle-crime": 98.0,
-    "violent-crime": 365.8
+    "shoplifting": 170.3,
+    "theft-from-the-person": 109.9,
+    "vehicle-crime": 97.9,
+    "violent-crime": 365.1
    },
-   "n": 101,
-   "per_month": 1802,
+   "n": 100,
+   "per_month": 1798,
    "score": 4.6
   },
   "primrose-hill": {
    "cats": {
-    "anti-social-behaviour": 298.9,
-    "bicycle-theft": 22.2,
+    "anti-social-behaviour": 299.0,
+    "bicycle-theft": 22.1,
     "burglary": 61.9,
     "criminal-damage-arson": 2.8,
     "drugs": 50.4,
     "other-crime": 11.6,
-    "other-theft": 133.7,
-    "possession-of-weapons": 7.3,
-    "public-order": 68.7,
-    "robbery": 28.8,
-    "shoplifting": 126.2,
-    "theft-from-the-person": 80.0,
+    "other-theft": 132.2,
+    "possession-of-weapons": 7.2,
+    "public-order": 68.8,
+    "robbery": 28.9,
+    "shoplifting": 125.9,
+    "theft-from-the-person": 79.6,
     "vehicle-crime": 65.5,
-    "violent-crime": 248.2
+    "violent-crime": 249.1
    },
-   "n": 30,
-   "per_month": 1206,
+   "n": 29,
+   "per_month": 1205,
    "score": 6.4
   },
   "vauxhall": {
