@@ -24810,5 +24810,151 @@
    "min": 50,
    "walk": 21
   }
+ },
+ "96775800": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 22
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "District"
+   ],
+   "min": 33,
+   "walk": 18
+  }
+ },
+ "96776430": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 87"
+   ],
+   "min": 35,
+   "walk": 8
+  }
+ },
+ "96784065": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "DLR",
+    "Jubilee",
+    "bus 139"
+   ],
+   "min": 47,
+   "walk": 28
+  }
+ },
+ "96784479": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 36
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 87"
+   ],
+   "min": 39,
+   "walk": 8
+  }
+ },
+ "96787230": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 18
+  }
+ },
+ "96789414": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 139"
+   ],
+   "min": 36,
+   "walk": 19
+  }
+ },
+ "96790653": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 39,
+   "walk": 18
+  }
+ },
+ "96792084": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "bus 139"
+   ],
+   "min": 35,
+   "walk": 23
+  }
+ },
+ "96792099": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "bus 139"
+   ],
+   "min": 35,
+   "walk": 23
+  }
+ },
+ "96792561": {
+  "at": "2026-12-26",
+  "bike": {
+   "min": 25
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 1"
+   ],
+   "min": 35,
+   "walk": 13
+  }
  }
 }

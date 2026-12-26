@@ -1,34 +1,31 @@
 {
  "gone": [
-  "96609930",
-  "96720708",
-  "96720711",
-  "96702561",
-  "96706497"
+  "96672543",
+  "96720102"
  ],
  "new": [
-  "96772596",
-  "96770652",
-  "96770637",
-  "96770538",
-  "96771615",
-  "96742140",
-  "96742137",
-  "96742002",
-  "96765528"
+  "96784065",
+  "96789414",
+  "96784479",
+  "96776430",
+  "96790653",
+  "96787230",
+  "96792099",
+  "96792084",
+  "96792561",
+  "96775800"
  ],
  "reduced": [
-  "95205024",
-  "96409482"
+  "96571956"
  ],
- "updated": "2026-12-26T08:27+00:00",
+ "updated": "2026-12-26T18:13+00:00",
  "zones": {
   "battersea": {
-   "kept": 102,
+   "kept": 105,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 108
+   "total_rightmove": 111
   },
   "bayswater": {
    "kept": 85,
@@ -38,11 +35,11 @@
    "total_rightmove": 89
   },
   "bermondsey": {
-   "kept": 101,
+   "kept": 102,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 110
   },
   "borough": {
    "kept": 36,
@@ -57,7 +54,7 @@
    "ok": true,
    "pages": 1,
    "total_rightmove": 11,
-   "warning": "solo 11/29 conocidos: no se marca nada como retirado"
+   "warning": "solo 9/29 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
    "kept": 245,
@@ -88,11 +85,11 @@
    "total_rightmove": 52
   },
   "hammersmith": {
-   "kept": 79,
+   "kept": 81,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 86
+   "total_rightmove": 88
   },
   "kennington": {
    "kept": 39,
