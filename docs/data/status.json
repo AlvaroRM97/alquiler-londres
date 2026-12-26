@@ -1,16 +1,27 @@
 {
  "gone": [
-  "96720084",
-  "92768079"
+  "96609930",
+  "96720708",
+  "96720711",
+  "96702561",
+  "96706497"
  ],
  "new": [
-  "96740553",
-  "96740208",
-  "96740211",
-  "96740046"
+  "96772596",
+  "96770652",
+  "96770637",
+  "96770538",
+  "96771615",
+  "96742140",
+  "96742137",
+  "96742002",
+  "96765528"
  ],
- "reduced": [],
- "updated": "2026-12-25T18:21+00:00",
+ "reduced": [
+  "95205024",
+  "96409482"
+ ],
+ "updated": "2026-12-26T08:27+00:00",
  "zones": {
   "battersea": {
    "kept": 102,
@@ -49,11 +60,11 @@
    "warning": "solo 11/29 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 241,
+   "kept": 245,
    "name": "Canary Wharf",
    "ok": true,
-   "pages": 11,
-   "total_rightmove": 264
+   "pages": 12,
+   "total_rightmove": 268
   },
   "clapham-common": {
    "kept": 44,
@@ -74,7 +85,7 @@
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 3,
-   "total_rightmove": 51
+   "total_rightmove": 52
   },
   "hammersmith": {
    "kept": 79,
