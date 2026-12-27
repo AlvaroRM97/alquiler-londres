@@ -13066,7 +13066,6 @@
   "95711346": "51.50,-0.02",
   "95727723": "51.49,-0.00",
   "95731914": "51.46,-0.18",
-  "95735112": "51.50,-0.09",
   "95739849": "51.50,-0.04",
   "95740596": "51.50,-0.03",
   "95741001": "51.54,-0.18",
@@ -13673,8 +13672,6 @@
   "96740211": "51.52,-0.17",
   "96740553": "51.55,-0.06",
   "96742002": "51.49,-0.10",
-  "96742137": "51.49,-0.22",
-  "96742140": "51.49,-0.22",
   "96765528": "51.49,-0.10",
   "96770538": "51.50,-0.01",
   "96770637": "51.50,-0.03",
@@ -13690,7 +13687,11 @@
   "96790653": "51.49,-0.23",
   "96792084": "51.50,-0.04",
   "96792099": "51.50,-0.04",
-  "96792561": "51.49,-0.06"
+  "96792561": "51.49,-0.06",
+  "96792915": "51.49,-0.22",
+  "96792918": "51.49,-0.22",
+  "96793734": "51.46,-0.17",
+  "96793980": "51.46,-0.13"
  },
  "months": [
   "2026-10",
@@ -13714,27 +13715,27 @@
   "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos.",
   "waterloo": "Estación de Waterloo, el Southbank, teatros, London Eye y turismo: muchísima gente de paso, así que los hurtos y el antisocial inflan las cifras más que en el barrio residencial."
  },
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "zones": {
   "battersea": {
    "cats": {
-    "anti-social-behaviour": 227.4,
+    "anti-social-behaviour": 227.1,
     "bicycle-theft": 26.6,
-    "burglary": 54.2,
+    "burglary": 54.1,
     "criminal-damage-arson": 3.0,
     "drugs": 39.7,
     "other-crime": 12.7,
-    "other-theft": 88.8,
+    "other-theft": 88.7,
     "possession-of-weapons": 6.3,
-    "public-order": 47.8,
-    "robbery": 24.2,
-    "shoplifting": 97.8,
-    "theft-from-the-person": 45.0,
-    "vehicle-crime": 85.6,
-    "violent-crime": 234.7
+    "public-order": 47.7,
+    "robbery": 24.1,
+    "shoplifting": 97.6,
+    "theft-from-the-person": 44.8,
+    "vehicle-crime": 85.7,
+    "violent-crime": 234.4
    },
-   "n": 105,
-   "per_month": 993,
+   "n": 106,
+   "per_month": 992,
    "score": 8.1
   },
   "bayswater": {
@@ -13760,23 +13761,23 @@
   },
   "bermondsey": {
    "cats": {
-    "anti-social-behaviour": 354.2,
-    "bicycle-theft": 49.7,
-    "burglary": 97.9,
+    "anti-social-behaviour": 353.8,
+    "bicycle-theft": 49.5,
+    "burglary": 97.7,
     "criminal-damage-arson": 7.6,
-    "drugs": 73.9,
-    "other-crime": 13.8,
-    "other-theft": 274.4,
+    "drugs": 73.7,
+    "other-crime": 13.7,
+    "other-theft": 272.7,
     "possession-of-weapons": 11.1,
-    "public-order": 74.8,
-    "robbery": 74.5,
-    "shoplifting": 126.3,
-    "theft-from-the-person": 315.7,
-    "vehicle-crime": 64.3,
-    "violent-crime": 345.5
+    "public-order": 74.6,
+    "robbery": 74.2,
+    "shoplifting": 125.5,
+    "theft-from-the-person": 313.9,
+    "vehicle-crime": 64.4,
+    "violent-crime": 345.0
    },
-   "n": 102,
-   "per_month": 1884,
+   "n": 101,
+   "per_month": 1877,
    "score": 3.0
   },
   "borough": {
@@ -13844,23 +13845,23 @@
   },
   "clapham-common": {
    "cats": {
-    "anti-social-behaviour": 238.7,
-    "bicycle-theft": 20.2,
-    "burglary": 44.6,
-    "criminal-damage-arson": 2.8,
-    "drugs": 48.0,
-    "other-crime": 12.9,
-    "other-theft": 97.1,
-    "possession-of-weapons": 8.9,
-    "public-order": 47.4,
-    "robbery": 34.6,
-    "shoplifting": 96.4,
-    "theft-from-the-person": 77.7,
-    "vehicle-crime": 120.9,
-    "violent-crime": 237.9
+    "anti-social-behaviour": 241.7,
+    "bicycle-theft": 20.3,
+    "burglary": 45.0,
+    "criminal-damage-arson": 2.9,
+    "drugs": 48.9,
+    "other-crime": 13.1,
+    "other-theft": 98.1,
+    "possession-of-weapons": 9.0,
+    "public-order": 48.3,
+    "robbery": 35.2,
+    "shoplifting": 97.5,
+    "theft-from-the-person": 78.7,
+    "vehicle-crime": 120.8,
+    "violent-crime": 240.8
    },
-   "n": 38,
-   "per_month": 1088,
+   "n": 39,
+   "per_month": 1100,
    "score": 7.6
   },
   "clapham-north": {

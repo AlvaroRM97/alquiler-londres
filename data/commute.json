@@ -24956,5 +24956,64 @@
    "min": 35,
    "walk": 13
   }
+ },
+ "96792915": {
+  "at": "2026-12-27",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 9"
+   ],
+   "min": 32,
+   "walk": 9
+  }
+ },
+ "96792918": {
+  "at": "2026-12-27",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 9"
+   ],
+   "min": 32,
+   "walk": 9
+  }
+ },
+ "96793734": {
+  "at": "2026-12-27",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 49",
+    "Circle"
+   ],
+   "min": 36,
+   "walk": 15
+  }
+ },
+ "96793980": {
+  "at": "2026-12-27",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 88",
+    "Northern",
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 10
+  }
  }
 }
