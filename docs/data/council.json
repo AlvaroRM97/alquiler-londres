@@ -12474,5 +12474,59 @@
   "included": false,
   "postcode": "SW11 3PH",
   "v": 2
+ },
+ "96804015": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "SE1 2RX",
+  "v": 2
+ },
+ "96805599": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "E14 9LS",
+  "v": 2
+ },
+ "96805860": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "E14 9DG",
+  "v": 2
+ },
+ "96806985": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "NW8 9LD",
+  "v": 2
+ },
+ "96808053": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "E14 7YA",
+  "v": 2
+ },
+ "96809007": {
+  "band": "A",
+  "band_src": "descripción",
+  "borough": "Southwark",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "SE1 1YF",
+  "v": 2
  }
 }

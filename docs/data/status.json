@@ -1,50 +1,55 @@
 {
  "gone": [
-  "95750151",
-  "96792915",
-  "96792918",
-  "96742002"
+  "96550278",
+  "96635448",
+  "96776430",
+  "95936613",
+  "96578508",
+  "96580434",
+  "96740211",
+  "96796404",
+  "96638955"
  ],
  "new": [
-  "96803784",
-  "96800922",
-  "96800436",
-  "96800430",
-  "96800283",
-  "96800427"
+  "96808053",
+  "96805599",
+  "96805860",
+  "96809007",
+  "96804015",
+  "96806985"
  ],
  "reduced": [
-  "96331038"
+  "95292786"
  ],
- "updated": "2026-12-28T08:49+00:00",
+ "updated": "2026-12-28T18:26+00:00",
  "zones": {
   "battersea": {
-   "kept": 107,
+   "kept": 106,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 113
+   "total_rightmove": 112
   },
   "bayswater": {
-   "kept": 85,
+   "kept": 82,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 89
+   "total_rightmove": 86
   },
   "bermondsey": {
-   "kept": 101,
+   "kept": 102,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 110
   },
   "borough": {
-   "kept": 35,
+   "kept": 36,
    "name": "Borough",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 36
+   "total_rightmove": 37
   },
   "canada-water": {
    "kept": 11,
@@ -55,18 +60,18 @@
    "warning": "solo 11/31 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 245,
+   "kept": 246,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 12,
-   "total_rightmove": 268
+   "total_rightmove": 269
   },
   "clapham-common": {
-   "kept": 45,
+   "kept": 44,
    "name": "Clapham Common",
    "ok": true,
    "pages": 3,
-   "total_rightmove": 51
+   "total_rightmove": 50
   },
   "clapham-north": {
    "kept": 33,
@@ -83,11 +88,11 @@
    "total_rightmove": 52
   },
   "hammersmith": {
-   "kept": 81,
+   "kept": 80,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 88
+   "total_rightmove": 87
   },
   "kennington": {
    "kept": 40,
@@ -97,11 +102,11 @@
    "total_rightmove": 45
   },
   "maida-vale": {
-   "kept": 124,
+   "kept": 125,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
-   "pages": 6,
-   "total_rightmove": 136
+   "pages": 7,
+   "total_rightmove": 137
   },
   "primrose-hill": {
    "kept": 30,

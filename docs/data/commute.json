@@ -25146,5 +25146,97 @@
    "min": 36,
    "walk": 22
   }
+ },
+ "96804015": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 381",
+    "Southeastern"
+   ],
+   "min": 28,
+   "walk": 6
+  }
+ },
+ "96805599": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 40,
+   "walk": 21
+  }
+ },
+ "96805860": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Southeastern"
+   ],
+   "min": 39,
+   "walk": 28
+  }
+ },
+ "96806985": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 23
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 139",
+    "bus 453"
+   ],
+   "min": 30,
+   "walk": 9
+  }
+ },
+ "96808053": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 115",
+    "DLR",
+    "District"
+   ],
+   "min": 36,
+   "walk": 16
+  }
+ },
+ "96809007": {
+  "at": "2026-12-28",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 343",
+    "bus 68"
+   ],
+   "min": 28,
+   "walk": 15
+  }
  }
 }
