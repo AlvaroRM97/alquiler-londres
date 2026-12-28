@@ -1,18 +1,22 @@
 {
  "gone": [
-  "96740046",
-  "95974185"
+  "95750151",
+  "96792915",
+  "96792918",
+  "96742002"
  ],
  "new": [
-  "96796263",
-  "96798027",
-  "96796404"
+  "96803784",
+  "96800922",
+  "96800436",
+  "96800430",
+  "96800283",
+  "96800427"
  ],
  "reduced": [
-  "95292786",
-  "95923551"
+  "96331038"
  ],
- "updated": "2026-12-27T18:15+00:00",
+ "updated": "2026-12-28T08:49+00:00",
  "zones": {
   "battersea": {
    "kept": 107,
@@ -93,18 +97,18 @@
    "total_rightmove": 45
   },
   "maida-vale": {
-   "kept": 122,
+   "kept": 124,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 6,
-   "total_rightmove": 134
+   "total_rightmove": 136
   },
   "primrose-hill": {
-   "kept": 29,
+   "kept": 30,
    "name": "Primrose Hill",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 31
+   "total_rightmove": 32
   },
   "vauxhall": {
    "kept": 36,

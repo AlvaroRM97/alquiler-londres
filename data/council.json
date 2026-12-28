@@ -12420,5 +12420,59 @@
   "included": false,
   "postcode": "SE17 3LJ",
   "v": 2
+ },
+ "96800283": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "SE17 1FR",
+  "v": 2
+ },
+ "96800427": {
+  "band": null,
+  "band_src": null,
+  "borough": "Camden",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "NW6 5JD",
+  "v": 2
+ },
+ "96800430": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96800436": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96800922": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "NW8 9AU",
+  "v": 2
+ },
+ "96803784": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-28",
+  "included": false,
+  "postcode": "SW11 3PH",
+  "v": 2
  }
 }
