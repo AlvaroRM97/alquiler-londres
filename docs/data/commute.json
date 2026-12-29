@@ -25238,5 +25238,105 @@
    "min": 28,
    "walk": 15
   }
+ },
+ "96809223": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 176"
+   ],
+   "min": 16,
+   "walk": 7
+  }
+ },
+ "96809391": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96809394": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 35,
+   "walk": 16
+  }
+ },
+ "96809922": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 23"
+   ],
+   "min": 35,
+   "walk": 7
+  }
+ },
+ "96811950": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 176"
+   ],
+   "min": 16,
+   "walk": 7
+  }
+ },
+ "96812121": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 176"
+   ],
+   "min": 22,
+   "walk": 10
+  }
+ },
+ "96812538": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus C3",
+    "South Western Railway",
+    "bus 176"
+   ],
+   "min": 40,
+   "walk": 11
+  }
  }
 }
