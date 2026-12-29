@@ -12591,5 +12591,77 @@
   "included": false,
   "postcode": "SW11 3SH",
   "v": 2
+ },
+ "96813348": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "W2 5PT",
+  "v": 2
+ },
+ "96815265": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "W9 3NW",
+  "v": 2
+ },
+ "96815277": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Wandsworth",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "SW11 5AA",
+  "v": 2
+ },
+ "96815646": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "W2 3QD",
+  "v": 2
+ },
+ "96817392": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "SW18 1AU",
+  "v": 2
+ },
+ "96820263": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Hackney",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "E8 1HT",
+  "v": 2
+ },
+ "96820287": {
+  "band": "B",
+  "band_src": "descripción",
+  "borough": "Hackney",
+  "checked": "2026-12-29",
+  "included": false,
+  "postcode": "E8 1HR",
+  "v": 2
+ },
+ "96821388": {
+  "band": "D",
+  "band_src": "descripción",
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-29",
+  "included": true,
+  "postcode": "E14 9GZ",
+  "v": 2
  }
 }

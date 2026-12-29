@@ -25338,5 +25338,127 @@
    "min": 40,
    "walk": 11
   }
+ },
+ "96813348": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 28
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96815265": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 28",
+    "Circle"
+   ],
+   "min": 41,
+   "walk": 10
+  }
+ },
+ "96815277": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 44",
+    "Circle"
+   ],
+   "min": 39,
+   "walk": 10
+  }
+ },
+ "96815646": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 24
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Central",
+    "Northern"
+   ],
+   "min": 34,
+   "walk": 19
+  }
+ },
+ "96817392": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 37
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 176"
+   ],
+   "min": 38,
+   "walk": 19
+  }
+ },
+ "96820263": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "Mildmay",
+    "Victoria",
+    "Northern"
+   ],
+   "min": 43,
+   "walk": 14
+  }
+ },
+ "96820287": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "Mildmay",
+    "Victoria",
+    "Northern"
+   ],
+   "min": 43,
+   "walk": 14
+  }
+ },
+ "96821388": {
+  "at": "2026-12-29",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 39,
+   "walk": 15
+  }
  }
 }

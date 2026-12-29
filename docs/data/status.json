@@ -1,49 +1,46 @@
 {
  "gone": [
-  "96416286",
-  "96027666",
-  "96494820",
-  "96615939",
-  "96624483",
-  "96740553",
-  "96800430",
-  "96800436",
-  "94936563",
-  "96765528",
-  "96800283"
+  "96318789",
+  "96740208",
+  "95518707",
+  "173486456",
+  "96775800",
+  "96804015",
+  "96166632"
  ],
  "new": [
-  "96812538",
-  "96809391",
-  "96809394",
-  "96809922",
-  "96812121",
-  "96811950",
-  "96809223"
+  "96821388",
+  "96817392",
+  "96815277",
+  "96820287",
+  "96820263",
+  "96815646",
+  "96813348",
+  "96815265"
  ],
  "reduced": [],
- "updated": "2026-12-29T08:38+00:00",
+ "updated": "2026-12-29T18:24+00:00",
  "zones": {
   "battersea": {
-   "kept": 103,
+   "kept": 105,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 111
   },
   "bayswater": {
-   "kept": 83,
+   "kept": 84,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 87
+   "total_rightmove": 88
   },
   "bermondsey": {
-   "kept": 101,
+   "kept": 98,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 109
+   "total_rightmove": 106
   },
   "borough": {
    "kept": 35,
@@ -75,25 +72,25 @@
    "total_rightmove": 50
   },
   "clapham-north": {
-   "kept": 33,
+   "kept": 32,
    "name": "Clapham North",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 41
+   "total_rightmove": 40
   },
   "dalston-hackney": {
-   "kept": 47,
+   "kept": 49,
    "name": "Dalston (Hackney)",
    "ok": true,
    "pages": 3,
-   "total_rightmove": 51
+   "total_rightmove": 53
   },
   "hammersmith": {
-   "kept": 80,
+   "kept": 79,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 87
+   "total_rightmove": 86
   },
   "kennington": {
    "kept": 41,
@@ -103,11 +100,11 @@
    "total_rightmove": 46
   },
   "maida-vale": {
-   "kept": 125,
+   "kept": 126,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 7,
-   "total_rightmove": 137
+   "total_rightmove": 138
   },
   "primrose-hill": {
    "kept": 30,
