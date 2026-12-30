@@ -12663,5 +12663,50 @@
   "included": true,
   "postcode": "E14 9GZ",
   "v": 2
+ },
+ "96826698": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-30",
+  "included": false,
+  "postcode": "E14 3ED",
+  "v": 2
+ },
+ "96826743": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-30",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96826746": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2026-12-30",
+  "included": false,
+  "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96843135": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-30",
+  "included": false,
+  "postcode": "SE1 6EL",
+  "v": 2
+ },
+ "96844470": {
+  "band": null,
+  "band_src": null,
+  "borough": "Wandsworth",
+  "checked": "2026-12-30",
+  "included": false,
+  "postcode": "SW11 3SH",
+  "v": 2
  }
 }

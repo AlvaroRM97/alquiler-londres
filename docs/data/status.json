@@ -1,25 +1,30 @@
 {
  "gone": [
-  "96318789",
-  "96740208",
-  "95518707",
-  "173486456",
-  "96775800",
-  "96804015",
-  "96166632"
+  "95974998",
+  "96672561",
+  "96620757",
+  "96347634",
+  "96809391",
+  "96809394",
+  "96537453",
+  "96792561",
+  "96594024"
  ],
  "new": [
-  "96821388",
-  "96817392",
-  "96815277",
-  "96820287",
-  "96820263",
-  "96815646",
-  "96813348",
-  "96815265"
+  "96826698",
+  "96844470",
+  "96826746",
+  "96826743",
+  "96843135"
  ],
- "reduced": [],
- "updated": "2026-12-29T18:24+00:00",
+ "reduced": [
+  "95343735",
+  "95449140",
+  "95449128",
+  "94734024",
+  "94395732"
+ ],
+ "updated": "2026-12-30T08:37+00:00",
  "zones": {
   "battersea": {
    "kept": 105,
@@ -36,11 +41,11 @@
    "total_rightmove": 88
   },
   "bermondsey": {
-   "kept": 98,
+   "kept": 97,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 106
+   "total_rightmove": 105
   },
   "borough": {
    "kept": 35,
@@ -58,11 +63,11 @@
    "warning": "solo 11/31 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 245,
+   "kept": 244,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 12,
-   "total_rightmove": 268
+   "total_rightmove": 267
   },
   "clapham-common": {
    "kept": 44,
@@ -100,25 +105,25 @@
    "total_rightmove": 46
   },
   "maida-vale": {
-   "kept": 126,
+   "kept": 125,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 7,
-   "total_rightmove": 138
+   "total_rightmove": 137
   },
   "primrose-hill": {
-   "kept": 30,
+   "kept": 29,
    "name": "Primrose Hill",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 32
+   "total_rightmove": 31
   },
   "vauxhall": {
-   "kept": 36,
+   "kept": 35,
    "name": "Vauxhall / Nine Elms",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 38
+   "total_rightmove": 37
   },
   "waterloo": {
    "kept": 20,
