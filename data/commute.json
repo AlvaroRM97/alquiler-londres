@@ -25863,5 +25863,137 @@
    "min": 40,
    "walk": 29
   }
+ },
+ "96857217": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 68"
+   ],
+   "min": 20,
+   "walk": 12
+  }
+ },
+ "96857328": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 36,
+   "walk": 16
+  }
+ },
+ "96857331": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 36,
+   "walk": 16
+  }
+ },
+ "96858012": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Northern",
+    "Northern"
+   ],
+   "min": 38,
+   "walk": 19
+  }
+ },
+ "96861282": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus 170",
+    "South Western Railway",
+    "bus 68"
+   ],
+   "min": 38,
+   "walk": 16
+  }
+ },
+ "96865032": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 31
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "Circle"
+   ],
+   "min": 40,
+   "walk": 20
+  }
+ },
+ "96870948": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 14
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 68"
+   ],
+   "min": 20,
+   "walk": 12
+  }
+ },
+ "96872169": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 16
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "South Western Railway",
+    "bus 188"
+   ],
+   "min": 30,
+   "walk": 21
+  }
+ },
+ "96874272": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 44",
+    "Circle"
+   ],
+   "min": 43,
+   "walk": 9
+  }
  }
 }
