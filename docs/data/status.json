@@ -1,26 +1,33 @@
 {
  "gone": [
-  "96649899",
-  "96784479",
-  "96081888",
-  "96826743",
-  "96826746",
-  "96809223",
-  "96811950"
+  "95585373",
+  "96848409",
+  "96848430",
+  "96848448",
+  "96848460",
+  "96848715",
+  "96848820",
+  "96848901",
+  "95769957",
+  "96701964"
  ],
  "new": [
-  "96865032",
-  "96874272",
-  "96861282",
-  "96857328",
-  "96857331",
-  "96872169",
-  "96857217",
-  "96870948",
-  "96858012"
+  "96883704",
+  "96883698",
+  "96883680",
+  "96883662",
+  "96883581",
+  "96880626",
+  "96880608",
+  "96880590",
+  "96884637",
+  "96880404",
+  "96885186",
+  "96883404",
+  "96879432"
  ],
  "reduced": [],
- "updated": "2026-12-31T08:37+00:00",
+ "updated": "2026-12-31T18:24+00:00",
  "zones": {
   "battersea": {
    "kept": 104,
@@ -37,18 +44,18 @@
    "total_rightmove": 88
   },
   "bermondsey": {
-   "kept": 97,
+   "kept": 98,
    "name": "Bermondsey",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 105
+   "total_rightmove": 106
   },
   "borough": {
-   "kept": 35,
+   "kept": 36,
    "name": "Borough",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 36
+   "total_rightmove": 37
   },
   "canada-water": {
    "kept": 11,
@@ -59,18 +66,18 @@
    "warning": "solo 11/31 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 247,
+   "kept": 248,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 12,
    "total_rightmove": 270
   },
   "clapham-common": {
-   "kept": 45,
+   "kept": 44,
    "name": "Clapham Common",
    "ok": true,
    "pages": 3,
-   "total_rightmove": 51
+   "total_rightmove": 50
   },
   "clapham-north": {
    "kept": 32,
@@ -101,11 +108,11 @@
    "total_rightmove": 46
   },
   "maida-vale": {
-   "kept": 125,
+   "kept": 126,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 7,
-   "total_rightmove": 137
+   "total_rightmove": 138
   },
   "primrose-hill": {
    "kept": 29,
@@ -115,11 +122,11 @@
    "total_rightmove": 31
   },
   "vauxhall": {
-   "kept": 36,
+   "kept": 38,
    "name": "Vauxhall / Nine Elms",
    "ok": true,
    "pages": 2,
-   "total_rightmove": 38
+   "total_rightmove": 40
   },
   "waterloo": {
    "kept": 20,

@@ -12987,5 +12987,122 @@
   "included": false,
   "postcode": "SW11 3ST",
   "v": 2
+ },
+ "96879432": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "W9 3HR",
+  "v": 2
+ },
+ "96880404": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "SW8 2AZ",
+  "v": 2
+ },
+ "96880590": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96880608": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": true,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96880626": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": true,
+  "postcode": "E14 9FH",
+  "v": 2
+ },
+ "96883404": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "SE1 6TJ",
+  "v": 2
+ },
+ "96883581": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9JL",
+  "v": 2
+ },
+ "96883662": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9SS",
+  "v": 2
+ },
+ "96883680": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96883698": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9ER",
+  "v": 2
+ },
+ "96883704": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "E14 9SS",
+  "v": 2
+ },
+ "96884637": {
+  "band": null,
+  "band_src": null,
+  "borough": "Lambeth",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "SW8 4SP",
+  "v": 2
+ },
+ "96885186": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2026-12-31",
+  "included": false,
+  "postcode": "SE1 2NN",
+  "v": 2
  }
 }

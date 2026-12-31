@@ -25995,5 +25995,204 @@
    "min": 43,
    "walk": 9
   }
+ },
+ "96879432": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 6",
+    "Bakerloo"
+   ],
+   "min": 42,
+   "walk": 18
+  }
+ },
+ "96880404": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 15
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Northern"
+   ],
+   "min": 31,
+   "walk": 24
+  }
+ },
+ "96880590": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 40,
+   "walk": 17
+  }
+ },
+ "96880608": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 40,
+   "walk": 17
+  }
+ },
+ "96880626": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 40,
+   "walk": 17
+  }
+ },
+ "96883404": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 13
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 68"
+   ],
+   "min": 21,
+   "walk": 13
+  }
+ },
+ "96883581": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 42,
+   "walk": 21
+  }
+ },
+ "96883662": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 39,
+   "walk": 16
+  }
+ },
+ "96883680": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 39,
+   "walk": 16
+  }
+ },
+ "96883698": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 39,
+   "walk": 16
+  }
+ },
+ "96883704": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 34
+  },
+  "transit": {
+   "changes": 2,
+   "lines": [
+    "bus D8",
+    "Jubilee",
+    "District"
+   ],
+   "min": 39,
+   "walk": 16
+  }
+ },
+ "96884637": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 17
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Northern"
+   ],
+   "min": 22,
+   "walk": 15
+  }
+ },
+ "96885186": {
+  "at": "2026-12-31",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "Circle"
+   ],
+   "min": 33,
+   "walk": 24
+  }
  }
 }
