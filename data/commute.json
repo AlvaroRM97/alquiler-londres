@@ -602,6 +602,20 @@
    "walk": 12
   }
  },
+ "174180647": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 33
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 44,
+   "walk": 23
+  }
+ },
  "174253172": {
   "at": "2026-12-21",
   "bike": {
@@ -1705,6 +1719,21 @@
    ],
    "min": 43,
    "walk": 19
+  }
+ },
+ "93281763": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 35
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "DLR",
+    "District"
+   ],
+   "min": 45,
+   "walk": 20
   }
  },
  "93293676": {
@@ -26221,6 +26250,64 @@
    ],
    "min": 37,
    "walk": 16
+  }
+ },
+ "96889638": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 19
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "bus 381",
+    "Southeastern"
+   ],
+   "min": 33,
+   "walk": 7
+  }
+ },
+ "96890796": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 26
+  },
+  "transit": {
+   "changes": 1,
+   "lines": [
+    "Jubilee",
+    "District"
+   ],
+   "min": 37,
+   "walk": 20
+  }
+ },
+ "96891693": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 32
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 40,
+   "walk": 19
+  }
+ },
+ "96895929": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 18
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "bus 88"
+   ],
+   "min": 34,
+   "walk": 11
   }
  }
 }

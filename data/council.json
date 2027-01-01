@@ -287,6 +287,15 @@
   "postcode": "W9 2ER",
   "v": 2
  },
+ "174180647": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "W6 8QT",
+  "v": 2
+ },
  "174253172": {
   "band": null,
   "band_src": null,
@@ -888,6 +897,15 @@
   "checked": "2026-12-13",
   "included": false,
   "postcode": "SW11 6DR",
+  "v": 2
+ },
+ "93281763": {
+  "band": null,
+  "band_src": null,
+  "borough": "Tower Hamlets",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "E14 9XD",
   "v": 2
  },
  "93293676": {
@@ -13121,6 +13139,42 @@
   "checked": "2027-01-01",
   "included": false,
   "postcode": "W6 7DL",
+  "v": 2
+ },
+ "96889638": {
+  "band": null,
+  "band_src": null,
+  "borough": "Southwark",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "SE1 2RX",
+  "v": 2
+ },
+ "96890796": {
+  "band": null,
+  "band_src": null,
+  "borough": "Westminster",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "NW8 0PL",
+  "v": 2
+ },
+ "96891693": {
+  "band": null,
+  "band_src": null,
+  "borough": "Hammersmith and Fulham",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "W6 0PL",
+  "v": 2
+ },
+ "96895929": {
+  "band": null,
+  "band_src": null,
+  "borough": "Camden",
+  "checked": "2027-01-01",
+  "included": false,
+  "postcode": "NW1 8JR",
   "v": 2
  }
 }
