@@ -26194,5 +26194,33 @@
    "min": 33,
    "walk": 24
   }
+ },
+ "96885345": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
+ },
+ "96885348": {
+  "at": "2027-01-01",
+  "bike": {
+   "min": 30
+  },
+  "transit": {
+   "changes": 0,
+   "lines": [
+    "District"
+   ],
+   "min": 37,
+   "walk": 16
+  }
  }
 }

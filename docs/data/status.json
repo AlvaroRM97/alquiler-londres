@@ -1,33 +1,19 @@
 {
  "gone": [
-  "95585373",
-  "96848409",
-  "96848430",
-  "96848448",
-  "96848460",
-  "96848715",
-  "96848820",
-  "96848901",
-  "95769957",
-  "96701964"
+  "94295292",
+  "96193350",
+  "96857328",
+  "96857331",
+  "96239739",
+  "96454578",
+  "91212447"
  ],
  "new": [
-  "96883704",
-  "96883698",
-  "96883680",
-  "96883662",
-  "96883581",
-  "96880626",
-  "96880608",
-  "96880590",
-  "96884637",
-  "96880404",
-  "96885186",
-  "96883404",
-  "96879432"
+  "96885348",
+  "96885345"
  ],
  "reduced": [],
- "updated": "2026-12-31T18:24+00:00",
+ "updated": "2027-01-01T08:35+00:00",
  "zones": {
   "battersea": {
    "kept": 104,
@@ -73,11 +59,11 @@
    "total_rightmove": 270
   },
   "clapham-common": {
-   "kept": 44,
+   "kept": 42,
    "name": "Clapham Common",
    "ok": true,
-   "pages": 3,
-   "total_rightmove": 50
+   "pages": 2,
+   "total_rightmove": 48
   },
   "clapham-north": {
    "kept": 32,
@@ -94,11 +80,11 @@
    "total_rightmove": 53
   },
   "hammersmith": {
-   "kept": 78,
+   "kept": 76,
    "name": "Hammersmith",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 85
+   "total_rightmove": 83
   },
   "kennington": {
    "kept": 41,
@@ -108,11 +94,11 @@
    "total_rightmove": 46
   },
   "maida-vale": {
-   "kept": 126,
+   "kept": 125,
    "name": "Maida Vale / St John's Wood",
    "ok": true,
    "pages": 7,
-   "total_rightmove": 138
+   "total_rightmove": 137
   },
   "primrose-hill": {
    "kept": 29,

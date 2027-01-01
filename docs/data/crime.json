@@ -12775,7 +12775,6 @@
   "90915108": "51.50,-0.01",
   "91085562": "51.51,-0.18",
   "91117575": "51.51,-0.18",
-  "91212447": "51.53,-0.19",
   "91212456": "51.53,-0.19",
   "91297794": "51.49,-0.02",
   "91505550": "51.52,-0.19",
@@ -12840,7 +12839,6 @@
   "94239729": "51.46,-0.12",
   "94245618": "51.53,-0.18",
   "94256562": "51.47,-0.14",
-  "94295292": "51.50,-0.23",
   "94298103": "51.51,-0.01",
   "94314786": "51.46,-0.18",
   "94366401": "51.51,-0.00",
@@ -13239,7 +13237,6 @@
   "96191823": "51.54,-0.08",
   "96191955": "51.50,-0.02",
   "96193299": "51.55,-0.06",
-  "96193350": "51.49,-0.24",
   "96193479": "51.49,-0.02",
   "96195018": "51.47,-0.15",
   "96195234": "51.49,-0.11",
@@ -13277,7 +13274,6 @@
   "96231717": "51.49,-0.08",
   "96234129": "51.50,-0.03",
   "96239364": "51.46,-0.15",
-  "96239739": "51.45,-0.15",
   "96240822": "51.55,-0.08",
   "96240939": "51.52,-0.20",
   "96241353": "51.50,-0.04",
@@ -13409,7 +13405,6 @@
   "96453384": "51.49,-0.02",
   "96453738": "51.48,-0.11",
   "96454548": "51.49,-0.02",
-  "96454578": "51.45,-0.15",
   "96454866": "51.50,-0.01",
   "96457257": "51.49,-0.01",
   "96458088": "51.49,-0.12",
@@ -13671,8 +13666,6 @@
   "96854994": "51.49,-0.01",
   "96855708": "51.50,-0.02",
   "96857217": "51.49,-0.10",
-  "96857328": "51.49,-0.22",
-  "96857331": "51.49,-0.22",
   "96858012": "51.45,-0.14",
   "96861282": "51.46,-0.17",
   "96865032": "51.50,-0.03",
@@ -13691,7 +13684,9 @@
   "96883698": "51.50,-0.01",
   "96883704": "51.50,-0.02",
   "96884637": "51.48,-0.13",
-  "96885186": "51.50,-0.07"
+  "96885186": "51.50,-0.07",
+  "96885345": "51.49,-0.22",
+  "96885348": "51.49,-0.22"
  },
  "months": [
   "2026-10",
@@ -13715,7 +13710,7 @@
   "vauxhall": "Vauxhall (estación, intercambiador, discotecas y bares junto al puente) y Nine Elms (edificios nuevos, Battersea Power Station): la vida nocturna y el flujo de gente de paso suben los delitos.",
   "waterloo": "Estación de Waterloo, el Southbank, teatros, London Eye y turismo: muchísima gente de paso, así que los hurtos y el antisocial inflan las cifras más que en el barrio residencial."
  },
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "zones": {
   "battersea": {
    "cats": {
@@ -13845,24 +13840,24 @@
   },
   "clapham-common": {
    "cats": {
-    "anti-social-behaviour": 241.4,
-    "bicycle-theft": 20.3,
-    "burglary": 44.9,
-    "criminal-damage-arson": 2.9,
-    "drugs": 48.9,
-    "other-crime": 13.0,
-    "other-theft": 98.0,
-    "possession-of-weapons": 9.0,
-    "public-order": 48.3,
-    "robbery": 35.3,
-    "shoplifting": 98.3,
-    "theft-from-the-person": 78.7,
-    "vehicle-crime": 120.5,
-    "violent-crime": 240.6
+    "anti-social-behaviour": 247.5,
+    "bicycle-theft": 20.7,
+    "burglary": 45.9,
+    "criminal-damage-arson": 3.0,
+    "drugs": 50.3,
+    "other-crime": 13.3,
+    "other-theft": 100.3,
+    "possession-of-weapons": 9.3,
+    "public-order": 49.5,
+    "robbery": 36.3,
+    "shoplifting": 99.5,
+    "theft-from-the-person": 81.3,
+    "vehicle-crime": 120.4,
+    "violent-crime": 246.4
    },
-   "n": 38,
-   "per_month": 1100,
-   "score": 7.6
+   "n": 36,
+   "per_month": 1124,
+   "score": 7.4
   },
   "clapham-north": {
    "cats": {
@@ -13908,22 +13903,22 @@
   },
   "hammersmith": {
    "cats": {
-    "anti-social-behaviour": 252.6,
-    "bicycle-theft": 32.4,
-    "burglary": 48.4,
+    "anti-social-behaviour": 253.4,
+    "bicycle-theft": 32.5,
+    "burglary": 48.5,
     "criminal-damage-arson": 3.6,
-    "drugs": 42.5,
+    "drugs": 42.6,
     "other-crime": 6.7,
-    "other-theft": 96.4,
-    "possession-of-weapons": 6.6,
-    "public-order": 92.0,
+    "other-theft": 96.6,
+    "possession-of-weapons": 6.5,
+    "public-order": 92.1,
     "robbery": 24.1,
-    "shoplifting": 215.6,
+    "shoplifting": 214.4,
     "theft-from-the-person": 30.5,
-    "vehicle-crime": 84.9,
-    "violent-crime": 289.4
+    "vehicle-crime": 84.6,
+    "violent-crime": 289.9
    },
-   "n": 78,
+   "n": 76,
    "per_month": 1226,
    "score": 6.8
   },
@@ -13951,23 +13946,23 @@
   "maida-vale": {
    "cats": {
     "anti-social-behaviour": 393.7,
-    "bicycle-theft": 31.4,
+    "bicycle-theft": 31.5,
     "burglary": 85.4,
     "criminal-damage-arson": 3.6,
-    "drugs": 205.5,
+    "drugs": 205.9,
     "other-crime": 15.1,
-    "other-theft": 174.7,
+    "other-theft": 175.2,
     "possession-of-weapons": 16.4,
-    "public-order": 86.7,
-    "robbery": 37.6,
-    "shoplifting": 170.8,
-    "theft-from-the-person": 109.5,
-    "vehicle-crime": 97.4,
-    "violent-crime": 363.1
+    "public-order": 86.8,
+    "robbery": 37.7,
+    "shoplifting": 171.0,
+    "theft-from-the-person": 109.8,
+    "vehicle-crime": 97.5,
+    "violent-crime": 363.2
    },
-   "n": 102,
-   "per_month": 1791,
-   "score": 4.7
+   "n": 101,
+   "per_month": 1793,
+   "score": 4.6
   },
   "primrose-hill": {
    "cats": {
