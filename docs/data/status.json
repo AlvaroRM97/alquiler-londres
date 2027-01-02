@@ -1,34 +1,37 @@
 {
  "gone": [
-  "96808053",
-  "96813348"
+  "96885345",
+  "96885348",
+  "96857217",
+  "96870948"
  ],
  "new": [
-  "93281763",
-  "96890796",
-  "96895929",
-  "174180647",
-  "96891693",
-  "96889638"
+  "96832698",
+  "165580529",
+  "96900168",
+  "96897918",
+  "96897891",
+  "96897894",
+  "96898329",
+  "96900072",
+  "96897738"
  ],
- "reduced": [
-  "95964192"
- ],
- "updated": "2027-01-01T18:16+00:00",
+ "reduced": [],
+ "updated": "2027-01-02T08:27+00:00",
  "zones": {
   "battersea": {
-   "kept": 104,
+   "kept": 106,
    "name": "Battersea",
    "ok": true,
    "pages": 5,
-   "total_rightmove": 107
+   "total_rightmove": 109
   },
   "bayswater": {
-   "kept": 83,
+   "kept": 84,
    "name": "Bayswater",
    "ok": true,
    "pages": 4,
-   "total_rightmove": 87
+   "total_rightmove": 88
   },
   "bermondsey": {
    "kept": 99,
@@ -53,11 +56,11 @@
    "warning": "solo 11/31 conocidos: no se marca nada como retirado"
   },
   "canary-wharf": {
-   "kept": 248,
+   "kept": 250,
    "name": "Canary Wharf",
    "ok": true,
    "pages": 12,
-   "total_rightmove": 270
+   "total_rightmove": 272
   },
   "clapham-common": {
    "kept": 42,
